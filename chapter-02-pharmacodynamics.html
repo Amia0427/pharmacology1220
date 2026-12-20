@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="zh-CN" data-study-kind="chapter" data-template-version="1" data-theme="light" data-chapter-id="ch02">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第二章 药物效应动力学 · 药理学离线学习库</title>
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/pharma.css">
+  <script defer src="assets/vendor/katex/katex.min.js"></script>
+  <script defer src="assets/vendor/katex/mhchem.min.js"></script>
+  <script defer src="assets/study-flow/v1/search-index.js"></script>
+  <script defer src="assets/js/pharma-core.js"></script>
+  <script defer src="assets/js/pharma-chapter.js"></script>
+</head>
+<body>
+<header class="site-header" data-no-search>
+  <div class="header-inner">
+    <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-btn aria-label="切换菜单">☰ 目录</button>
+    <a class="brand-link" href="index.html">
+      <span class="brand-mark" aria-hidden="true">药</span>
+      <span>药理学 · 临床参考学习库</span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      <a class="nav-pill" href="index.html">学习门户</a>
+      <a class="nav-pill" href="pitfalls-master.html">易错与对比总汇</a>
+      <a class="nav-pill is-active" href="bank-01-general-ans.html">总论/传出题库</a>
+      <a class="nav-pill" href="bank-03-cardiovascular.html">心血管题库</a>
+      <a class="nav-pill" href="bank-05-chemo.html">化疗抗菌题库</a>
+    </nav>
+    <div class="header-search">
+      <div class="search-input-wrap">
+        <label class="sr-only" for="pharma-search-input">搜索知识点或题库</label>
+        <input id="pharma-search-input" class="search-input" type="search" placeholder="搜索药名、机制、公式、题干…" data-search-input autocomplete="off">
+        <button type="button" class="search-clear-btn" data-search-clear aria-label="清空搜索">✕</button>
+      </div>
+      <label class="sr-only" for="pharma-search-scope">搜索范围</label>
+      <select id="pharma-search-scope" class="search-scope-select" data-search-scope>
+        <option value="all">全学习库</option>
+        <option value="page">本页</option>
+      </select>
+      <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 深色模式</button>
+    </div>
+  </div>
+</header>
+
+<div class="search-results-panel" data-search-results data-no-search hidden></div>
+<button type="button" class="sidebar-reopen-pill" data-sidebar-reopen data-sidebar-open data-no-search>☰ 打开目录</button>
+<div class="drawer-backdrop" data-drawer-backdrop data-no-search></div>
+
+<div class="page-shell">
+  <aside class="sidebar" data-no-search aria-label="页面导航目录">
+    <div class="sidebar-top">
+      <span class="sidebar-title">本页导航</span>
+      <button type="button" class="sidebar-collapse-btn" data-sidebar-collapse>关闭目录</button>
+    </div>
+    
+    <div class="toc-group-label">章节结构</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#ch02-sec-syllabus">1. 考纲分层</a></li>
+      <li><a class="toc-link" href="#ch02-sec-mindmap">2. 思维导图与框架</a></li>
+      <li><a class="toc-link" href="#ch02-sec-concepts">3. 核心概念与机制</a></li>
+      <li><a class="toc-link" href="#ch02-sec-formulas">4. 核心公式与参数</a></li>
+      <li><a class="toc-link" href="#ch02-sec-drugs">5. 药物四维精要表</a></li>
+      <li><a class="toc-link" href="#ch02-sec-hooks">6. 记忆口诀与词根</a></li>
+      <li><a class="toc-link" href="#ch02-sec-figures">7. 课件原图精解</a></li>
+      <li><a class="toc-link" href="#ch02-sec-flashcards">8. 挖空背诵与掌握度</a></li>
+      <li><a class="toc-link" href="#ch02-sec-pitfalls">9. 高频易错与直达</a></li>
+      <li><a class="toc-link" href="#ch02-sec-sources">10. 课件溯源核验</a></li>
+    </ul>
+    <div class="toc-group-label">跨页直达</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="bank-01-general-ans.html#bank01-ch02">→ 本章题库练习</a></li>
+      <li><a class="toc-link" href="pitfalls-master.html#pitfall-ch02">→ 全书易错汇总</a></li>
+      <li><a class="toc-link" href="index.html#index-sec-chapters">← 返回章节矩阵</a></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    
+    <section class="hero-banner">
+      <div class="hero-kicker">
+        <span class="badge badge-accent">板块一：总论与传出神经系统</span>
+        <span>·</span>
+        <span>2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入</span>
+      </div>
+      <h1>第二章 药物效应动力学</h1>
+      <p class="hero-subtitle">药物作用基本规律、九大不良反应本质与处置、量效/质效曲线与安全性指标（TI/CSF）、四大受体类型及亲和力/内在活性学说</p>
+      <div class="hero-actions" data-no-search>
+        <a class="btn btn-primary" href="bank-01-general-ans.html#bank01-ch02">进入本章题库实战 →</a>
+        <a class="btn" href="pitfalls-master.html#pitfall-ch02">高频易错定位</a>
+        <span class="badge badge-master" data-mastery-counter>已掌握 0 / 5 (0%)</span>
+      </div>
+    </section>
+    <div class="chapter-toolbar" data-no-search>
+      <button type="button" class="btn btn-sm" data-cloze-toggle-all aria-pressed="false">🙈 一键挖空背诵</button>
+      <button type="button" class="btn btn-sm" data-expand-all>展开全部卡片</button>
+      <button type="button" class="btn btn-sm" data-collapse-all>收起全部卡片</button>
+      <span style="font-size:0.82rem;color:var(--ink-muted);margin-left:auto;">提示：点击任意挖空词条可单独显隐；打印（Ctrl+P）自动展开全答案</span>
+    </div>
+
+    <section id="ch02-sec-syllabus" class="section-card">
+      <div class="section-heading">
+        <h2>一、教学考纲分层</h2>
+        <span class="section-kicker">#ch02-sec-syllabus</span>
+      </div>
+      <div class="syllabus-grid">
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-master">掌握</span> 核心重点</h3>
+          <ul><li>药效学重要概念：副作用、毒性反应、后遗效应、停药反应、变态反应、特异质反应、效价强度、半数有效量（ED50）、半数致死量（LD50）、治疗指数（TI）</li><li>作用于受体的药物分类及特点：激动剂（完全激动剂、部分激动剂、超激动剂）与拮抗剂（竞争性拮抗剂、非竞争性拮抗剂）对量-效曲线的影响</li></ul>
+        </div>
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-familiar">熟悉</span> 重要考点</h3>
+          <ul><li>药物作用的两重性、选择性与特异性（高特异性≠高选择性）、对因治疗与对症治疗的定义及临床原则（急则治其标、缓则治其本、标本兼治）</li><li>不良反应总概念、效能（Emax）与安全范围（LD5/ED95）、可靠安全系数（CSF = LD1/ED99）的定义与意义</li><li>亲和力指数 pD2 与拮抗参数 pA2（及减活参数 pA2'）的含义；受体、配体概念及亲和力、内在活性的特点</li></ul>
+        </div>
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-understand">了解</span> 拓展背景</h3>
+          <ul><li>药物的基本作用（兴奋与抑制；药物作用 action 与药理效应 effect 区分）与量-效关系（量反应 vs 质反应曲线）</li><li>药物作用的非受体机制、四大受体类型（GPCR、离子通道型、酪氨酸激酶型、胞内受体）、受体调节（上调增敏与下调脱敏）及二态学说（反向激动剂）、偏倚激动剂与速率学说</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ch02-sec-mindmap" class="section-card">
+      <div class="section-heading">
+        <h2>二、本章思维导图与知识框架</h2>
+        <span class="section-kicker">#ch02-sec-mindmap</span>
+      </div>
+      
+        <figure class="figure-card" style="margin-bottom:16px;">
+          <button type="button" class="figure-trigger" data-lightbox-src="sources/mindmap-ch02.png" data-lightbox-caption="第二章 药物效应动力学思维导图原图" data-lightbox-source="药物效应动力学-2.png · 全图">
+            <img src="sources/mindmap-ch02.png" alt="第二章 药物效应动力学思维导图原图" loading="lazy">
+          </button>
+          <figcaption>第二章 药物效应动力学思维导图原图（点击查看大图）<span class="figure-source-tag">来源：药物效应动力学-2.png</span></figcaption>
+        </figure>
+      <div class="mindmap-outline"><ul><li><strong>一、药物的基本作用</strong><ul><li><strong>作用与效应</strong>：药物作用（drug action，初始结合变化）≠ 药理效应（drug effect，功能最终改变，如乙酰胆碱结合唾液腺 M 受体→<span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="ch02-f01" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>释放→唾液分泌↑）</li><li><strong>基本表现</strong>：兴奋（原有活动增强）｜抑制（原有活动降低）</li></ul></li><li><strong>二、药物作用的基本规律</strong><ul><li><strong>选择性与特异性</strong>：选择性（组织器官专一性）vs 特异性（受体专一性）→ 高特异性≠高选择性（如阿托品专一阻断 M 受体但效应遍及心、腺体、平滑肌与 CNS）</li><li><strong>两重性</strong>：治疗作用（对因治本、对症治标）vs 不良反应（副作用、毒性反应、后遗效应、停药反应、变态反应、特异质反应、耐受性/耐药性、躯体与精神依赖性）</li><li><strong>量效关系</strong>：剂量概念（MED/MTD/MLD/极量/治疗量/常用量）→ 量反应曲线（直方双曲线/对称 S 形；效能 <span class="math-inline" data-tex="E_{\max}" data-formula-id="ch02-f02" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、效价强度 <span class="math-inline" data-tex="EC_{50}" data-formula-id="ch02-f03" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）vs 质反应曲线（正态分布/累加 S 形；<span class="math-inline" data-tex="ED_{50}" data-formula-id="ch02-f04" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="LD_{50}" data-formula-id="ch02-f05" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="TI" data-formula-id="ch02-f06" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="\mathrm{CSF}" data-formula-id="ch02-f07" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、安全范围）</li><li><strong>时效关系</strong>：潜伏期、持续期、残留期；MEC、MTC、<span class="math-inline" data-tex="C_{\max}" data-formula-id="ch02-f08" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="T_{\max}" data-formula-id="ch02-f09" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span></li></ul></li><li><strong>三、药物作用的受体机制</strong><ul><li><strong>非受体机制 vs 受体机制</strong>：理化反应、干扰代谢、影响酶/膜等 vs 受体（特异性、可逆性、饱和性、灵敏性、多样性、可调节性）</li><li><strong>四大受体类型</strong>：G 蛋白偶联受体（<span class="math-inline" data-tex="G_s/G_i" data-formula-id="ch02-f10" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 调 AC/PLC/<span class="math-inline" data-tex="\ce{Ca^{2+}}/\ce{K+}" data-formula-id="ch02-f11" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 通道）｜配体门控离子通道（N-ACh、GABA、兴奋性氨基酸）｜酪氨酸激酶受体（胰岛素/生长因子）｜胞内受体（皮质/性/甲状腺激素、Vit D）</li><li><strong>药物-受体学说与分类</strong>：占领学说（<span class="math-inline" data-tex="K_D" data-formula-id="ch02-f12" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="pD_2" data-formula-id="ch02-f13" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）→ 修正占领学说（亲和力+内在活性 <span class="math-inline" data-tex="\alpha" data-formula-id="ch02-f14" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）→ 激动剂（完全/部分/超）、拮抗剂（竞争性 <span class="math-inline" data-tex="pA_2" data-formula-id="ch02-f15" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> / 非竞争性 <span class="math-inline" data-tex="pA_2'" data-formula-id="ch02-f16" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）、反向激动剂（二态学说）、偏倚激动剂（G 蛋白 vs GRK/<span class="math-inline" data-tex="\beta\text{-arrestin}" data-formula-id="ch02-f17" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</li><li><strong>受体调节</strong>：长期用激动剂 → 下调脱敏（如异丙肾上腺素治哮喘耐受）；长期用拮抗剂 → 上调增敏（如普萘洛尔停药反跳）</li></ul></li></ul></div>
+    </section>
+
+    <section id="ch02-sec-concepts" class="section-card">
+      <div class="section-heading">
+        <h2>三、核心概念与作用机制（含超纲直观解析）</h2>
+        <span class="section-kicker">#ch02-sec-concepts</span>
+      </div>
+      <div class="concepts-body"><p><strong>1. 药物作用（Action）≠ 药理效应（Effect），高特异性（Specificity）≠ 高选择性（Selectivity）</strong><br>【高中学段直观类比】把“钥匙插进锁孔旋转”叫<strong>药物作用</strong>（初始分子结合，例如乙酰胆碱与唾液腺 M 受体结合引起构型改变与内质网释放 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="ch02-f18" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）；而门打开后涌出的结果（唾液分泌增加）才叫<strong>药理效应</strong>（表现为兴奋或抑制）。同时，“一把钥匙只配一种锁”叫<strong>特异性</strong>（受体专一性）；但假如这把锁装在了大门、厨房、卫生间和卧室的门上，这把钥匙虽然很专一（高特异性），却一下子打开了全屋所有的门——这就是<span class="cloze-blank">低选择性</span>！典型例子是<strong>阿托品</strong>：它极专一地只阻断 M 胆碱受体（高特异性），但由于心脏、血管、平滑肌、腺体和中枢都分布有 M 受体，用药后效应广泛（<span class="cloze-blank">低选择性</span>）。</p><p><strong>2. 九大不良反应（ADR）分类与“与药理作用是否相关”剖析</strong><br>哪些不良反应属于药物固有药理作用？答案是：<span class="cloze-blank">副作用、毒性反应、后遗效应</span>（通常<strong>可预知</strong>，与剂量或药理选择性有关）以及长期用药后的<span class="cloze-blank">停药反应（反跳现象）</span>和<span class="cloze-blank">耐受性</span>。而<strong>变态反应（过敏反应）</strong><strong>不属于药理作用</strong>，是少数过敏体质者对药物、代谢产物或杂质的免疫反应，<strong>反应程度与剂量无关</strong>，无药理学特异性对抗剂（预防靠问过敏史+皮试+观察）；<strong>特异质反应</strong>则是少数患者先天性遗传异常（如 <span class="cloze-blank">G-6-PD 缺乏</span> 引起溶血性贫血），反应性质异于常人但程度仍与剂量有关。特殊毒性包含“三致”（致突变、致癌、致畸，如沙利度胺致海豹样畸胎）；后遗效应典型代表为苯巴比妥催眠后的“<span class="cloze-blank">宿醉</span>”现象（血药浓度已降至最小有效浓度 MEC 以下仍残存效应）；停药反应代表为长期用<span class="cloze-blank">普萘洛尔</span>突然停药诱发反跳；依赖性分躯体依赖（停药出现<span class="cloze-blank">戒断症状</span>）和精神依赖（仅有渴求无戒断症状，如吸烟）。注意<strong>耐受性</strong>（机体敏感性↓）与<strong>耐药性/抗药性</strong>（病原体或肿瘤细胞敏感性↓）的施动主体差异。</p><p><strong>3. 量反应 vs 质反应量-效曲线，以及为什么 TI 相等不一定同样安全？</strong><br><strong>量反应</strong>针对“同一个体”的连续定量指标（如血压、心率、排钠量），普通坐标呈直方双曲线，半对数坐标呈对称“S”形曲线；评价指标为<strong>效能（<span class="math-inline" data-tex="E_{\max}" data-formula-id="ch02-f19" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</strong>——最大效应高度（“效能高，作用强”，如利尿药中<strong>呋塞米</strong>效能最高）与<strong>效价强度</strong>（引起等效反应的相对剂量/浓度，常看 <span class="math-inline" data-tex="EC_{50}" data-formula-id="ch02-f20" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>，“效价高，用量少”，曲线越靠左效价越高，如<span class="cloze-blank">环戊噻嗪</span>效价最高）。<strong>质反应</strong>针对“一个群体”的全或无阳性率，频数分布呈正态分布、累加曲线呈“S”形，参数为 <span class="math-inline" data-tex="ED_{50}" data-formula-id="ch02-f21" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="LD_{50}" data-formula-id="ch02-f22" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>、<span class="math-inline" data-tex="TD_{50}" data-formula-id="ch02-f23" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>。安全性首先看<span class="cloze-blank">治疗指数 <span class="math-inline" data-tex="TI = LD_{50}/ED_{50}" data-formula-id="ch02-f24" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span></span>（一般要求 <span class="math-inline" data-tex="TI \ge 3" data-formula-id="ch02-f25" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>），但若 A、B 两药的 <span class="math-inline" data-tex="ED_{50}" data-formula-id="ch02-f26" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 和 <span class="math-inline" data-tex="LD_{50}" data-formula-id="ch02-f27" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 相同（即 <span class="math-inline" data-tex="TI" data-formula-id="ch02-f28" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 相等），B 药量-效曲线更平缓时，其 95% 有效量（<span class="math-inline" data-tex="ED_{95}" data-formula-id="ch02-f29" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）可能与 5% 致死量（<span class="math-inline" data-tex="LD_5" data-formula-id="ch02-f30" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）接近甚至重叠！因此必须进一步考察<strong>可靠安全系数（<span class="math-inline" data-tex="\mathrm{CSF} = LD_1/ED_{99}" data-formula-id="ch02-f31" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</strong>与<strong>安全范围（<span class="math-inline" data-tex="LD_5/ED_{95}" data-formula-id="ch02-f32" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</strong>。</p><p><strong>4. 受体机制核心演化：从占领学说到二态学说与偏倚激动剂</strong><br><strong>Clark 占领学说</strong>仅靠亲和力 <span class="math-inline" data-tex="K_D" data-formula-id="ch02-f33" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>（解离常数，与亲和力成反比；亲和力指数 <span class="math-inline" data-tex="pD_2 = -\lg K_D" data-formula-id="ch02-f34" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 与亲和力成正比），无法解释“结合了却不产生效应的拮抗剂”与“储备受体”。<strong>Ariens 修正占领学说</strong>引入第二个条件——<strong>内在活性（<span class="math-inline" data-tex="\alpha" data-formula-id="ch02-f35" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</strong>，决定最大效应：两药亲和力相等时效应取决于内在活性，内在活性相等时取决于亲和力。由此分为：完全激动剂（<span class="math-inline" data-tex="\alpha = 1" data-formula-id="ch02-f36" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）、部分激动剂（<span class="math-inline" data-tex="0 < \alpha < 1" data-formula-id="ch02-f37" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>，单用弱激动，与高浓度完全激动剂合用呈拮抗）、超激动剂（<span class="math-inline" data-tex="\alpha > 1" data-formula-id="ch02-f38" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）与拮抗剂（<span class="math-inline" data-tex="\alpha = 0" data-formula-id="ch02-f39" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）。<strong>竞争性拮抗剂</strong>可逆竞争同一位点，使激动剂量-效曲线<span class="cloze-blank">平行右移（最大效应不变、效价强度降低）</span>，以 <span class="math-inline" data-tex="pA_2" data-formula-id="ch02-f40" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 衡量；<strong>非竞争性拮抗剂</strong>结合不可逆或不同位点，使曲线<span class="cloze-blank">右下移（最大效应降低、效价强度降低）</span>，增加激动剂也无法恢复原最大效应，以 <span class="math-inline" data-tex="pA_2'" data-formula-id="ch02-f41" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 衡量。<strong>二态学说</strong>指出受体在无药时亦存在静息态（<span class="math-inline" data-tex="R" data-formula-id="ch02-f42" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）与活化态（<span class="math-inline" data-tex="R^*" data-formula-id="ch02-f43" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）自发平衡（基础活性）：<strong>反向激动剂</strong>偏向结合静息态 <span class="math-inline" data-tex="R" data-formula-id="ch02-f44" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>，使效应<strong>低于</strong>基础水平（而非仅维持基础水平不变的普通拮抗剂）。<strong>偏倚激动剂</strong>（第 49 页原图）作用于 GPCR 后可选择性偏向激活 <strong>G protein（<span class="math-inline" data-tex="G_\alpha\beta\gamma" data-formula-id="ch02-f45" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）</strong> 通路或 <strong>GRK/<span class="math-inline" data-tex="\beta\text{-arrestin}" data-formula-id="ch02-f46" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span></strong> 通路，有望保留疗效同时剥离不良反应。</p><p><strong>5. 受体调节的临床表现：下调脱敏 vs 上调增敏</strong><br>长期应用<strong>激动剂</strong>（如反复使用异丙肾上腺素吸入治哮喘）会使细胞表面受体数目减少、敏感性下降，称为<span class="cloze-blank">向下调节（受体脱敏）</span>，临床表现为耐受性、疗效减弱；相反，长期应用<strong>拮抗剂</strong>（如冠心病长期服普萘洛尔阻断 <span class="math-inline" data-tex="\beta" data-formula-id="ch02-f47" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 受体）会使细胞代偿性合成更多受体，称为<span class="cloze-blank">向上调节（受体增敏）</span>，一旦突然停药，体内大量内源性儿茶酚胺扑向激增的受体，诱发剧烈反跳甚至心肌缺血加重。</p></div>
+    </section>
+
+    <section id="ch02-sec-formulas" class="section-card">
+      <div class="section-heading">
+        <h2>四、核心公式、药代/药效参数与化学式</h2>
+        <span class="section-kicker">#ch02-sec-formulas</span>
+      </div>
+      <div class="formula-grid">
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">受体占领学说平衡常数、亲和力指数与效应公式</span>
+                <span class="formula-source">2-药效学 影像.pdf#page=40,41</span>
+              </div>
+              <div class="math-display" data-tex="K_D = \frac{k_2}{k_1} = \frac{[D][R]}{[DR]}, \quad pD_2 = -\lg K_D, \quad E = \frac{E_{\max} \cdot [D]}{K_D + [D]}" data-formula-id="ch02-f01" data-source="2-药效学 影像.pdf#page=40,41"></div>
+              <p class="formula-meaning">KD 为药物结合 50% 受体时的摩尔浓度，与亲和力成反比；pD2 为 KD 的负对数，pD2 越大亲和力越强。</p>
+            </div>
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">修正占领学说与内在活性（α）分类判定</span>
+                <span class="formula-source">2-药效学 影像.pdf#page=42,43,44</span>
+              </div>
+              <div class="math-display" data-tex="E = \alpha \cdot \frac{E_{\max} \cdot [D]}{K_D + [D]} \quad (\text{部分激动: } 0&lt;\alpha&lt;1;\; \text{完全激动: } \alpha=1;\; \text{超激动: } \alpha&gt;1;\; \text{拮抗: } \alpha=0)" data-formula-id="ch02-f02" data-source="2-药效学 影像.pdf#page=42,43,44"></div>
+              <p class="formula-meaning">亲和力决定药物与受体结合能力，内在活性 α 决定激活受体产生最大效应的能力。</p>
+            </div>
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">药物安全性三大定量评价指标（TI / CSF / 安全范围）</span>
+                <span class="formula-source">2-药效学 影像.pdf#page=26,27,29</span>
+              </div>
+              <div class="math-display" data-tex="TI = \frac{LD_{50}}{ED_{50}} \; (\text{一般 } TI \ge 3), \quad \mathrm{CSF} = \frac{LD_1}{ED_{99}}, \quad \text{安全范围} = \frac{LD_5}{ED_{95}}" data-formula-id="ch02-f03" data-source="2-药效学 影像.pdf#page=26,27,29"></div>
+              <p class="formula-meaning">TI 反映药物大致安全度；当两药 TI 相等但斜率不同时，必须依靠可靠安全系数（CSF）及安全范围避免高有效剂量与低致死剂量重叠。</p>
+            </div>
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">竞争性拮抗参数 pA2 与非竞争性减活参数 pA2&#x27;</span>
+                <span class="formula-source">2-药效学 影像.pdf#page=45,46,47</span>
+              </div>
+              <div class="math-display" data-tex="pA_2 = -\lg [B] \; (\text{使激动剂浓度加倍才产生原同等效应时的拮抗剂摩尔浓度负对数}), \quad pA_2&#x27; \; (\text{使 } E_{\max} \text{ 减半})" data-formula-id="ch02-f04" data-source="2-药效学 影像.pdf#page=45,46,47"></div>
+              <p class="formula-meaning">pA2 越大，竞争性拮抗药与受体亲和力及拮抗作用越强；非竞争性拮抗剂以 pA2' 表示。</p>
+            </div>
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">GPCR 与跨膜离子信号示例</span>
+                <span class="formula-source">2-药效学 影像.pdf#page=5,34</span>
+              </div>
+              <span class="math-inline" data-tex="\text{ACh} + \text{M受体} \xrightarrow{\text{构型改变}} \text{内质网释放 } \ce{Ca^{2+}} \to \text{唾液分泌}\uparrow \quad ; \quad \text{GPCR } (G_s / G_i) \to \text{AC / PLC / } \ce{Ca^{2+}}, \ce{K+} \text{ 通道}" data-formula-id="ch02-f05" data-source="2-药效学 影像.pdf#page=5,34"></span>
+              <p class="formula-meaning">区分初始“药物作用”（结合与构象/Ca2+释放）与最终“药理效应”（唾液分泌增加），体现 GPCR 第二信使调控。</p>
+            </div></div>
+    </section>
+
+    <section id="ch02-sec-drugs" class="section-card">
+      <div class="section-heading">
+        <h2>五、药物四维精要对比表</h2>
+        <span class="section-kicker">#ch02-sec-drugs</span>
+      </div>
+      <div class="table-scroll">
+        <table class="pharma-table">
+          <thead>
+            <tr>
+              <th>代表药物</th>
+              <th>作用机制</th>
+              <th>临床应用</th>
+              <th>不良反应与禁忌</th>
+            </tr>
+          </thead>
+          <tbody><tr><td><strong><span class="cloze-blank">阿托品</span>（高特异性低选择性示例）</strong></td><td>高度专一地阻断 M 胆碱受体（高特异性），但 M 受体广泛分布于多器官，故呈现<span class="cloze-blank">低选择性</span></td><td>临床按需利用其某一效应（如扩瞳、解痉）时，其余效应即为副作用</td><td>心率加快、口干、扩瞳、抑制胃肠蠕动与排尿（随用药目的变化而相互转化）</td></tr><tr><td><strong><span class="cloze-blank">苯巴比妥</span>（后遗效应代表）</strong></td><td>增强 GABA 介导的 <span class="math-inline" data-tex="\ce{Cl-}" data-formula-id="ch02-f48" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 内流，镇静催眠药且体内半衰期长</td><td>失眠催眠与抗惊厥、抗癫痫</td><td>次日血药浓度已降至最小有效浓度（MEC）以下仍遗留困倦乏力（“<span class="cloze-blank">宿醉</span>”后遗效应）</td></tr><tr><td><strong><span class="cloze-blank">普萘洛尔</span>（停药反应/上调增敏代表）</strong></td><td>非选择性竞争性阻断 <span class="math-inline" data-tex="\beta" data-formula-id="ch02-f49" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 肾上腺素受体；长期阻断引起受体数目代偿性<span class="cloze-blank">向上调节</span>（增敏）</td><td>冠心病、心绞痛、高血压、心律失常</td><td>长期用药后突然停药可致<span class="cloze-blank">反跳现象</span>（停药反应），诱发心绞痛或血压剧烈回升</td></tr><tr><td><strong><span class="cloze-blank">异丙肾上腺素</span>（下调脱敏代表）</strong></td><td>激动 <span class="math-inline" data-tex="\beta_1/\beta_2" data-formula-id="ch02-f50" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 受体舒张支气管；长期反复使用诱导受体数目减少（<span class="cloze-blank">向下调节/脱敏</span>）</td><td>支气管哮喘急性缓解、房室传导阻滞</td><td>连续吸入后疗效逐渐减弱甚至产生耐受性；心悸、心动过速</td></tr><tr><td><strong><span class="cloze-blank">呋塞米</span> vs <span class="cloze-blank">环戊噻嗪</span>（量效图对比）</strong></td><td>课件第 22 页经典量效对比：呋塞米抑制髓袢、环戊噻嗪/氢氯噻嗪/氯塞米抑制远曲小管</td><td>利尿排钠治疗水肿</td><td><strong>呋塞米效能（<span class="math-inline" data-tex="E_{\max}" data-formula-id="ch02-f51" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>）最高</strong>（排钠量最大）；<strong>环戊噻嗪效价强度最高</strong>（0.1–1 mg 即可显效，用量最少）</td></tr><tr><td><strong><span class="cloze-blank">沙利度胺</span>（特殊毒性代表） / G-6-PD 缺乏溶血药</strong></td><td>沙利度胺干扰胚胎发育导致特殊毒性“三致”（致畸）；强氧化性药物在先天性 G-6-PD 缺乏者诱发红细胞破裂</td><td>警示药源性毒性反应与遗传性特异质反应</td><td>沙利度胺致<span class="cloze-blank">海豹样畸胎</span>；G-6-PD 缺乏者接触氧化性药致<span class="cloze-blank">溶血性贫血</span>（程度与剂量相关）</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ch02-sec-hooks" class="section-card">
+      <div class="section-heading">
+        <h2>六、记忆口诀与药名词根规律</h2>
+        <span class="section-kicker">#ch02-sec-hooks</span>
+      </div>
+      
+        <div class="hook-card">
+          <h3>效能 vs 效价强度：量效曲线坐标一眼辨别</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>在半对数坐标量-效曲线中，纵轴代表效应强度极限（受内在活性 α 决定），横轴代表产生同等效应所需的对数剂量/浓度（受亲和力与生物利用度影响）。</div>
+          <div class="hook-mnemonic">“比高度看效能（顶棚高=药效强，如呋塞米）；比左右看效价（越靠左=用量少=效价高，如环戊噻嗪）”。</div>
+          <div class="hook-verify">课件参考：第21–22页原图（ch02-p22-diuretics-potency-efficacy.png）：横轴从左到右依次为环戊噻嗪(0.1–1 mg)、氢氯噻嗪(3–30 mg)、呋塞米(10–300 mg)、氯塞米(100–1000 mg)，其中呋塞米纵轴峰顶最高，环戊噻嗪最靠左。</div>
+        </div>
+        <div class="hook-card">
+          <h3>九大不良反应与“剂量/药理作用/可预知性”分类法</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>判断某不良反应能否预知、是否与剂量相关，核心看它是“药理作用的延伸或身体代偿”还是“免疫介导/遗传异常”。</div>
+          <div class="hook-mnemonic">“副毒后停耐，药理延伸可预知（且多看剂量）；变态免疫不看量，特异遗传却看量”。</div>
+          <div class="hook-verify">课件参考：第10–16、53页：副作用、毒性反应、后遗效应均属药理作用且可预知；变态反应不属于药理作用且与剂量无关；特异质反应由先天遗传异常所致（如G-6-PD缺乏）但程度与剂量有关。</div>
+        </div>
+        <div class="hook-card">
+          <h3>竞争性 vs 非竞争性拮抗剂 vs 反向激动剂曲线口诀</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>竞争性拮抗剂可被更高浓度激动剂“挤掉”，所以最高效应不变；非竞争性拮抗剂拆了部分受体或锁死异构位点，增加激动剂也救不回原顶棚；反向激动剂则专门偏爱静息态受体，把基础活性往下拉。</div>
+          <div class="hook-mnemonic">“竞争平右移、顶不变（pA2）；非竞右下移、顶塌陷（pA2'）；普通拮抗守基线，反向激动向下压”。</div>
+          <div class="hook-verify">课件参考：第45–48页及第48页二态学说曲线图（ch02-p48-inverse-agonist-two-state.png）：竞争性平行右移 Emax 不变；非竞争性 Emax 降低、右移；反向激动剂低于 100% 基础线。</div>
+        </div>
+        <div class="hook-card">
+          <h3>四大受体类型与配体记忆锚点</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>细胞信号转导从毫秒级（直接开离子闸门）、秒级（GPCR 二级信使）、分钟级（激酶磷酸化级联）到小时级（核内转录调控）依次变慢但效应渐趋持久。</div>
+          <div class="hook-mnemonic">“离子门快（N-ACh/GABA/谷氨酸）；GPCR 最常见（肾上腺素/DA/M/阿片/5-HT）；酪氨酸酶胰生因；胞内核调两类素（甾体皮质性激素+甲状腺素/Vit D）”。</div>
+          <div class="hook-verify">课件参考：第33–37页四大受体类型及原文所列全部配体。</div>
+        </div>
+    </section>
+
+    <section id="ch02-sec-figures" class="section-card">
+      <div class="section-heading">
+        <h2>七、课件原图精解与灯箱图库</h2>
+        <span class="section-kicker">#ch02-sec-figures</span>
+      </div>
+      <div class="figure-grid">
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p20-graded-dose-response.png" data-lightbox-caption="量反应量-效曲线（普通坐标直方双曲线 vs 半对数坐标对称 S 形曲线）" data-lightbox-source="2-药效学 影像.pdf#page=20">
+                <img src="sources/ch02-p20-graded-dose-response.png" alt="量反应量-效曲线（普通坐标直方双曲线 vs 半对数坐标对称 S 形曲线）" loading="lazy">
+              </button>
+              <figcaption>量反应量-效曲线（普通坐标直方双曲线 vs 半对数坐标对称 S 形曲线）<span class="figure-source-tag">2-药效学 影像.pdf#page=20</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p21-efficacy-ec50.png" data-lightbox-caption="效能（Emax）、半最大效应浓度（EC50）与效价强度曲线解析" data-lightbox-source="2-药效学 影像.pdf#page=21">
+                <img src="sources/ch02-p21-efficacy-ec50.png" alt="效能（Emax）、半最大效应浓度（EC50）与效价强度曲线解析" loading="lazy">
+              </button>
+              <figcaption>效能（Emax）、半最大效应浓度（EC50）与效价强度曲线解析<span class="figure-source-tag">2-药效学 影像.pdf#page=21</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p22-diuretics-potency-efficacy.png" data-lightbox-caption="常用利尿药效能与效价强度对比（呋塞米效能最高，环戊噻嗪效价最高）" data-lightbox-source="2-药效学 影像.pdf#page=22">
+                <img src="sources/ch02-p22-diuretics-potency-efficacy.png" alt="常用利尿药效能与效价强度对比（呋塞米效能最高，环戊噻嗪效价最高）" loading="lazy">
+              </button>
+              <figcaption>常用利尿药效能与效价强度对比（呋塞米效能最高，环戊噻嗪效价最高）<span class="figure-source-tag">2-药效学 影像.pdf#page=22</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p23-quantal-dose-response.png" data-lightbox-caption="质反应累加量-效曲线（S形）与频数正态分布曲线（ED50/LD50）" data-lightbox-source="2-药效学 影像.pdf#page=23">
+                <img src="sources/ch02-p23-quantal-dose-response.png" alt="质反应累加量-效曲线（S形）与频数正态分布曲线（ED50/LD50）" loading="lazy">
+              </button>
+              <figcaption>质反应累加量-效曲线（S形）与频数正态分布曲线（ED50/LD50）<span class="figure-source-tag">2-药效学 影像.pdf#page=23</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p27-therapeutic-index-csf.png" data-lightbox-caption="A药与B药 TI 相等但斜率不同时的安全范围（LD5/ED95）与可靠安全系数（LD1/ED99）对比" data-lightbox-source="2-药效学 影像.pdf#page=27">
+                <img src="sources/ch02-p27-therapeutic-index-csf.png" alt="A药与B药 TI 相等但斜率不同时的安全范围（LD5/ED95）与可靠安全系数（LD1/ED99）对比" loading="lazy">
+              </button>
+              <figcaption>A药与B药 TI 相等但斜率不同时的安全范围（LD5/ED95）与可靠安全系数（LD1/ED99）对比<span class="figure-source-tag">2-药效学 影像.pdf#page=27</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p40-receptor-occupancy.png" data-lightbox-caption="受体占领学说平衡解离常数 KD 与最大效应比例推导" data-lightbox-source="2-药效学 影像.pdf#page=40">
+                <img src="sources/ch02-p40-receptor-occupancy.png" alt="受体占领学说平衡解离常数 KD 与最大效应比例推导" loading="lazy">
+              </button>
+              <figcaption>受体占领学说平衡解离常数 KD 与最大效应比例推导<span class="figure-source-tag">2-药效学 影像.pdf#page=40</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p45-competitive-antagonist.png" data-lightbox-caption="竞争性拮抗剂使激动剂量-效曲线平行右移（Emax不变、效价降低）" data-lightbox-source="2-药效学 影像.pdf#page=45">
+                <img src="sources/ch02-p45-competitive-antagonist.png" alt="竞争性拮抗剂使激动剂量-效曲线平行右移（Emax不变、效价降低）" loading="lazy">
+              </button>
+              <figcaption>竞争性拮抗剂使激动剂量-效曲线平行右移（Emax不变、效价降低）<span class="figure-source-tag">2-药效学 影像.pdf#page=45</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p46-pa2-antagonism.png" data-lightbox-caption="拮抗参数 pA2 定义及 10 mM→20 mM 浓度加倍计算示意图" data-lightbox-source="2-药效学 影像.pdf#page=46">
+                <img src="sources/ch02-p46-pa2-antagonism.png" alt="拮抗参数 pA2 定义及 10 mM→20 mM 浓度加倍计算示意图" loading="lazy">
+              </button>
+              <figcaption>拮抗参数 pA2 定义及 10 mM→20 mM 浓度加倍计算示意图<span class="figure-source-tag">2-药效学 影像.pdf#page=46</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p47-noncompetitive-antagonist.png" data-lightbox-caption="非竞争性拮抗剂使量-效曲线右移且 Emax 明显下降" data-lightbox-source="2-药效学 影像.pdf#page=47">
+                <img src="sources/ch02-p47-noncompetitive-antagonist.png" alt="非竞争性拮抗剂使量-效曲线右移且 Emax 明显下降" loading="lazy">
+              </button>
+              <figcaption>非竞争性拮抗剂使量-效曲线右移且 Emax 明显下降<span class="figure-source-tag">2-药效学 影像.pdf#page=47</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p48-inverse-agonist-two-state.png" data-lightbox-caption="二态学说（R ⇄ R*）与反向激动剂降低基础自发活性曲线" data-lightbox-source="2-药效学 影像.pdf#page=48">
+                <img src="sources/ch02-p48-inverse-agonist-two-state.png" alt="二态学说（R ⇄ R*）与反向激动剂降低基础自发活性曲线" loading="lazy">
+              </button>
+              <figcaption>二态学说（R ⇄ R*）与反向激动剂降低基础自发活性曲线<span class="figure-source-tag">2-药效学 影像.pdf#page=48</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch02-p49-biased-agonist.png" data-lightbox-caption="偏倚激动剂选择性激活 GRK/β-arrestin 与 G protein 通路示意图（纯图转录）" data-lightbox-source="2-药效学 影像.pdf#page=49">
+                <img src="sources/ch02-p49-biased-agonist.png" alt="偏倚激动剂选择性激活 GRK/β-arrestin 与 G protein 通路示意图（纯图转录）" loading="lazy">
+              </button>
+              <figcaption>偏倚激动剂选择性激活 GRK/β-arrestin 与 G protein 通路示意图（纯图转录）<span class="figure-source-tag">2-药效学 影像.pdf#page=49</span></figcaption>
+            </figure></div>
+    </section>
+
+    <section id="ch02-sec-flashcards" class="section-card">
+      <div class="section-heading">
+        <h2>八、主动回忆闪卡与章节掌握度自查</h2>
+        <span class="section-kicker">#ch02-sec-flashcards</span>
+      </div>
+      <div class="flashcard-list">
+        <details id="ch02-fc-01" class="flashcard">
+          <summary>为什么阿托品“特异性很高，选择性却很低”？这与副作用有何关系？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>特异性指药物对受体的专一性，阿托品几乎只阻断 M 胆碱受体（高特异性）；选择性指效应的组织器官专一性，因 M 受体广泛分布于心脏、腺体、平滑肌和 CNS，阿托品同时影响多个器官（低选择性）。选择性低是药物在治疗剂量下产生固有副作用的根本原因。</div>
+            <div class="flashcard-hint">💡 机制提示：一把专一钥匙插进全身多扇同一型号的锁</div>
+          </div>
+        </details>
+        <details id="ch02-fc-02" class="flashcard">
+          <summary>比较量反应与质反应的曲线形态、评价参数，并说明为何两药 TI 相等时安全性仍可能不同？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>量反应（同一个体连续数值）在半对数坐标呈对称 S 形，参数为效能 Emax 和效价强度（EC50）。质反应（群体全或无阳性率）频数呈正态分布、累加呈 S 形，参数为 ED50、LD50、TI=LD50/ED50。若两药 TI 相等但曲线斜率不同，斜率平缓者（如 B 药）ED95 与 LD5 可能相互接近甚至重叠，故必须以可靠安全系数（CSF = LD1/ED99）和安全范围（LD5/ED95）补充评价。</div>
+            <div class="flashcard-hint">💡 机制提示：看清第27页红线 B 药平缓曲线：中间 50% 间距一样，但两头尾巴快碰头了</div>
+          </div>
+        </details>
+        <details id="ch02-fc-03" class="flashcard">
+          <summary>在亲和力、内在活性和量-效曲线改变方面，完全激动剂、部分激动剂、竞争性拮抗剂、非竞争性拮抗剂和反向激动剂有何区别？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>均有亲和力。内在活性方面：完全激动剂 α=1；部分激动剂 0<α<1；拮抗剂 α=0。竞争性拮抗剂可逆竞争同一位点，使激动剂曲线平行右移（Emax不变），用 pA2 评估；非竞争性拮抗剂结合不可逆或不同位点，使曲线右下移（Emax下降），用 pA2' 评估；反向激动剂在二态学说（R ⇄ R*）下偏向稳定静息态 R，使效应低于基础自发活性（普通拮抗剂仅阻断激动剂而不改变基础活性）。</div>
+            <div class="flashcard-hint">💡 机制提示：全/部/超（α>0）；竞争平右移、非竞塌顶棚、反向往下压</div>
+          </div>
+        </details>
+        <details id="ch02-fc-04" class="flashcard">
+          <summary>什么是 KD、pD2 与 pA2？它们的数值大小与亲和力有什么关系？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>KD 是解离常数（结合 50% 受体时的药物摩尔浓度），KD 越大亲和力越小（成反比）；pD2 = -lg KD 为亲和力指数，pD2 越大亲和力越大（成正比）。pA2 是拮抗参数（使激动剂浓度加倍才产生原有相同效应的竞争性拮抗剂摩尔浓度负对数），pA2 越大代表竞争性拮抗剂亲和力及拮抗作用越强。</div>
+            <div class="flashcard-hint">💡 机制提示：带小写的 p 就是负对数（-lg），负对数越大代表只需越低浓度就能起效/占领</div>
+          </div>
+        </details>
+        <details id="ch02-fc-05" class="flashcard">
+          <summary>什么是受体的向下调节（脱敏）与向上调节（增敏）？各举一例说明临床意义。</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>长期应用激动剂导致受体数目减少、疗效减弱，称为向下调节/脱敏（产生耐受性，如长期用异丙肾上腺素治疗哮喘）；长期应用拮抗剂导致受体数目代偿性增多、敏感性升高，称为向上调节/增敏（如长期服普萘洛尔治冠心病突然停药引发反跳现象/停药反应）。</div>
+            <div class="flashcard-hint">💡 机制提示：总被刺激就“撤锁躲避”（脱敏）；总被堵住就“多造新锁”（增敏）</div>
+          </div>
+        </details></div>
+      <h3 style="margin-top:18px;">考纲要点掌握度打卡（自动保存至本地）</h3>
+      <div style="display:flex;align-items:center;gap:12px;margin:8px 0;">
+        <span class="badge badge-master" data-mastery-counter>已掌握 0 / 5 (0%)</span>
+        <div class="progress-track" style="flex:1;"><div class="progress-fill" data-mastery-bar style="width:0%"></div></div>
+      </div>
+      <div class="mastery-list">
+        <label id="ch02-m-01" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch02-m-01">
+          <span>准确区分副作用、毒性反应、后遗效应、停药反应、变态反应、特异质反应、耐受性、耐药性与依赖性</span>
+        </label>
+        <label id="ch02-m-02" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch02-m-02">
+          <span>掌握量反应（效能 Emax、效价强度 EC50）与质反应（ED50、LD50、TI、CSF、安全范围）参数计算及曲线解读</span>
+        </label>
+        <label id="ch02-m-03" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch02-m-03">
+          <span>理解高特异性≠高选择性、药物作用≠药理效应及对因/对症治疗的临床意义</span>
+        </label>
+        <label id="ch02-m-04" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch02-m-04">
+          <span>精通占领学说与修正占领学说（KD、pD2、亲和力、内在活性 α）及各类激动剂/拮抗剂/反向激动剂/偏倚激动剂</span>
+        </label>
+        <label id="ch02-m-05" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch02-m-05">
+          <span>熟悉四大受体类型与配体代表，以及受体上调增敏和下调脱敏的临床实例</span>
+        </label></div>
+    </section>
+
+    <section id="ch02-sec-pitfalls" class="section-card">
+      <div class="section-heading">
+        <h2>九、本章高频易错点与双向复习直达</h2>
+        <span class="section-kicker">#ch02-sec-pitfalls</span>
+      </div>
+      <div class="pitfall-callout" style="margin-bottom:10px;"><strong>把“效价强度高”误当成“药效强（效能高）”：</strong>第 22 页原图强调“<strong>效能高，作用强；效价高，用量少</strong>”。例如呋塞米排钠最大效应远高于环戊噻嗪（效能最高），但环戊噻嗪只需 0.1–1 mg 就能起效（效价强度最高）。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>把“高特异性”等同于“高选择性”：</strong>特异性看受体专一性，选择性看组织器官专一性。阿托品专一阻断 M 受体（高特异性），但全身多器官均有 M 受体导致效应广泛（<strong>低选择性</strong>），产生多种副作用。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>忽略特异质反应与变态反应对剂量的不同依赖：</strong>两者都仅发生在少数特殊体质人群中，但<strong>变态反应（过敏）不属于药理作用且程度与剂量无关</strong>；<strong>特异质反应由先天遗传异常（如 G-6-PD 缺乏）引起，反应程度与剂量有关</strong>。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>TI 数值相同误判为安全性一致：</strong>当 A、B 两药 <span class="math-inline" data-tex="TI = LD_{50}/ED_{50}" data-formula-id="ch02-f52" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 相等时，斜率平缓的药物底部 <span class="math-inline" data-tex="ED_{95}" data-formula-id="ch02-f53" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 与 <span class="math-inline" data-tex="LD_5" data-formula-id="ch02-f54" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 间距更窄，危险性更大，须比较 <span class="math-inline" data-tex="\mathrm{CSF} = LD_1/ED_{99}" data-formula-id="ch02-f55" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 与安全范围 <span class="math-inline" data-tex="LD_5/ED_{95}" data-formula-id="ch02-f56" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span>。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>混淆部分激动剂、拮抗剂与反向激动剂的曲线特征：</strong>竞争性拮抗剂使曲线<strong>平行右移且 Emax 不变</strong>；非竞争性拮抗剂使曲线<strong>右下移且 Emax 下降</strong>；反向激动剂（<span class="math-inline" data-tex="\alpha < 0" data-formula-id="ch02-f57" data-source="2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入"></span> 或偏向静息态 R）会使效应降到<strong>基础自发活性以下</strong>。</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
+        <a class="btn btn-primary" href="bank-01-general-ans.html#bank01-ch02">前往本章题库刷题（板块一：总论与传出神经系统）→</a>
+        <a class="btn" href="pitfalls-master.html#pitfall-ch02">查看全书易错点总汇对应章节 →</a>
+      </div>
+    </section>
+
+    <section id="ch02-sec-sources" class="section-card">
+      <div class="section-heading">
+        <h2>十、课件来源与核验记录</h2>
+        <span class="section-kicker">#ch02-sec-sources</span>
+      </div>
+      <p>2-药效学 影像.pdf（共55页，重庆医科大学药理学系袁梽漪主讲）+ 思维导图 药物效应动力学-2.md / mindmap-ch02.png（2885×3102）已完整并入</p>
+      <p style="font-size:0.86rem;color:var(--ink-muted);margin-bottom:0;">
+        核验标准：依据原始教学课件、随附 Markdown 及原图逐条比对药名、受体亚型、公式符号与禁忌证；纯图版幻灯片均已完整归档并转录关键结论。
+      </p>
+    </section>
+  </main>
+</div>
+
+<div id="pharma-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption-text" data-no-search hidden>
+  <div class="lightbox-dialog">
+    <div class="lightbox-toolbar">
+      <strong style="font-size:0.9rem;">原图高清查看</strong>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-sm" data-lightbox-zoom>🔍 放大原图</button>
+        <button type="button" class="btn btn-sm" data-lightbox-close aria-label="关闭原图弹窗">✕ 关闭</button>
+      </div>
+    </div>
+    <div class="lightbox-body" data-lightbox-body>
+      <img data-lightbox-img alt="课件原图预览">
+    </div>
+    <div class="lightbox-caption">
+      <div id="lightbox-caption-text" data-lightbox-caption></div>
+      <div class="figure-source-tag" data-lightbox-source></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

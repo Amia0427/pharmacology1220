@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="zh-CN" data-study-kind="index" data-template-version="1" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>药理学离线学习门户 · 药理学离线学习库</title>
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/pharma.css">
+  <script defer src="assets/vendor/katex/katex.min.js"></script>
+  <script defer src="assets/vendor/katex/mhchem.min.js"></script>
+  <script defer src="assets/study-flow/v1/search-index.js"></script>
+  <script defer src="assets/js/pharma-core.js"></script>
+  <script defer src="assets/js/pharma-index.js"></script>
+</head>
+<body>
+<header class="site-header" data-no-search>
+  <div class="header-inner">
+    <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-btn aria-label="切换菜单">☰ 目录</button>
+    <a class="brand-link" href="index.html">
+      <span class="brand-mark" aria-hidden="true">药</span>
+      <span>药理学 · 临床参考学习库</span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      <a class="nav-pill is-active" href="index.html">学习门户</a>
+      <a class="nav-pill" href="pitfalls-master.html">易错与对比总汇</a>
+      <a class="nav-pill" href="bank-01-general-ans.html">总论/传出题库</a>
+      <a class="nav-pill" href="bank-03-cardiovascular.html">心血管题库</a>
+      <a class="nav-pill" href="bank-05-chemo.html">化疗抗菌题库</a>
+    </nav>
+    <div class="header-search">
+      <div class="search-input-wrap">
+        <label class="sr-only" for="pharma-search-input">搜索知识点或题库</label>
+        <input id="pharma-search-input" class="search-input" type="search" placeholder="搜索药名、机制、公式、题干…" data-search-input autocomplete="off">
+        <button type="button" class="search-clear-btn" data-search-clear aria-label="清空搜索">✕</button>
+      </div>
+      <label class="sr-only" for="pharma-search-scope">搜索范围</label>
+      <select id="pharma-search-scope" class="search-scope-select" data-search-scope>
+        <option value="all">全学习库</option>
+        <option value="page">本页</option>
+      </select>
+      <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 深色模式</button>
+    </div>
+  </div>
+</header>
+
+<div class="search-results-panel" data-search-results data-no-search hidden></div>
+<button type="button" class="sidebar-reopen-pill" data-sidebar-reopen data-sidebar-open data-no-search>☰ 打开目录</button>
+<div class="drawer-backdrop" data-drawer-backdrop data-no-search></div>
+
+<div class="page-shell">
+  <aside class="sidebar" data-no-search aria-label="页面导航目录">
+    <div class="sidebar-top">
+      <span class="sidebar-title">本页导航</span>
+      <button type="button" class="sidebar-collapse-btn" data-sidebar-collapse>关闭目录</button>
+    </div>
+    
+    <div class="toc-group-label">学习门户</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#index-sec-overview">学习总览与进度</a></li>
+      <li><a class="toc-link" href="#index-sec-blocks">五大系统板块与题库</a></li>
+      <li><a class="toc-link" href="#index-sec-chapters">27 章完整知识矩阵</a></li>
+      <li><a class="toc-link" href="#index-sec-tools">高频易错与快速入口</a></li>
+    </ul>
+    <div class="toc-group-label">直达题库</div>
+    <ul class="toc-list"><li><a class="toc-link" href="bank-01-general-ans.html">板块一：总论与传出神经系统</a></li><li><a class="toc-link" href="bank-02-cns.html">板块二：中枢神经系统与解热镇痛抗炎药</a></li><li><a class="toc-link" href="bank-03-cardiovascular.html">板块三：心血管与肾脏系统</a></li><li><a class="toc-link" href="bank-04-endocrine-blood.html">板块四：自体活性物质、内分泌与血液系统</a></li><li><a class="toc-link" href="bank-05-chemo.html">板块五：化学治疗药物（抗菌与抗肿瘤）</a></li>
+      <li><a class="toc-link" href="pitfalls-master.html">全书易错与对比总汇</a></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    
+    <section id="index-sec-overview" class="hero-banner">
+      <div class="hero-kicker">
+        <span class="badge badge-accent">纯离线 34 页临床医学期刊风格学习库</span>
+        <span>·</span>
+        <span>27 章讲义 + 4 份思维导图归并 + 594 题</span>
+      </div>
+      <h1>《药理学》多学科整合离线复习库与交互题库</h1>
+      <p class="hero-subtitle">整理课程课件核心知识点、公式机制（本地 KaTeX + mhchem）、四维药物对比、记忆口诀、挖空背诵与五大系统客观题/临床病例精析。</p>
+      <div class="bank-dashboard" style="margin-top:16px;" data-no-search>
+        <div class="stat-tile">
+          <div class="stat-label">全书考纲要点掌握</div>
+          <div class="stat-value" data-global-mastery-text>0 / 157 (0%)</div>
+          <div class="progress-track" style="margin-top:6px;"><div class="progress-fill" data-global-mastery-bar style="width:0%"></div></div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-label">全库累计刷题</div>
+          <div class="stat-value" data-global-quiz-text>0 / 594</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-label">综合正确率</div>
+          <div class="stat-value" data-global-accuracy-text>—</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-label">错题本 / 收藏夹</div>
+          <div class="stat-value"><span data-global-wrong-text>0</span> / <span data-global-fav-text>0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="index-sec-blocks" class="section-card">
+      <div class="section-heading">
+        <h2>五大药理系统板块与交互题库</h2>
+        <span class="section-kicker">#index-sec-blocks</span>
+      </div>
+      <div class="block-grid">
+        <article class="portal-card" data-bank-card="bank01" data-question-count="132">
+          <div class="portal-card-title">板块一：总论与传出神经系统</div>
+          <div class="portal-card-meta">第 01–06 章（绪论、药效学、药代学、传出神经概论、胆碱能与肾上腺素能药物）</div>
+          <div class="portal-card-meta" data-bank-progress-text>已做 0 / 132 · 正确率 —</div>
+          <div class="progress-track"><div class="progress-fill" data-bank-progress-bar style="width:0%"></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;"><a class="badge badge-muted" href="chapter-01-intro.html">第一章</a> <a class="badge badge-muted" href="chapter-02-pharmacodynamics.html">第二章</a> <a class="badge badge-muted" href="chapter-03-pharmacokinetics.html">第三章</a> <a class="badge badge-muted" href="chapter-04-ans-intro.html">第四章</a> <a class="badge badge-muted" href="chapter-05-cholinergic.html">第五章</a> <a class="badge badge-muted" href="chapter-06-adrenergic.html">第六章</a></div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="bank-01-general-ans.html">进入板块题库（132题）→</a>
+          </div>
+        </article>
+        <article class="portal-card" data-bank-card="bank02" data-question-count="88">
+          <div class="portal-card-title">板块二：中枢神经系统与解热镇痛抗炎药</div>
+          <div class="portal-card-meta">第 09、11、12、13 章（镇静催眠药、精神障碍用药、镇痛药、解热镇痛抗炎药）</div>
+          <div class="portal-card-meta" data-bank-progress-text>已做 0 / 88 · 正确率 —</div>
+          <div class="progress-track"><div class="progress-fill" data-bank-progress-bar style="width:0%"></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;"><a class="badge badge-muted" href="chapter-09-sedative-hypnotic.html">第九章</a> <a class="badge badge-muted" href="chapter-11-psychotropic.html">第十一章</a> <a class="badge badge-muted" href="chapter-12-analgesics.html">第十二章</a> <a class="badge badge-muted" href="chapter-13-nsaids.html">第十三章</a></div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="bank-02-cns.html">进入板块题库（88题）→</a>
+          </div>
+        </article>
+        <article class="portal-card" data-bank-card="bank03" data-question-count="88">
+          <div class="portal-card-title">板块三：心血管与肾脏系统</div>
+          <div class="portal-card-meta">第 15、16、18、20 章（利尿脱水药、抗高血压药、抗心绞痛药、抗心力衰竭药）</div>
+          <div class="portal-card-meta" data-bank-progress-text>已做 0 / 88 · 正确率 —</div>
+          <div class="progress-track"><div class="progress-fill" data-bank-progress-bar style="width:0%"></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;"><a class="badge badge-muted" href="chapter-15-diuretics.html">第十五章</a> <a class="badge badge-muted" href="chapter-16-antihypertensive.html">第十六章</a> <a class="badge badge-muted" href="chapter-18-antianginal.html">第十八章</a> <a class="badge badge-muted" href="chapter-20-heart-failure.html">第廿章</a></div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="bank-03-cardiovascular.html">进入板块题库（88题）→</a>
+          </div>
+        </article>
+        <article class="portal-card" data-bank-card="bank04" data-question-count="110">
+          <div class="portal-card-title">板块四：自体活性物质、内分泌与血液系统</div>
+          <div class="portal-card-meta">第 21–25 章（自体活性物质、糖皮质激素、降糖药、甲状腺药、血液与造血用药）</div>
+          <div class="portal-card-meta" data-bank-progress-text>已做 0 / 110 · 正确率 —</div>
+          <div class="progress-track"><div class="progress-fill" data-bank-progress-bar style="width:0%"></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;"><a class="badge badge-muted" href="chapter-21-autacoids.html">第廿一章</a> <a class="badge badge-muted" href="chapter-22-glucocorticoids.html">第廿二章</a> <a class="badge badge-muted" href="chapter-23-antidiabetic.html">第廿三章</a> <a class="badge badge-muted" href="chapter-24-thyroid.html">第廿四章</a> <a class="badge badge-muted" href="chapter-25-hematologic.html">第廿五章</a></div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="bank-04-endocrine-blood.html">进入板块题库（110题）→</a>
+          </div>
+        </article>
+        <article class="portal-card" data-bank-card="bank05" data-question-count="176">
+          <div class="portal-card-title">板块五：化学治疗药物（抗菌与抗肿瘤）</div>
+          <div class="portal-card-meta">第 31–37、41 章（抗菌概论、β-内酰胺、大环内酯、氨基糖苷、四环素氯霉素、合成抗菌药、抗结核、抗恶性肿瘤）</div>
+          <div class="portal-card-meta" data-bank-progress-text>已做 0 / 176 · 正确率 —</div>
+          <div class="progress-track"><div class="progress-fill" data-bank-progress-bar style="width:0%"></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;"><a class="badge badge-muted" href="chapter-31-antimicrobial-intro.html">第卅一章</a> <a class="badge badge-muted" href="chapter-32-beta-lactams.html">第卅二章</a> <a class="badge badge-muted" href="chapter-33-macrolides.html">第卅三章</a> <a class="badge badge-muted" href="chapter-34-aminoglycosides.html">第卅四章</a> <a class="badge badge-muted" href="chapter-35-tetracyclines.html">第卅五章</a> <a class="badge badge-muted" href="chapter-36-synthetic-antibacterials.html">第卅六章</a> <a class="badge badge-muted" href="chapter-37-antituberculosis.html">第卅七章</a> <a class="badge badge-muted" href="chapter-41-antineoplastic.html">第四十一章</a></div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="bank-05-chemo.html">进入板块题库（176题）→</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="index-sec-chapters" class="section-card">
+      <div class="section-heading">
+        <h2>27 章完整知识卡片矩阵</h2>
+        <span class="section-kicker">#index-sec-chapters</span>
+      </div>
+      <div class="chapter-grid">
+        <article class="portal-card" data-chapter-card="ch01" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 4）</span>
+          </div>
+          <div class="portal-card-title">第一章 绪论</div>
+          <div class="portal-card-meta">药理学研究对象与双翼学科（PD/PK）、药物与毒物剂量转化、新药研发临床分期、撤市药警示及影像药理学交叉前沿</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-01-intro.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch01">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch01">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch02" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第二章 药物效应动力学</div>
+          <div class="portal-card-meta">药物作用基本规律、九大不良反应本质与处置、量效/质效曲线与安全性指标（TI/CSF）、四大受体类型及亲和力/内在活性学说</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-02-pharmacodynamics.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch02">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch02">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch03" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第三章 药物代谢动力学</div>
+          <div class="portal-card-meta">跨膜转运与离子障计算、ADME体内过程（首关消除/肝肠循环/CYP450）、一级与零级消除动力学、稳态血药浓度及对比剂PK决策</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-03-pharmacokinetics.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch03">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch03">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch04" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 3）</span>
+          </div>
+          <div class="portal-card-title">第四章 传出神经系统药理概论</div>
+          <div class="portal-card-meta">传出神经解剖与递质分类、ACh与NA生物合成与失活、M/N/α/β受体亚型分布及生理效应总纲</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-04-ans-intro.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch04">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch04">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch05" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 9）</span>
+          </div>
+          <div class="portal-card-title">第五章 拟胆碱药和抗胆碱药</div>
+          <div class="portal-card-meta">毛果芸香碱眼部机制、新斯的明与有机磷中毒解救（阿托品+解磷定）、阿托品/山莨菪碱/东莨菪碱及两类肌松药对比</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-05-cholinergic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch05">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch05">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch06" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块一</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 9）</span>
+          </div>
+          <div class="portal-card-title">第六章 肾上腺素受体激动药和拮抗药</div>
+          <div class="portal-card-meta">儿茶酚胺构效关系、NA/Adr/DA/ISOP心血管与双相翻转效应、酚妥拉明及β受体拮抗药机制与应用</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-06-adrenergic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch06">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch06">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch09" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块二</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 4）</span>
+          </div>
+          <div class="portal-card-title">第九章 镇静催眠药</div>
+          <div class="portal-card-meta">GABA-A受体氯通道调控机制、苯二氮䓬类与巴比妥类深度对比、Z-drugs及中毒解救原则</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-09-sedative-hypnotic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch09">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch09">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch11" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块二</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 2）</span>
+          </div>
+          <div class="portal-card-title">第十一章 精神障碍治疗药物</div>
+          <div class="portal-card-meta">脑内四条DA通路与一/二代抗精神病药、抗抑郁药（TCAs/SSRIs/SNRIs/MAOIs）及碳酸锂机制与中毒监测</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-11-psychotropic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch11">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch11">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch12" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块二</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 2）</span>
+          </div>
+          <div class="portal-card-title">第十二章 镇痛药</div>
+          <div class="portal-card-meta">阿片受体亚型与内源性抗痛系统、吗啡与哌替啶深度对比、心源性哮喘机制及阿片受体拮抗药纳洛酮</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-12-analgesics.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch12">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch12">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch13" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块二</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 2）</span>
+          </div>
+          <div class="portal-card-title">第十三章 解热镇痛抗炎药</div>
+          <div class="portal-card-meta">COX-1/COX-2 抑制机制与 NSAIDs 三大共同作用、阿司匹林剂量依赖动力学与六大不良反应、对乙酰氨基酚与选择性 COX-2 抑制剂</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-13-nsaids.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch13">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch13">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch15" data-mastery-total="7" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块三</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 5）</span>
+          </div>
+          <div class="portal-card-title">第十五章 利尿药及脱水药</div>
+          <div class="portal-card-meta">肾小管各段离子转运机制、高/中/低效利尿药临床应用与电解质失衡规律、渗透性脱水药急救应用</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 7 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-15-diuretics.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch15">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch15">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch16" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块三</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 8）</span>
+          </div>
+          <div class="portal-card-title">第十六章 抗高血压药</div>
+          <div class="portal-card-meta">交感与 RAAS 双轴调节、ABCD 一线降压药（利尿/β阻断/CCB/ACEI/ARB）比较与合并症个体化选药</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-16-antihypertensive.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch16">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch16">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch18" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块三</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 4）</span>
+          </div>
+          <div class="portal-card-title">第十八章 抗心绞痛药</div>
+          <div class="portal-card-meta">心肌氧供需平衡机制、硝酸甘油（NO-cGMP 舒张与血流重分配）、β 阻断药与 CCB 临床选用及联合互补</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-18-antianginal.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch18">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch18">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch20" data-mastery-total="7" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块三</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第廿章 抗心力衰竭药</div>
+          <div class="portal-card-meta">CHF 神经内分泌重构机制、RAAS 抑制药与 β 阻断药新旧金三角、强心苷正性肌力/电生理作用与中毒救治</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 7 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-20-heart-failure.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch20">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch20">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch21" data-mastery-total="5" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块四</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第廿一章 影响自体活性物质的药物</div>
+          <div class="portal-card-meta">自体活性物质与组胺受体（H1/H2/H3/H4）生理分布、一至三代 H1 受体拮抗药与 H2 受体拮抗药替丁类药理比较</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 5 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-21-autacoids.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch21">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch21">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch22" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块四</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第廿二章 肾上腺皮质激素类药物</div>
+          <div class="portal-card-meta">糖皮质激素的基因/非基因机制、“四抗”与代谢/允许作用、昼夜节律顿服法、常用制剂等效剂量表及停药反跳防治</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-22-glucocorticoids.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch22">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch22">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch23" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块四</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 3）</span>
+          </div>
+          <div class="portal-card-title">第廿三章 胰岛素和其他降血糖药</div>
+          <div class="portal-card-meta">胰岛素信号通路与制剂分类、促胰岛素分泌剂（磺酰脲/格列奈/GLP-1RA/DPP-4i）与非促泌剂（双胍/TZD/α-糖苷酶i/SGLT-2i/普兰林肽）全解析</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-23-antidiabetic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch23">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch23">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch24" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块四</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第廿四章 甲状腺激素和抗甲状腺药</div>
+          <div class="portal-card-meta">甲状腺激素合成释放与代谢调控、硫脲类、碘化物、放射性碘及 β 受体拮抗药在甲亢与危象中的分层应用</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-24-thyroid.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch24">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch24">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch25" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块四</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第廿五章 作用于血液及造血器官的药物</div>
+          <div class="portal-card-meta">抗凝血药（肝素、LMWH、直接凝血酶抑制剂、华法林）、溶栓药、促凝血药（维生素 K）与抗贫血药（铁剂、叶酸、维生素 B12）全维精析</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-25-hematologic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch25">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch25">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch31" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第卅一章 抗菌药物概论</div>
+          <div class="portal-card-meta">化疗基本概念、MIC/MBC/PAE/FEE 核心指标、四大抗菌靶点、六大耐药机制与“5R”联合用药法则</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-31-antimicrobial-intro.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch31">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch31">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch32" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 4）</span>
+          </div>
+          <div class="portal-card-title">第卅二章 β-内酰胺类抗生素</div>
+          <div class="portal-card-meta">青霉素G与半合成青霉素、五代头孢菌素演进、非典型β-内酰胺、自杀性酶抑制剂与万古霉素类</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-32-beta-lactams.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch32">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch32">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch33" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 2）</span>
+          </div>
+          <div class="portal-card-title">第卅三章 大环内酯与林可霉素类</div>
+          <div class="portal-card-meta">细菌核糖体 50S 亚基移位阻断机制、三代大环内酯类抗菌谱扩展与体内过程差异、克林霉素抗厌氧菌/骨髓炎首选与伪膜性肠炎</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-33-macrolides.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch33">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch33">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch34" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 6）</span>
+          </div>
+          <div class="portal-card-title">第卅四章 氨基糖苷类及多粘菌素类</div>
+          <div class="portal-card-meta">30S 亚基蛋白质合成全过程静止期杀菌机制、四大毒性及“双加钙剂”抢救方案、代表药物“五最”首选定位</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-34-aminoglycosides.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch34">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch34">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch35" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第卅五章 四环素和氯霉素</div>
+          <div class="portal-card-meta">30S与50S核糖体抑菌机制、“二菌四体”广谱抗菌特点、多价阳离子螯合与致命毒性辨析</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-35-tetracyclines.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch35">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch35">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch36" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第卅六章 人工合成抗菌药</div>
+          <div class="portal-card-meta">氟喹诺酮类“阴二阳四”双靶点与禁忌、磺胺类 PABA 竞争与 SMZ+TMP 协同、甲硝唑与硝基呋喃类</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-36-synthetic-antibacterials.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch36">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch36">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch37" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第卅七章 抗结核病药</div>
+          <div class="portal-card-meta">一线五药（H/R/S/E/Z）杀菌分工、异烟肼快慢乙酰化与Vit B6拮抗、利福平酶诱导及不良反应口诀</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-37-antituberculosis.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch37">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch37">易错</a>
+          </div>
+        </article>
+        <article class="portal-card" data-chapter-card="ch41" data-mastery-total="6" data-question-count="22">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="badge badge-accent">板块五</span>
+            <span style="font-size:0.78rem;color:var(--ink-soft);">22题（课件改编 0）</span>
+          </div>
+          <div class="portal-card-title">第四十一章 抗恶性肿瘤药</div>
+          <div class="portal-card-meta">细胞增殖动力学（CCSA/CCNSA）、四大细胞毒药物机制与特异性器官毒性解救、免疫检查点/CAR-T/靶向及“上海方案”</div>
+          <div class="portal-card-meta" data-ch-mastery-text>要点掌握 0 / 6 (0%)</div>
+          <div class="progress-track"><div class="progress-fill" data-ch-mastery-bar style="width:0%"></div></div>
+          <div class="portal-card-meta" data-ch-quiz-text>刷题 0 / 22 · 正确率 —</div>
+          <div class="portal-card-links">
+            <a class="btn btn-primary btn-sm" href="chapter-41-antineoplastic.html">背诵资料</a>
+            <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch41">刷题</a>
+            <a class="btn btn-sm" href="pitfalls-master.html#pitfall-ch41">易错</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="index-sec-tools" class="section-card">
+      <div class="section-heading">
+        <h2>高频易错总汇与实用复习入口</h2>
+        <span class="section-kicker">#index-sec-tools</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="btn btn-primary" href="pitfalls-master.html">打开全书高频易错与易混药物对比总表 →</a>
+        <a class="btn" href="pitfalls-master.html#pitfall-sec-formulas">全书高危公式与计算陷阱</a>
+        <a class="btn" href="chapter-02-pharmacodynamics.html#ch02-sec-mindmap">第2章 药效学思维导图</a>
+        <a class="btn" href="chapter-04-ans-intro.html#ch04-sec-mindmap">第4章 传出神经概论导图</a>
+        <a class="btn" href="chapter-05-cholinergic.html#ch05-sec-mindmap">第5章 胆碱能药导图</a>
+        <a class="btn" href="chapter-06-adrenergic.html#ch06-sec-mindmap">第6章 肾上腺素能药导图</a>
+      </div>
+    </section>
+    <script>window.PHARMA_META = {"chapters": {"ch01": {"block": "bank01", "mastery_total": 5, "question_count": 22}, "ch02": {"block": "bank01", "mastery_total": 5, "question_count": 22}, "ch03": {"block": "bank01", "mastery_total": 5, "question_count": 22}, "ch04": {"block": "bank01", "mastery_total": 6, "question_count": 22}, "ch05": {"block": "bank01", "mastery_total": 6, "question_count": 22}, "ch06": {"block": "bank01", "mastery_total": 6, "question_count": 22}, "ch09": {"block": "bank02", "mastery_total": 6, "question_count": 22}, "ch11": {"block": "bank02", "mastery_total": 5, "question_count": 22}, "ch12": {"block": "bank02", "mastery_total": 5, "question_count": 22}, "ch13": {"block": "bank02", "mastery_total": 5, "question_count": 22}, "ch15": {"block": "bank03", "mastery_total": 7, "question_count": 22}, "ch16": {"block": "bank03", "mastery_total": 6, "question_count": 22}, "ch18": {"block": "bank03", "mastery_total": 6, "question_count": 22}, "ch20": {"block": "bank03", "mastery_total": 7, "question_count": 22}, "ch21": {"block": "bank04", "mastery_total": 5, "question_count": 22}, "ch22": {"block": "bank04", "mastery_total": 6, "question_count": 22}, "ch23": {"block": "bank04", "mastery_total": 6, "question_count": 22}, "ch24": {"block": "bank04", "mastery_total": 6, "question_count": 22}, "ch25": {"block": "bank04", "mastery_total": 6, "question_count": 22}, "ch31": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch32": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch33": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch34": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch35": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch36": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch37": {"block": "bank05", "mastery_total": 6, "question_count": 22}, "ch41": {"block": "bank05", "mastery_total": 6, "question_count": 22}}, "blocks": {"bank01": {"chapters": ["ch01", "ch02", "ch03", "ch04", "ch05", "ch06"], "question_count": 132}, "bank02": {"chapters": ["ch09", "ch11", "ch12", "ch13"], "question_count": 88}, "bank03": {"chapters": ["ch15", "ch16", "ch18", "ch20"], "question_count": 88}, "bank04": {"chapters": ["ch21", "ch22", "ch23", "ch24", "ch25"], "question_count": 110}, "bank05": {"chapters": ["ch31", "ch32", "ch33", "ch34", "ch35", "ch36", "ch37", "ch41"], "question_count": 176}}};</script>
+  </main>
+</div>
+
+</body>
+</html>

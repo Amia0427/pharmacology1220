@@ -1,0 +1,1506 @@
+{
+  "course": "药理学 Pharmacology",
+  "updated": "2026-12-20",
+  "sources_dir": "sources",
+  "total_assets": 107,
+  "assets": [
+    {
+      "id": "ch01-p14-drug-vs-poison",
+      "chapter": "ch01",
+      "kind": "slide-diagram",
+      "file": "sources/ch01-p14-drug-vs-poison.png",
+      "original_file": "Y3版56-1总论8-绪论.pptx",
+      "locator": "Y3版56-1总论8-绪论.pptx#slide=14",
+      "caption": "药物与毒物的剂量界限示意图（天然来源与剂型转化）",
+      "width": 1075,
+      "height": 603,
+      "used_in": [
+        "chapter-01-intro.html#ch01-sec-figures"
+      ]
+    },
+    {
+      "id": "ch01-p17-new-drug-rd",
+      "chapter": "ch01",
+      "kind": "slide-diagram",
+      "file": "sources/ch01-p17-new-drug-rd.png",
+      "original_file": "Y3版56-1总论8-绪论.pptx",
+      "locator": "Y3版56-1总论8-绪论.pptx#slide=17",
+      "caption": "新药研发高投入长周期（12–15年，5000–10000→250→5→1）阶段流程图",
+      "width": 1122,
+      "height": 687,
+      "used_in": [
+        "chapter-01-intro.html#ch01-sec-figures"
+      ]
+    },
+    {
+      "id": "ch01-p19-withdrawn-drugs",
+      "chapter": "ch01",
+      "kind": "slide-diagram",
+      "file": "sources/ch01-p19-withdrawn-drugs.png",
+      "original_file": "Y3版56-1总论8-绪论.pptx",
+      "locator": "Y3版56-1总论8-绪论.pptx#slide=19",
+      "caption": "我国部分严重不良反应撤市药品列表（纯图版：2004–2013年8种药品）",
+      "width": 750,
+      "height": 656,
+      "used_in": [
+        "chapter-01-intro.html#ch01-sec-figures"
+      ]
+    },
+    {
+      "id": "ch01-p20-organoid-tech",
+      "chapter": "ch01",
+      "kind": "slide-diagram",
+      "file": "sources/ch01-p20-organoid-tech.png",
+      "original_file": "Y3版56-1总论8-绪论.pptx",
+      "locator": "Y3版56-1总论8-绪论.pptx#slide=20",
+      "caption": "类器官技术与2026年欧盟逐步淘汰动物实验新方法（NAM）政策背景",
+      "width": 942,
+      "height": 804,
+      "used_in": [
+        "chapter-01-intro.html#ch01-sec-figures"
+      ]
+    },
+    {
+      "id": "mindmap-ch02",
+      "chapter": "ch02",
+      "kind": "mindmap",
+      "file": "sources/mindmap-ch02.png",
+      "original_file": "药物效应动力学-2.png",
+      "locator": "全图",
+      "caption": "第二章 药物效应动力学思维导图原图",
+      "width": 2885,
+      "height": 3102,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-mindmap"
+      ]
+    },
+    {
+      "id": "ch02-p20-graded-dose-response",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p20-graded-dose-response.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=20",
+      "caption": "量反应量-效曲线（普通坐标直方双曲线 vs 半对数坐标对称 S 形曲线）",
+      "width": 1824,
+      "height": 1070,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p21-efficacy-ec50",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p21-efficacy-ec50.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=21",
+      "caption": "效能（Emax）、半最大效应浓度（EC50）与效价强度曲线解析",
+      "width": 1909,
+      "height": 958,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p22-diuretics-potency-efficacy",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p22-diuretics-potency-efficacy.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=22",
+      "caption": "常用利尿药效能与效价强度对比（呋塞米效能最高，环戊噻嗪效价最高）",
+      "width": 1655,
+      "height": 1066,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p23-quantal-dose-response",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p23-quantal-dose-response.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=23",
+      "caption": "质反应累加量-效曲线（S形）与频数正态分布曲线（ED50/LD50）",
+      "width": 1846,
+      "height": 1080,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p27-therapeutic-index-csf",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p27-therapeutic-index-csf.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=27",
+      "caption": "A药与B药 TI 相等但斜率不同时的安全范围（LD5/ED95）与可靠安全系数（LD1/ED99）对比",
+      "width": 1521,
+      "height": 1063,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p40-receptor-occupancy",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p40-receptor-occupancy.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=40",
+      "caption": "受体占领学说平衡解离常数 KD 与最大效应比例推导",
+      "width": 1596,
+      "height": 1036,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p45-competitive-antagonist",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p45-competitive-antagonist.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=45",
+      "caption": "竞争性拮抗剂使激动剂量-效曲线平行右移（Emax不变、效价降低）",
+      "width": 1799,
+      "height": 1041,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p46-pa2-antagonism",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p46-pa2-antagonism.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=46",
+      "caption": "拮抗参数 pA2 定义及 10 mM→20 mM 浓度加倍计算示意图",
+      "width": 1736,
+      "height": 1051,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p47-noncompetitive-antagonist",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p47-noncompetitive-antagonist.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=47",
+      "caption": "非竞争性拮抗剂使量-效曲线右移且 Emax 明显下降",
+      "width": 1752,
+      "height": 955,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p48-inverse-agonist-two-state",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p48-inverse-agonist-two-state.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=48",
+      "caption": "二态学说（R ⇄ R*）与反向激动剂降低基础自发活性曲线",
+      "width": 1909,
+      "height": 1049,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch02-p49-biased-agonist",
+      "chapter": "ch02",
+      "kind": "slide-diagram",
+      "file": "sources/ch02-p49-biased-agonist.png",
+      "original_file": "2-药效学 影像.pdf",
+      "locator": "2-药效学 影像.pdf#page=49",
+      "caption": "偏倚激动剂选择性激活 GRK/β-arrestin 与 G protein 通路示意图（纯图转录）",
+      "width": 1551,
+      "height": 706,
+      "used_in": [
+        "chapter-02-pharmacodynamics.html#ch02-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p11-henderson-hasselbalch-ion-trap",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p11-henderson-hasselbalch-ion-trap.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=15 (MD第11页)",
+      "caption": "弱酸/弱碱药物解离度与 Henderson-Hasselbalch 离子障公式原图",
+      "width": 1621,
+      "height": 702,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p19-bioavailability-auc",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p19-bioavailability-auc.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=23 (MD第19页)",
+      "caption": "绝对生物利用度与相对生物利用度公式及药时曲线下面积（AUC）图",
+      "width": 696,
+      "height": 435,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p31-renal-excretion-pathways",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p31-renal-excretion-pathways.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=35 (MD第31页)",
+      "caption": "药物经肾脏排泄（肾小球滤过、肾小管主动分泌与被动重吸收）示意图",
+      "width": 1158,
+      "height": 602,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p32-contrast-agents-pk-table",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p32-contrast-agents-pk-table.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=36 (MD第32页)",
+      "caption": "影像科常用对比剂/示踪剂（碘、钆、18F-FDG、MRI口服剂）PK与肾功能不全决策表",
+      "width": 1370,
+      "height": 835,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p34-plasma-conc-time-curve",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p34-plasma-conc-time-curve.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=38 (MD第34页)",
+      "caption": "血管外给药与静脉注射血药浓度-时间曲线（Cmax / Tmax / MEC 对比）",
+      "width": 849,
+      "height": 549,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p36-first-vs-zero-order-kinetics",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p36-first-vs-zero-order-kinetics.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=40 (MD第36页)",
+      "caption": "一级动力学消除（左）与零级动力学消除（右）普通坐标及半对数曲线对比",
+      "width": 569,
+      "height": 418,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p37-pk-core-parameters",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p37-pk-core-parameters.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=41 (MD第37页)",
+      "caption": "药代动力学核心参数归类总览（吸收 Cmax/Tmax/AUC/F、分布 Vd、消除 t1/2/CL）",
+      "width": 644,
+      "height": 509,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "ch03-p40-steady-state-loading-dose",
+      "chapter": "ch03",
+      "kind": "slide-diagram",
+      "file": "sources/ch03-p40-steady-state-loading-dose.png",
+      "original_file": "Y3版56-3总论8-药代.ppt",
+      "locator": "Y3版56-3总论8-药代.ppt#slide=44 (MD第40页)",
+      "caption": "缩短给药间隔、增加给药剂量与负荷量给药（首剂加倍）达稳态浓度曲线对比",
+      "width": 1117,
+      "height": 451,
+      "used_in": [
+        "chapter-03-pharmacokinetics.html#ch03-sec-figures"
+      ]
+    },
+    {
+      "id": "mindmap-ch04",
+      "chapter": "ch04",
+      "kind": "mindmap",
+      "file": "sources/mindmap-ch04.png",
+      "original_file": "传出神经系统药理概论.png",
+      "locator": "全图",
+      "caption": "第四章 传出神经系统药理概论思维导图原图",
+      "width": 2784,
+      "height": 1548,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-mindmap"
+      ]
+    },
+    {
+      "id": "ch04-p04-ans-anatomy",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p04-ans-anatomy.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=4",
+      "caption": "传出神经系统按解剖学分类（交感神经、副交感神经与运动神经中继关系）",
+      "width": 1866,
+      "height": 1039,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "ch04-p06-synapse-ultrastructure",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p06-synapse-ultrastructure.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=6",
+      "caption": "图5-2 传出神经分类模式图（脊髓发出后各通路递质、受体与效应器总览）",
+      "width": 982,
+      "height": 933,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "ch04-p07-transmitter-receptors",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p07-transmitter-receptors.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=7",
+      "caption": "传出神经突触结构（自主神经节节前/节后纤维、突触间隙与突触前/后膜）",
+      "width": 1637,
+      "height": 1076,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "ch04-p08-ans-neurotransmitter-types",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p08-ans-neurotransmitter-types.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=8",
+      "caption": "传出神经突触超微结构示意图（电压门控钙通道、Ca²⁺内流、突触小泡外排与转运蛋白摄取）",
+      "width": 615,
+      "height": 404,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "ch04-p09-ach-synthesis-inactivation",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p09-ach-synthesis-inactivation.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=9",
+      "caption": "乙酰胆碱（ACh）生物合成（胆碱乙酰转移酶）、释放与 AChE 水解失活图示",
+      "width": 1909,
+      "height": 1077,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "ch04-p10-na-synthesis-inactivation",
+      "chapter": "ch04",
+      "kind": "slide-diagram",
+      "file": "sources/ch04-p10-na-synthesis-inactivation.png",
+      "original_file": "4-传出神经系统概论 影像.pdf",
+      "locator": "4-传出神经系统概论 影像.pdf#page=10",
+      "caption": "去甲肾上腺素（NA）生物合成（酪氨酸羟化酶限速）与摄取-1/摄取-2/MAO/COMT 失活图示",
+      "width": 1909,
+      "height": 1080,
+      "used_in": [
+        "chapter-04-ans-intro.html#ch04-sec-figures"
+      ]
+    },
+    {
+      "id": "mindmap-ch05",
+      "chapter": "ch05",
+      "kind": "mindmap",
+      "file": "sources/mindmap-ch05.png",
+      "original_file": "拟胆碱药和抗胆碱药.png",
+      "locator": "全图",
+      "caption": "第五章 拟胆碱药和抗胆碱药思维导图原图",
+      "width": 3700,
+      "height": 3594,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-mindmap"
+      ]
+    },
+    {
+      "id": "ch05-p08-pilocarpine-miosis",
+      "chapter": "ch05",
+      "kind": "slide-diagram",
+      "file": "sources/ch05-p08-pilocarpine-miosis.png",
+      "original_file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+      "locator": "5-拟胆碱药和抗胆碱药 康复.pdf#page=8",
+      "caption": "毛果芸香碱收缩环状瞳孔括约肌（M受体）引起缩瞳与交感/副交感对比示意",
+      "width": 1783,
+      "height": 1044,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-figures"
+      ]
+    },
+    {
+      "id": "ch05-p09-pilocarpine-iop",
+      "chapter": "ch05",
+      "kind": "slide-diagram",
+      "file": "sources/ch05-p09-pilocarpine-iop.png",
+      "original_file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+      "locator": "5-拟胆碱药和抗胆碱药 康复.pdf#page=9",
+      "caption": "毛果芸香碱缩瞳→虹膜根部变薄→前房角间隙变大→房水回流通畅降低眼内压机制",
+      "width": 1732,
+      "height": 1076,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-figures"
+      ]
+    },
+    {
+      "id": "ch05-p10-pilocarpine-vs-atropine-eye",
+      "chapter": "ch05",
+      "kind": "slide-diagram",
+      "file": "sources/ch05-p10-pilocarpine-vs-atropine-eye.png",
+      "original_file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+      "locator": "5-拟胆碱药和抗胆碱药 康复.pdf#page=10",
+      "caption": "毛果芸香碱（睫状肌收缩→悬韧带松弛→调节痉挛）与阿托品（调节麻痹）晶状体焦距对比",
+      "width": 1909,
+      "height": 1080,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-figures"
+      ]
+    },
+    {
+      "id": "ch05-p43-nicotinic-blockers",
+      "chapter": "ch05",
+      "kind": "slide-diagram",
+      "file": "sources/ch05-p43-nicotinic-blockers.png",
+      "original_file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+      "locator": "5-拟胆碱药和抗胆碱药 康复.pdf#page=43",
+      "caption": "阿托品（Atropine）六大靶器官药理作用与临床应用全景对照图",
+      "width": 1380,
+      "height": 1006,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-figures"
+      ]
+    },
+    {
+      "id": "ch05-p50-depolarizing-vs-nondepolarizing",
+      "chapter": "ch05",
+      "kind": "slide-diagram",
+      "file": "sources/ch05-p50-depolarizing-vs-nondepolarizing.png",
+      "original_file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+      "locator": "5-拟胆碱药和抗胆碱药 康复.pdf#page=50",
+      "caption": "图7-2 除极化型肌松药（-70 mV 持续去极化）与竞争型非除极化肌松药作用模式图",
+      "width": 600,
+      "height": 441,
+      "used_in": [
+        "chapter-05-cholinergic.html#ch05-sec-figures"
+      ]
+    },
+    {
+      "id": "mindmap-ch06",
+      "chapter": "ch06",
+      "kind": "mindmap",
+      "file": "sources/mindmap-ch06.jpg",
+      "original_file": "肾上腺素受体激动药和拮抗药.jpg",
+      "locator": "全图",
+      "caption": "第六章 肾上腺素受体激动药和拮抗药思维导图原图",
+      "width": 3630,
+      "height": 6742,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-mindmap"
+      ]
+    },
+    {
+      "id": "ch06-p09-adrenergic-biosynthesis-receptors",
+      "chapter": "ch06",
+      "kind": "slide-diagram",
+      "file": "sources/ch06-p09-adrenergic-biosynthesis-receptors.png",
+      "original_file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+      "locator": "6-肾上腺素受体激动药和拮抗药 影像.pdf#page=9",
+      "caption": "儿茶酚胺类（3,4位同时有-OH）与非儿茶酚胺类（去氧肾上腺素/间羟胺/麻黄碱等）化学结构对照表",
+      "width": 1080,
+      "height": 647,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-figures"
+      ]
+    },
+    {
+      "id": "ch06-p15-na-iv-extravasation",
+      "chapter": "ch06",
+      "kind": "slide-diagram",
+      "file": "sources/ch06-p15-na-iv-extravasation.png",
+      "original_file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+      "locator": "6-肾上腺素受体激动药和拮抗药 影像.pdf#page=15",
+      "caption": "去甲肾上腺素不良反应（外漏致缺血坏死对策、急性肾衰）与禁忌证",
+      "width": 1760,
+      "height": 714,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-figures"
+      ]
+    },
+    {
+      "id": "ch06-p22-adr-cardiac-resuscitation",
+      "chapter": "ch06",
+      "kind": "slide-diagram",
+      "file": "sources/ch06-p22-adr-cardiac-resuscitation.png",
+      "original_file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+      "locator": "6-肾上腺素受体激动药和拮抗药 影像.pdf#page=22",
+      "caption": "肾上腺素临床应用（心脏骤停心室/静脉急救与过敏性休克首选）示意图",
+      "width": 1909,
+      "height": 874,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-figures"
+      ]
+    },
+    {
+      "id": "ch06-p36-alpha-blocker-reversal",
+      "chapter": "ch06",
+      "kind": "slide-diagram",
+      "file": "sources/ch06-p36-alpha-blocker-reversal.png",
+      "original_file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+      "locator": "6-肾上腺素受体激动药和拮抗药 影像.pdf#page=36",
+      "caption": "α 肾上腺素受体阻断药分类树状图（非选择性酚妥拉明/酚苄明 vs 选择性哌唑嗪/育亨宾）",
+      "width": 1586,
+      "height": 1011,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-figures"
+      ]
+    },
+    {
+      "id": "ch06-p44-beta-blocker-adrs",
+      "chapter": "ch06",
+      "kind": "slide-diagram",
+      "file": "sources/ch06-p44-beta-blocker-adrs.png",
+      "original_file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+      "locator": "6-肾上腺素受体激动药和拮抗药 影像.pdf#page=44",
+      "caption": "β 受体阻断药四大不良反应（心脏抑制、诱发哮喘、反跳现象、低血糖掩盖）与五大禁忌证",
+      "width": 1709,
+      "height": 987,
+      "used_in": [
+        "chapter-06-adrenergic.html#ch06-sec-figures"
+      ]
+    },
+    {
+      "id": "ch09-p07-sleep-cycles",
+      "chapter": "ch09",
+      "kind": "slide-diagram",
+      "file": "sources/ch09-p07-sleep-cycles.png",
+      "original_file": "第9章 镇静催眠药.pdf",
+      "locator": "第9章 镇静催眠药.pdf#page=7",
+      "caption": "正常睡眠周期（NREM与REM时相）结构图",
+      "width": 1882,
+      "height": 958,
+      "used_in": [
+        "chapter-09-sedative-hypnotic.html#ch09-sec-figures"
+      ]
+    },
+    {
+      "id": "ch09-p08-sleep-architecture",
+      "chapter": "ch09",
+      "kind": "slide-diagram",
+      "file": "sources/ch09-p08-sleep-architecture.png",
+      "original_file": "第9章 镇静催眠药.pdf",
+      "locator": "第9章 镇静催眠药.pdf#page=8",
+      "caption": "正常睡眠结构与常见失眠类型图示",
+      "width": 1559,
+      "height": 941,
+      "used_in": [
+        "chapter-09-sedative-hypnotic.html#ch09-sec-figures"
+      ]
+    },
+    {
+      "id": "ch09-p11-gaba-a-receptor",
+      "chapter": "ch09",
+      "kind": "slide-diagram",
+      "file": "sources/ch09-p11-gaba-a-receptor.png",
+      "original_file": "第9章 镇静催眠药.pdf",
+      "locator": "第9章 镇静催眠药.pdf#page=11",
+      "caption": "1,4-苯并二氮䓬基本化学结构与按半衰期分类图",
+      "width": 1880,
+      "height": 898,
+      "used_in": [
+        "chapter-09-sedative-hypnotic.html#ch09-sec-figures"
+      ]
+    },
+    {
+      "id": "ch09-p13-gaba-a-mechanism",
+      "chapter": "ch09",
+      "kind": "slide-diagram",
+      "file": "sources/ch09-p13-gaba-a-mechanism.png",
+      "original_file": "第9章 镇静催眠药.pdf",
+      "locator": "第9章 镇静催眠药.pdf#page=13",
+      "caption": "GABA-A受体氯离子通道复合体与苯二氮䓬类作用机制图",
+      "width": 1920,
+      "height": 1080,
+      "used_in": [
+        "chapter-09-sedative-hypnotic.html#ch09-sec-figures"
+      ]
+    },
+    {
+      "id": "ch11-p04-psychotropic-overview",
+      "chapter": "ch11",
+      "kind": "slide-diagram",
+      "file": "sources/ch11-p04-psychotropic-overview.png",
+      "original_file": "第11章 精神障碍治疗药物.pdf",
+      "locator": "第11章 精神障碍治疗药物.pdf#page=4",
+      "caption": "精神障碍治疗药物课程素养与结构概览",
+      "width": 1874,
+      "height": 834,
+      "used_in": [
+        "chapter-11-psychotropic.html#ch11-sec-figures"
+      ]
+    },
+    {
+      "id": "ch11-p11-four-da-pathways",
+      "chapter": "ch11",
+      "kind": "slide-diagram",
+      "file": "sources/ch11-p11-four-da-pathways.png",
+      "original_file": "第11章 精神障碍治疗药物.pdf",
+      "locator": "第11章 精神障碍治疗药物.pdf#page=11",
+      "caption": "脑内四条多巴胺（DA）神经通路与受体亚型分布图",
+      "width": 1781,
+      "height": 1080,
+      "used_in": [
+        "chapter-11-psychotropic.html#ch11-sec-figures"
+      ]
+    },
+    {
+      "id": "ch11-p13-nigrostriatal-eps",
+      "chapter": "ch11",
+      "kind": "slide-diagram",
+      "file": "sources/ch11-p13-nigrostriatal-eps.png",
+      "original_file": "第11章 精神障碍治疗药物.pdf",
+      "locator": "第11章 精神障碍治疗药物.pdf#page=13",
+      "caption": "黑质-纹状体（D1/D2/D3/D5）与结节-漏斗（D2）DA通路比较",
+      "width": 1914,
+      "height": 899,
+      "used_in": [
+        "chapter-11-psychotropic.html#ch11-sec-figures"
+      ]
+    },
+    {
+      "id": "ch11-p27-eps-four-types",
+      "chapter": "ch11",
+      "kind": "slide-diagram",
+      "file": "sources/ch11-p27-eps-four-types.png",
+      "original_file": "第11章 精神障碍治疗药物.pdf",
+      "locator": "第11章 精神障碍治疗药物.pdf#page=27",
+      "caption": "氯丙嗪四种锥体外系反应（EPS）临床表现、出现时间与处理对照表（纯图版）",
+      "width": 1654,
+      "height": 1080,
+      "used_in": [
+        "chapter-11-psychotropic.html#ch11-sec-figures"
+      ]
+    },
+    {
+      "id": "ch12-p08-endogenous-pain-pathway",
+      "chapter": "ch12",
+      "kind": "slide-diagram",
+      "file": "sources/ch12-p08-endogenous-pain-pathway.png",
+      "original_file": "第12章 镇痛药.pdf",
+      "locator": "第12章 镇痛药.pdf#page=8",
+      "caption": "内源性抗痛系统与脑啡肽/吗啡突触前后膜抑制痛觉传导机制图",
+      "width": 1822,
+      "height": 1080,
+      "used_in": [
+        "chapter-12-analgesics.html#ch12-sec-figures"
+      ]
+    },
+    {
+      "id": "ch12-p10-opioid-pain-pathway",
+      "chapter": "ch12",
+      "kind": "slide-diagram",
+      "file": "sources/ch12-p10-opioid-pain-pathway.png",
+      "original_file": "第12章 镇痛药.pdf",
+      "locator": "第12章 镇痛药.pdf#page=10",
+      "caption": "阿片生物碱类镇痛药植物来源与《本草纲目》历史渊源",
+      "width": 1886,
+      "height": 1080,
+      "used_in": [
+        "chapter-12-analgesics.html#ch12-sec-figures"
+      ]
+    },
+    {
+      "id": "ch12-p11-morphine-mechanism",
+      "chapter": "ch12",
+      "kind": "slide-diagram",
+      "file": "sources/ch12-p11-morphine-mechanism.png",
+      "original_file": "第12章 镇痛药.pdf",
+      "locator": "第12章 镇痛药.pdf#page=11",
+      "caption": "吗啡化学结构（3/6/17位取代）与阿片类药物构效关系及受体效应表",
+      "width": 1920,
+      "height": 1080,
+      "used_in": [
+        "chapter-12-analgesics.html#ch12-sec-figures"
+      ]
+    },
+    {
+      "id": "ch13-p07-antipyretic-pathway",
+      "chapter": "ch13",
+      "kind": "slide-diagram",
+      "file": "sources/ch13-p07-antipyretic-pathway.png",
+      "original_file": "第13 章 解热镇痛抗炎药.pdf",
+      "locator": "第13 章 解热镇痛抗炎药.pdf#page=7",
+      "caption": "NSAIDs 三大共同药理作用（解热、镇痛、抗炎）概览",
+      "width": 1920,
+      "height": 920,
+      "used_in": [
+        "chapter-13-nsaids.html#ch13-sec-figures"
+      ]
+    },
+    {
+      "id": "ch13-p08-antipyretic-mechanism",
+      "chapter": "ch13",
+      "kind": "slide-diagram",
+      "file": "sources/ch13-p08-antipyretic-mechanism.png",
+      "original_file": "第13 章 解热镇痛抗炎药.pdf",
+      "locator": "第13 章 解热镇痛抗炎药.pdf#page=8",
+      "caption": "NSAIDs 抑制下丘脑 COX 与 PGE2 合成的解热作用机制流程图",
+      "width": 1920,
+      "height": 1080,
+      "used_in": [
+        "chapter-13-nsaids.html#ch13-sec-figures"
+      ]
+    },
+    {
+      "id": "ch13-p10-arachidonic-acid-cox",
+      "chapter": "ch13",
+      "kind": "slide-diagram",
+      "file": "sources/ch13-p10-arachidonic-acid-cox.png",
+      "original_file": "第13 章 解热镇痛抗炎药.pdf",
+      "locator": "第13 章 解热镇痛抗炎药.pdf#page=10",
+      "caption": "NSAIDs 抑制外周前列腺素合成的镇痛抗炎机制图",
+      "width": 1843,
+      "height": 1080,
+      "used_in": [
+        "chapter-13-nsaids.html#ch13-sec-figures"
+      ]
+    },
+    {
+      "id": "ch15-p05-nephron-physiology",
+      "chapter": "ch15",
+      "kind": "slide-diagram",
+      "file": "sources/ch15-p05-nephron-physiology.png",
+      "original_file": "第15 章 利尿药及脱水药.pdf",
+      "locator": "第15 章 利尿药及脱水药.pdf#page=5",
+      "caption": "利尿药概念与按作用时间/效能/部位分类总览",
+      "width": 1877,
+      "height": 1080,
+      "used_in": [
+        "chapter-15-diuretics.html#ch15-sec-figures"
+      ]
+    },
+    {
+      "id": "ch15-p06-tubule-reabsorption",
+      "chapter": "ch15",
+      "kind": "slide-diagram",
+      "file": "sources/ch15-p06-tubule-reabsorption.png",
+      "original_file": "第15 章 利尿药及脱水药.pdf",
+      "locator": "第15 章 利尿药及脱水药.pdf#page=6",
+      "caption": "肾脏泌尿过程（肾小球滤过、肾小管重吸收与分泌）示意图",
+      "width": 1920,
+      "height": 1000,
+      "used_in": [
+        "chapter-15-diuretics.html#ch15-sec-figures"
+      ]
+    },
+    {
+      "id": "ch15-p07-ion-transporters",
+      "chapter": "ch15",
+      "kind": "slide-diagram",
+      "file": "sources/ch15-p07-ion-transporters.png",
+      "original_file": "第15 章 利尿药及脱水药.pdf",
+      "locator": "第15 章 利尿药及脱水药.pdf#page=7",
+      "caption": "肾单位1–4号位点各段离子转运生理与激素调节（PTH/醛固酮/ADH）",
+      "width": 1544,
+      "height": 1080,
+      "used_in": [
+        "chapter-15-diuretics.html#ch15-sec-figures"
+      ]
+    },
+    {
+      "id": "ch15-p08-diuretic-sites",
+      "chapter": "ch15",
+      "kind": "slide-diagram",
+      "file": "sources/ch15-p08-diuretic-sites.png",
+      "original_file": "第15 章 利尿药及脱水药.pdf",
+      "locator": "第15 章 利尿药及脱水药.pdf#page=8",
+      "caption": "五类常用利尿药与脱水药作用部位及机制对照表",
+      "width": 1547,
+      "height": 1080,
+      "used_in": [
+        "chapter-15-diuretics.html#ch15-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p08-sympathetic-raas-bp",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p08-sympathetic-raas-bp.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=8",
+      "caption": "交感神经系统与肾素-血管紧张素-醛固酮系统（RAAS）调节血压双轴总图",
+      "width": 443,
+      "height": 359,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p09-sympathetic-receptors-bp",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p09-sympathetic-receptors-bp.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=9",
+      "caption": "β1 与 β2 肾上腺素受体分布、生理效应及临床意义对比",
+      "width": 1364,
+      "height": 484,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p10-raas-cascade-diagram",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p10-raas-cascade-diagram.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=10",
+      "caption": "肾脏始动 RAAS 级联与肾素释放正/负调节因素（纯图版转录归档）",
+      "width": 1050,
+      "height": 750,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p11-raas-organ-pathway",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p11-raas-organ-pathway.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=11",
+      "caption": "肾素抑制剂、ACEI、ARB 与利尿剂在 RAAS 中的作用靶点与 AT1/AT2 分流",
+      "width": 1715,
+      "height": 1292,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p22-at1-at2-receptors",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p22-at1-at2-receptors.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=22",
+      "caption": "血管紧张素 II 受体亚型（AT1、AT2、AT3/AT4）介导的不同生物效应",
+      "width": 2637,
+      "height": 1031,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p25-acei-vs-arb",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p25-acei-vs-arb.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=25",
+      "caption": "ACEI 与 ARB 核心药理差异对比表（已完整转录至上方比较表）",
+      "width": 826,
+      "height": 585,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p49-antihypertensive-sites",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p49-antihypertensive-sites.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=49",
+      "caption": "各类抗高血压药在中枢、神经节、心脏、血管及肾脏的作用部位总图（图24-1）",
+      "width": 960,
+      "height": 720,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch16-p57-combo-preparations",
+      "chapter": "ch16",
+      "kind": "slide-diagram",
+      "file": "sources/ch16-p57-combo-preparations.png",
+      "original_file": "第16章 抗高血压药-3学时.pptx",
+      "locator": "第16章 抗高血压药-3学时.pptx#slide=57",
+      "caption": "常用单片复方降压制剂示例（ARB/ACEI 联合 CCB 或噻嗪/类噻嗪利尿药）",
+      "width": 716,
+      "height": 433,
+      "used_in": [
+        "chapter-16-antihypertensive.html#ch16-sec-figures"
+      ]
+    },
+    {
+      "id": "ch18-p07-oxygen-supply-demand",
+      "chapter": "ch18",
+      "kind": "slide-diagram",
+      "file": "sources/ch18-p07-oxygen-supply-demand.png",
+      "original_file": "第18章 抗心绞痛.pdf",
+      "locator": "第18章 抗心绞痛.pdf#page=7",
+      "caption": "心肌氧供需平衡与劳累性/静息性心肌缺血（A–E 阶段）演变示意",
+      "width": 1493,
+      "height": 1056,
+      "used_in": [
+        "chapter-18-antianginal.html#ch18-sec-figures"
+      ]
+    },
+    {
+      "id": "ch18-p11-nitroglycerin-no-cgmp",
+      "chapter": "ch18",
+      "kind": "slide-diagram",
+      "file": "sources/ch18-p11-nitroglycerin-no-cgmp.png",
+      "original_file": "第18章 抗心绞痛.pdf",
+      "locator": "第18章 抗心绞痛.pdf#page=11",
+      "caption": "正常、心绞痛发作与抗心绞痛药物调节氧供需天平总图（配合页15 NO-cGMP 机制）",
+      "width": 1668,
+      "height": 1013,
+      "used_in": [
+        "chapter-18-antianginal.html#ch18-sec-figures"
+      ]
+    },
+    {
+      "id": "ch20-p12-chf-neurohormonal",
+      "chapter": "ch20",
+      "kind": "slide-diagram",
+      "file": "sources/ch20-p12-chf-neurohormonal.png",
+      "original_file": "第20章 抗心力衰竭药.pdf",
+      "locator": "第20章 抗心力衰竭药.pdf#page=12",
+      "caption": "CHF 心脏病理生理变化、神经内分泌激活与药物作用环节",
+      "width": 1529,
+      "height": 1005,
+      "used_in": [
+        "chapter-20-heart-failure.html#ch20-sec-figures"
+      ]
+    },
+    {
+      "id": "ch20-p39-digoxin-positive-inotropy",
+      "chapter": "ch20",
+      "kind": "slide-diagram",
+      "file": "sources/ch20-p39-digoxin-positive-inotropy.png",
+      "original_file": "第20章 抗心力衰竭药.pdf",
+      "locator": "第20章 抗心力衰竭药.pdf#page=39",
+      "caption": "强心苷抑制心肌细胞膜 Na+-K+-ATP 酶产生正性肌力作用机制图",
+      "width": 1597,
+      "height": 1060,
+      "used_in": [
+        "chapter-20-heart-failure.html#ch20-sec-figures"
+      ]
+    },
+    {
+      "id": "ch20-p51-vericiguat-sgc",
+      "chapter": "ch20",
+      "kind": "slide-diagram",
+      "file": "sources/ch20-p51-vericiguat-sgc.png",
+      "original_file": "第20章 抗心力衰竭药.pdf",
+      "locator": "第20章 抗心力衰竭药.pdf#page=51",
+      "caption": "心衰多重致病机制（神经-激素、细胞-信号 NO-sGC-cGMP、代谢-炎症）与药物覆盖图",
+      "width": 1341,
+      "height": 757,
+      "used_in": [
+        "chapter-20-heart-failure.html#ch20-sec-figures"
+      ]
+    },
+    {
+      "id": "ch21-p16-parietal-cell-acid",
+      "chapter": "ch21",
+      "kind": "slide-diagram",
+      "file": "sources/ch21-p16-parietal-cell-acid.png",
+      "original_file": "第21章 影响自体活性物质的药物.pdf",
+      "locator": "第21章 影响自体活性物质的药物.pdf#page=16",
+      "caption": "西咪替丁（第一代 H2 受体拮抗药）药理作用课件原图（参见第15页胃壁细胞泌酸三通路示意图）",
+      "width": 1744,
+      "height": 964,
+      "used_in": [
+        "chapter-21-autacoids.html#ch21-sec-figures"
+      ]
+    },
+    {
+      "id": "ch22-p07-gc-equivalency-table",
+      "chapter": "ch22",
+      "kind": "slide-diagram",
+      "file": "sources/ch22-p07-gc-equivalency-table.png",
+      "original_file": "第22章 肾上腺皮质激素类药物.pdf",
+      "locator": "第22章 肾上腺皮质激素类药物.pdf#page=7",
+      "caption": "常用糖皮质激素（短/中/长效）水盐/糖/抗炎比值、等效剂量、半衰期与持续时间对比表",
+      "width": 2029,
+      "height": 1121,
+      "used_in": [
+        "chapter-22-glucocorticoids.html#ch22-sec-figures"
+      ]
+    },
+    {
+      "id": "ch22-p34-gc-longterm-adrs",
+      "chapter": "ch22",
+      "kind": "slide-diagram",
+      "file": "sources/ch22-p34-gc-longterm-adrs.png",
+      "original_file": "第22章 肾上腺皮质激素类药物.pdf",
+      "locator": "第22章 肾上腺皮质激素类药物.pdf#page=34",
+      "caption": "长期大剂量应用糖皮质激素所致全身不良反应（库欣体征、股骨颈坏死、溃疡与骨质疏松）图解",
+      "width": 760,
+      "height": 1195,
+      "used_in": [
+        "chapter-22-glucocorticoids.html#ch22-sec-figures"
+      ]
+    },
+    {
+      "id": "ch23-p11-insulin-signaling",
+      "chapter": "ch23",
+      "kind": "slide-diagram",
+      "file": "sources/ch23-p11-insulin-signaling.png",
+      "original_file": "第23章 胰岛素和其他降血糖药.pdf",
+      "locator": "第23章 胰岛素和其他降血糖药.pdf#page=11",
+      "caption": "胰岛素发现史（1921–1923 年班廷与贝斯特提取临床应用及诺贝尔奖）课件原图（第16页另述 Ins-R 酪氨酸激酶信号转导机制）",
+      "width": 1865,
+      "height": 1074,
+      "used_in": [
+        "chapter-23-antidiabetic.html#ch23-sec-figures"
+      ]
+    },
+    {
+      "id": "ch23-p27-sulfonylurea-katp",
+      "chapter": "ch23",
+      "kind": "slide-diagram",
+      "file": "sources/ch23-p27-sulfonylurea-katp.png",
+      "original_file": "第23章 胰岛素和其他降血糖药.pdf",
+      "locator": "第23章 胰岛素和其他降血糖药.pdf#page=27",
+      "caption": "磺酰脲类降糖药临床应用（轻中度 2 型糖尿病与尿崩症，对 1 型及胰腺切除者无效）课件原图（第25页另述 K_ATP 通道机制图）",
+      "width": 1457,
+      "height": 789,
+      "used_in": [
+        "chapter-23-antidiabetic.html#ch23-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p06-thyroid-synthesis-pathway",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p06-thyroid-synthesis-pathway.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=6",
+      "caption": "甲状腺激素合成、贮存与释放生理过程示意图",
+      "width": 1800,
+      "height": 952,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p07-thyroid-pk-image-slide",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p07-thyroid-pk-image-slide.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=7",
+      "caption": "甲状腺激素的体内过程（纯图版课件页转录归档）",
+      "width": 1471,
+      "height": 906,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p18-thioureas-uses-image-slide",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p18-thioureas-uses-image-slide.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=18",
+      "caption": "硫脲类抗甲状腺药临床应用（纯图版课件页转录归档）",
+      "width": 1758,
+      "height": 965,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p19-thioureas-adrs-image-slide",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p19-thioureas-adrs-image-slide.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=19",
+      "caption": "硫脲类不良反应（纯图版课件页转录归档）",
+      "width": 1765,
+      "height": 927,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p24-iodide-adrs-image-slide",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p24-iodide-adrs-image-slide.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=24",
+      "caption": "碘及碘化物长期应用不良反应（纯图版课件页转录归档）",
+      "width": 1771,
+      "height": 809,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch24-p31-thyroid-drug-targets",
+      "chapter": "ch24",
+      "kind": "slide-diagram",
+      "file": "sources/ch24-p31-thyroid-drug-targets.png",
+      "original_file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+      "locator": "第24章 甲状腺激素和抗甲状腺药.pdf#page=31",
+      "caption": "甲状腺激素合成/释放与抗甲状腺药物阻断位点总图",
+      "width": 1520,
+      "height": 946,
+      "used_in": [
+        "chapter-24-thyroid.html#ch24-sec-figures"
+      ]
+    },
+    {
+      "id": "ch25-p27-heparin-vs-warfarin-table",
+      "chapter": "ch25",
+      "kind": "slide-diagram",
+      "file": "sources/ch25-p27-heparin-vs-warfarin-table.png",
+      "original_file": "第25 章 作用于血液及造血器官的药物.pdf",
+      "locator": "第25 章 作用于血液及造血器官的药物.pdf#page=27",
+      "caption": "肝素与华法林药理特点对比表（原图版转录归档）",
+      "width": 1520,
+      "height": 965,
+      "used_in": [
+        "chapter-25-hematologic.html#ch25-sec-figures"
+      ]
+    },
+    {
+      "id": "ch25-p51-warfarin-vitk-cycle",
+      "chapter": "ch25",
+      "kind": "slide-diagram",
+      "file": "sources/ch25-p51-warfarin-vitk-cycle.png",
+      "original_file": "第25 章 作用于血液及造血器官的药物.pdf",
+      "locator": "第25 章 作用于血液及造血器官的药物.pdf#page=51",
+      "caption": "香豆素类（华法林）抑制维生素 K 环氧化物还原酶机制图",
+      "width": 1140,
+      "height": 976,
+      "used_in": [
+        "chapter-25-hematologic.html#ch25-sec-figures"
+      ]
+    },
+    {
+      "id": "ch31-p17-antibacterial-targets",
+      "chapter": "ch31",
+      "kind": "slide-diagram",
+      "file": "sources/ch31-p17-antibacterial-targets.png",
+      "original_file": "第31章 抗菌药物概论 2026.pdf",
+      "locator": "第31章 抗菌药物概论 2026.pdf#page=17",
+      "caption": "抗菌药物主要作用靶点全景图（细胞壁、胞浆膜、70S核糖体30S/50S亚基、DNA与二氢叶酸/四氢叶酸通路）",
+      "width": 1920,
+      "height": 1310,
+      "used_in": [
+        "chapter-31-antimicrobial-intro.html#ch31-sec-figures"
+      ]
+    },
+    {
+      "id": "ch32-p04-beta-lactam-core-structure",
+      "chapter": "ch32",
+      "kind": "slide-diagram",
+      "file": "sources/ch32-p04-beta-lactam-core-structure.png",
+      "original_file": "第32章 β-内酰胺类抗生素2026.pdf",
+      "locator": "第32章 β-内酰胺类抗生素2026.pdf#page=4",
+      "caption": "青霉素类（6-APA）与头孢菌素类（7-ACA）核心结构及β-内酰胺酶/酰胺酶水解位点",
+      "width": 1751,
+      "height": 1042,
+      "used_in": [
+        "chapter-32-beta-lactams.html#ch32-sec-figures"
+      ]
+    },
+    {
+      "id": "ch32-p05-peptidoglycan-transpeptidase",
+      "chapter": "ch32",
+      "kind": "slide-diagram",
+      "file": "sources/ch32-p05-peptidoglycan-transpeptidase.png",
+      "original_file": "第32章 β-内酰胺类抗生素2026.pdf",
+      "locator": "第32章 β-内酰胺类抗生素2026.pdf#page=5",
+      "caption": "细菌细胞壁肽聚糖网状骨架合成与转肽酶（PBPs）催化五肽交联桥形成",
+      "width": 1181,
+      "height": 933,
+      "used_in": [
+        "chapter-32-beta-lactams.html#ch32-sec-figures"
+      ]
+    },
+    {
+      "id": "ch32-p07-gram-pos-vs-neg-wall",
+      "chapter": "ch32",
+      "kind": "slide-diagram",
+      "file": "sources/ch32-p07-gram-pos-vs-neg-wall.png",
+      "original_file": "第32章 β-内酰胺类抗生素2026.pdf",
+      "locator": "第32章 β-内酰胺类抗生素2026.pdf#page=7",
+      "caption": "革兰阳性菌（肽聚糖50–80%）与阴性菌（肽聚糖1–10%伴外膜）细胞壁通透差异",
+      "width": 1679,
+      "height": 891,
+      "used_in": [
+        "chapter-32-beta-lactams.html#ch32-sec-figures"
+      ]
+    },
+    {
+      "id": "ch32-p10-beta-lactamase-trapping",
+      "chapter": "ch32",
+      "kind": "slide-diagram",
+      "file": "sources/ch32-p10-beta-lactamase-trapping.png",
+      "original_file": "第32章 β-内酰胺类抗生素2026.pdf",
+      "locator": "第32章 β-内酰胺类抗生素2026.pdf#page=10",
+      "caption": "β-内酰胺酶直接水解机制与“牵制机制（陷阱机制）”耐药示意图",
+      "width": 1819,
+      "height": 1080,
+      "used_in": [
+        "chapter-32-beta-lactams.html#ch32-sec-figures"
+      ]
+    },
+    {
+      "id": "ch33-p05-50s-ribosome-inhibition",
+      "chapter": "ch33",
+      "kind": "slide-diagram",
+      "file": "sources/ch33-p05-50s-ribosome-inhibition.png",
+      "original_file": "第33章 大环内酯与林可霉素类.pdf",
+      "locator": "第33章 大环内酯与林可霉素类.pdf#page=5",
+      "caption": "大环内酯类作用于细菌核糖体 50S 亚基抑制蛋白质合成机制",
+      "width": 1325,
+      "height": 960,
+      "used_in": [
+        "chapter-33-macrolides.html#ch33-sec-figures"
+      ]
+    },
+    {
+      "id": "ch33-p09-mls-resistance",
+      "chapter": "ch33",
+      "kind": "slide-diagram",
+      "file": "sources/ch33-p09-mls-resistance.png",
+      "original_file": "第33章 大环内酯与林可霉素类.pdf",
+      "locator": "第33章 大环内酯与林可霉素类.pdf#page=9",
+      "caption": "大环内酯类灭活酶、23S rRNA 靶位甲基化（MLS 耐药）及外排耐药机制",
+      "width": 1409,
+      "height": 898,
+      "used_in": [
+        "chapter-33-macrolides.html#ch33-sec-figures"
+      ]
+    },
+    {
+      "id": "ch34-p09-70s-initiation-block",
+      "chapter": "ch34",
+      "kind": "slide-diagram",
+      "file": "sources/ch34-p09-70s-initiation-block.png",
+      "original_file": "第34章 氨基糖苷类及多粘菌素类抗生素.pdf",
+      "locator": "第34章 氨基糖苷类及多粘菌素类抗生素.pdf#page=9",
+      "caption": "氨基糖苷类阻断 70S 始动复合物、诱导错译与阻抑肽链释放全过程机制图",
+      "width": 1454,
+      "height": 911,
+      "used_in": [
+        "chapter-34-aminoglycosides.html#ch34-sec-figures"
+      ]
+    },
+    {
+      "id": "ch34-p17-nmj-calcium-competition",
+      "chapter": "ch34",
+      "kind": "slide-diagram",
+      "file": "sources/ch34-p17-nmj-calcium-competition.png",
+      "original_file": "第34章 氨基糖苷类及多粘菌素类抗生素.pdf",
+      "locator": "第34章 氨基糖苷类及多粘菌素类抗生素.pdf#page=17",
+      "caption": "氨基糖苷类与 Ca2+ 竞争阻滞神经肌肉接头 ACh 释放及抢救机制",
+      "width": 1626,
+      "height": 783,
+      "used_in": [
+        "chapter-34-aminoglycosides.html#ch34-sec-figures"
+      ]
+    },
+    {
+      "id": "ch35-p06-30s-a-site-block",
+      "chapter": "ch35",
+      "kind": "slide-diagram",
+      "file": "sources/ch35-p06-30s-a-site-block.png",
+      "original_file": "第35章 四环素和氯霉素.pdf",
+      "locator": "第35章 四环素和氯霉素.pdf#page=6",
+      "caption": "四环素类与核糖体 30S 亚基 A 位结合阻止氨酰-tRNA 进位机制图",
+      "width": 1787,
+      "height": 1080,
+      "used_in": [
+        "chapter-35-tetracyclines.html#ch35-sec-figures"
+      ]
+    },
+    {
+      "id": "ch35-p10-tetracycline-teeth-bone",
+      "chapter": "ch35",
+      "kind": "slide-diagram",
+      "file": "sources/ch35-p10-tetracycline-teeth-bone.png",
+      "original_file": "第35章 四环素和氯霉素.pdf",
+      "locator": "第35章 四环素和氯霉素.pdf#page=10",
+      "caption": "四环素与钙螯合沉积致四环素牙及骨骼发育抑制图示",
+      "width": 1702,
+      "height": 889,
+      "used_in": [
+        "chapter-35-tetracyclines.html#ch35-sec-figures"
+      ]
+    },
+    {
+      "id": "ch36-p10-dna-gyrase-target",
+      "chapter": "ch36",
+      "kind": "slide-diagram",
+      "file": "sources/ch36-p10-dna-gyrase-target.png",
+      "original_file": "第36章 人工合成抗菌药.pdf",
+      "locator": "第36章 人工合成抗菌药.pdf#page=10",
+      "caption": "氟喹诺酮类抑制 G- 菌 DNA 回旋酶 A 亚基阻止负超螺旋机制图",
+      "width": 1738,
+      "height": 1042,
+      "used_in": [
+        "chapter-36-synthetic-antibacterials.html#ch36-sec-figures"
+      ]
+    },
+    {
+      "id": "ch36-p11-topoisomerase-iv",
+      "chapter": "ch36",
+      "kind": "slide-diagram",
+      "file": "sources/ch36-p11-topoisomerase-iv.png",
+      "original_file": "第36章 人工合成抗菌药.pdf",
+      "locator": "第36章 人工合成抗菌药.pdf#page=11",
+      "caption": "氟喹诺酮类抑制 G+ 菌拓扑异构酶 IV 阻碍子代 DNA 解连环机制图",
+      "width": 1713,
+      "height": 969,
+      "used_in": [
+        "chapter-36-synthetic-antibacterials.html#ch36-sec-figures"
+      ]
+    },
+    {
+      "id": "ch36-p14-quinolone-gi-spectrum",
+      "chapter": "ch36",
+      "kind": "slide-diagram",
+      "file": "sources/ch36-p14-quinolone-gi-spectrum.png",
+      "original_file": "第36章 人工合成抗菌药.pdf",
+      "locator": "第36章 人工合成抗菌药.pdf#page=14",
+      "caption": "喹诺酮类肠道感染谱（志贺菌、伤寒沙门菌、旅行者腹泻）示意图",
+      "width": 1568,
+      "height": 1051,
+      "used_in": [
+        "chapter-36-synthetic-antibacterials.html#ch36-sec-figures"
+      ]
+    },
+    {
+      "id": "ch37-p04-tb-metabolic-populations",
+      "chapter": "ch37",
+      "kind": "slide-diagram",
+      "file": "sources/ch37-p04-tb-metabolic-populations.png",
+      "original_file": "第37章 抗结核病药 .pdf",
+      "locator": "第37章 抗结核病药 .pdf#page=4",
+      "caption": "肺结核常见临床症状（咳血、盗汗、发热、咳嗽咳痰、胸痛、体重下降）与 2026 年世界防治结核病日主题图示",
+      "width": 1843,
+      "height": 1056,
+      "used_in": [
+        "chapter-37-antituberculosis.html#ch37-sec-figures"
+      ]
+    },
+    {
+      "id": "ch37-p08-first-line-anti-tb",
+      "chapter": "ch37",
+      "kind": "slide-diagram",
+      "file": "sources/ch37-p08-first-line-anti-tb.png",
+      "original_file": "第37章 抗结核病药 .pdf",
+      "locator": "第37章 抗结核病药 .pdf#page=8",
+      "caption": "常用一线抗结核药（H/R/S/E/Z）与二线抗结核药分类总览",
+      "width": 1017,
+      "height": 899,
+      "used_in": [
+        "chapter-37-antituberculosis.html#ch37-sec-figures"
+      ]
+    },
+    {
+      "id": "ch41-p07-cell-cycle-kinetics",
+      "chapter": "ch41",
+      "kind": "slide-diagram",
+      "file": "sources/ch41-p07-cell-cycle-kinetics.png",
+      "original_file": "第41章 抗恶性肿瘤药.pdf",
+      "locator": "第41章 抗恶性肿瘤药.pdf#page=7",
+      "caption": "肿瘤细胞增殖周期（G0/G1/S/G2/M）各时相生理生化特征图示",
+      "width": 1761,
+      "height": 871,
+      "used_in": [
+        "chapter-41-antineoplastic.html#ch41-sec-figures"
+      ]
+    },
+    {
+      "id": "ch41-p11-ccsa-vs-ccnsa",
+      "chapter": "ch41",
+      "kind": "slide-diagram",
+      "file": "sources/ch41-p11-ccsa-vs-ccnsa.png",
+      "original_file": "第41章 抗恶性肿瘤药.pdf",
+      "locator": "第41章 抗恶性肿瘤药.pdf#page=11",
+      "caption": "细胞周期特异性药物（CCSA）与细胞周期非特异性药物（CCNSA）特征对比",
+      "width": 1757,
+      "height": 982,
+      "used_in": [
+        "chapter-41-antineoplastic.html#ch41-sec-figures"
+      ]
+    },
+    {
+      "id": "ch41-p47-immune-checkpoint-pd1",
+      "chapter": "ch41",
+      "kind": "slide-diagram",
+      "file": "sources/ch41-p47-immune-checkpoint-pd1.png",
+      "original_file": "第41章 抗恶性肿瘤药.pdf",
+      "locator": "第41章 抗恶性肿瘤药.pdf#page=47",
+      "caption": "免疫检查点（PD-1/PD-L1、CTLA-4）抑制剂解除 T 细胞抑制机制图",
+      "width": 1860,
+      "height": 978,
+      "used_in": [
+        "chapter-41-antineoplastic.html#ch41-sec-figures"
+      ]
+    },
+    {
+      "id": "ch41-p51-imatinib-bcr-abl",
+      "chapter": "ch41",
+      "kind": "slide-diagram",
+      "file": "sources/ch41-p51-imatinib-bcr-abl.png",
+      "original_file": "第41章 抗恶性肿瘤药.pdf",
+      "locator": "第41章 抗恶性肿瘤药.pdf#page=51",
+      "caption": "小分子靶向药伊马替尼（Bcr-Abl 酪氨酸激酶抑制剂）作用示意图",
+      "width": 1835,
+      "height": 963,
+      "used_in": [
+        "chapter-41-antineoplastic.html#ch41-sec-figures"
+      ]
+    }
+  ]
+}

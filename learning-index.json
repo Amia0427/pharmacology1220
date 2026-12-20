@@ -1,0 +1,850 @@
+{
+  "course": "药理学 Pharmacology",
+  "version": "1.0",
+  "updated": "2026-12-20",
+  "language": "zh",
+  "total_pages": 34,
+  "total_questions": 594,
+  "blocks": [
+    {
+      "id": "bank01",
+      "title": "板块一：总论与传出神经系统",
+      "bank_page": "bank-01-general-ans.html",
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06"
+      ]
+    },
+    {
+      "id": "bank02",
+      "title": "板块二：中枢神经系统与解热镇痛抗炎药",
+      "bank_page": "bank-02-cns.html",
+      "chapters": [
+        "ch09",
+        "ch11",
+        "ch12",
+        "ch13"
+      ]
+    },
+    {
+      "id": "bank03",
+      "title": "板块三：心血管与肾脏系统",
+      "bank_page": "bank-03-cardiovascular.html",
+      "chapters": [
+        "ch15",
+        "ch16",
+        "ch18",
+        "ch20"
+      ]
+    },
+    {
+      "id": "bank04",
+      "title": "板块四：自体活性物质、内分泌与血液系统",
+      "bank_page": "bank-04-endocrine-blood.html",
+      "chapters": [
+        "ch21",
+        "ch22",
+        "ch23",
+        "ch24",
+        "ch25"
+      ]
+    },
+    {
+      "id": "bank05",
+      "title": "板块五：化学治疗药物（抗菌与抗肿瘤）",
+      "bank_page": "bank-05-chemo.html",
+      "chapters": [
+        "ch31",
+        "ch32",
+        "ch33",
+        "ch34",
+        "ch35",
+        "ch36",
+        "ch37",
+        "ch41"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "ch01",
+      "kind": "chapter",
+      "chapter_num": 1,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第一章 绪论",
+      "page": "chapter-01-intro.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch01",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch01",
+      "question_count": 22,
+      "slide_question_count": 4,
+      "topics": [
+        "准确默写药物、毒物、药理学、PD 和 PK 的定义，并能用临床案例区分 PD 与 PK",
+        "理解药物与毒物的剂量转化关系（如三氧化二砷低剂量治疗 M3 型急性早幼粒细胞白血病）",
+        "掌握新药定义及 I–IV 期临床试验的研究目的、受试者类型和人数规模",
+        "熟悉课件第 19 页 8 种严重不良反应撤市药品及沙利度胺（反应停）的警示与老药新用",
+        "了解药理学三大先驱（Buchheim、Bernard、Schmiedeberg）、天然活性成分来源及影像药理学三大方向"
+      ],
+      "sources": [
+        {
+          "file": "Y3版56-1总论8-绪论.pptx",
+          "md": "markdown/Y3版56-1总论8-绪论.md",
+          "pages": 29
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch02",
+      "kind": "chapter",
+      "chapter_num": 2,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第二章 药物效应动力学",
+      "page": "chapter-02-pharmacodynamics.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch02",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch02",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "准确区分副作用、毒性反应、后遗效应、停药反应、变态反应、特异质反应、耐受性、耐药性与依赖性",
+        "掌握量反应（效能 Emax、效价强度 EC50）与质反应（ED50、LD50、TI、CSF、安全范围）参数计算及曲线解读",
+        "理解高特异性≠高选择性、药物作用≠药理效应及对因/对症治疗的临床意义",
+        "精通占领学说与修正占领学说（KD、pD2、亲和力、内在活性 α）及各类激动剂/拮抗剂/反向激动剂/偏倚激动剂",
+        "熟悉四大受体类型与配体代表，以及受体上调增敏和下调脱敏的临床实例"
+      ],
+      "sources": [
+        {
+          "file": "2-药效学 影像.pdf",
+          "md": "markdown/2-药效学 影像.md",
+          "pages": 55
+        },
+        {
+          "file": "药物效应动力学-2.png",
+          "md": "markdown/药物效应动力学-2.md",
+          "archived": "sources/mindmap-ch02.png"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch03",
+      "kind": "chapter",
+      "chapter_num": 3,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第三章 药物代谢动力学",
+      "page": "chapter-03-pharmacokinetics.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch03",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch03",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "掌握主动转运（ABC外向/SLC内向）与被动转运特点，会用 Henderson-Hasselbalch 公式计算酸碱环境离子化比例",
+        "默写首关消除、生物利用度（绝对/相对）、Vd、t1/2、CL、AUC 七大概念与公式",
+        "区分血浆蛋白结合特性、胎盘无屏障作用、再分布（18F-FDG 40–60 min 扫描）与肝肠循环",
+        "牢记 CYP450 肝药酶诱导剂（苯巴比妥/利福平/乙醇）与抑制剂（氯霉素/西米替丁）及生物转化活化实例",
+        "精通一级 vs 零级消除动力学特征、4–6 个 t1/2 达 Css 规律、首剂加倍及对比剂 eGFR<30 决策表"
+      ],
+      "sources": [
+        {
+          "file": "Y3版56-3总论8-药代.ppt",
+          "md": "markdown/Y3版56-3总论8-药代.md",
+          "pages": 45
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch04",
+      "kind": "chapter",
+      "chapter_num": 4,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第四章 传出神经系统药理概论",
+      "page": "chapter-04-ans-intro.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch04",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch04",
+      "question_count": 22,
+      "slide_question_count": 3,
+      "topics": [
+        "准确区分胆碱能神经与去甲肾上腺素能神经的解剖分布（含两个交感节后纤维特例）",
+        "掌握 ACh 的合成、储存、释放与 AChE 水解失活过程",
+        "掌握 NA 合成路径（限速酶：酪氨酸羟化酶）与摄取-1 主导的失活方式",
+        "熟练记忆 M、N₁、N₂ 受体的分布部位与激动生理效应",
+        "熟练记忆 α₁、α₂、β₁、β₂、β₃ 受体的分布部位与激动生理效应"
+      ],
+      "sources": [
+        {
+          "file": "4-传出神经系统概论 影像.pdf",
+          "md": "markdown/4-传出神经系统概论 影像.md",
+          "pages": 21
+        },
+        {
+          "file": "传出神经系统药理概论.png",
+          "md": "markdown/传出神经系统药理概论.md",
+          "archived": "sources/mindmap-ch04.png"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch05",
+      "kind": "chapter",
+      "chapter_num": 5,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第五章 拟胆碱药和抗胆碱药",
+      "page": "chapter-05-cholinergic.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch05",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch05",
+      "question_count": 22,
+      "slide_question_count": 9,
+      "topics": [
+        "掌握毛果芸香碱对眼的缩瞳、降眼压、调节痉挛机制，临床应用及滴眼按压内眦注意事项",
+        "掌握易逆性抗 AChE 药机制，及新斯的明体内过程、临床应用、胆碱能危象与禁忌证",
+        "掌握有机磷中毒表现（M/N/CNS）、阿托品化指征及阿托品+解磷定合用原理",
+        "掌握阿托品六大系统作用、临床应用、中毒表现与青光眼/前列腺肥大禁忌",
+        "熟悉山莨菪碱（外周解痉抗休克）与东莨菪碱（中枢镇静抗晕动）的差异化特点"
+      ],
+      "sources": [
+        {
+          "file": "5-拟胆碱药和抗胆碱药 康复.pdf",
+          "md": "markdown/5-拟胆碱药和抗胆碱药 康复.md",
+          "pages": 58
+        },
+        {
+          "file": "拟胆碱药和抗胆碱药.png",
+          "md": "markdown/拟胆碱药和抗胆碱药.md",
+          "archived": "sources/mindmap-ch05.png"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch06",
+      "kind": "chapter",
+      "chapter_num": 6,
+      "block": "bank01",
+      "language": "zh",
+      "title": "第六章 肾上腺素受体激动药和拮抗药",
+      "page": "chapter-06-adrenergic.html",
+      "bank_page": "bank-01-general-ans.html#bank01-ch06",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch06",
+      "question_count": 22,
+      "slide_question_count": 9,
+      "topics": [
+        "掌握 CA 与 non-CA 构效关系（3,4-二羟基对口服、BBB、酶破坏与时程的影响）",
+        "全面对比 NA、Adr、DA、ISOP 的受体选择性、血压/心率变化、适应证与禁忌证",
+        "掌握肾上腺素救治过敏性休克（α1/β1/β2）与心脏骤停的受体机制及双相反应/翻转概念",
+        "掌握去甲肾上腺素滴注外漏坏死处理及多巴胺低中高剂量分层规律",
+        "掌握酚妥拉明的扩血管、兴奋心脏（含阻 α2）、拟胆碱/组胺样作用及五大应用"
+      ],
+      "sources": [
+        {
+          "file": "6-肾上腺素受体激动药和拮抗药 影像.pdf",
+          "md": "markdown/6-肾上腺素受体激动药和拮抗药 影像.md",
+          "pages": 54
+        },
+        {
+          "file": "肾上腺素受体激动药和拮抗药.jpg",
+          "md": "markdown/肾上腺素受体激动药和拮抗药.md",
+          "archived": "sources/mindmap-ch06.jpg"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch09",
+      "kind": "chapter",
+      "chapter_num": 9,
+      "block": "bank02",
+      "language": "zh",
+      "title": "第九章 镇静催眠药",
+      "page": "chapter-09-sedative-hypnotic.html",
+      "bank_page": "bank-02-cns.html#bank02-ch09",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch09",
+      "question_count": 22,
+      "slide_question_count": 4,
+      "topics": [
+        "掌握苯二氮䓬类按半衰期的三级分类（长效>24h、中效10–24h、短效3–8h）及地西泮药动学特点（口服快、肌注慢、活性代谢物）",
+        "掌握苯二氮䓬类增强 GABA 作用增加 Cl- 通道开放频率的机制，以及抗焦虑、镇静催眠、癫痫持续状态首选、中枢肌松四大用途",
+        "掌握苯二氮䓬类不良反应及特异性拮抗剂氟马西尼（安易醒）的作用与鉴别意义",
+        "熟悉巴比妥类延长 Cl- 通道开放时间/直接拟 GABA 机制、明显缩短 REMS 致停药反跳、肝药酶诱导（及治新生儿黄疸）与被取代原因",
+        "掌握巴比妥类急性中毒抢救要点（高锰酸钾洗胃、Na2SO4 导泻、NaHCO3 碱化尿液、呼吸支持与美解眠）"
+      ],
+      "sources": [
+        {
+          "file": "第9章 镇静催眠药.pdf",
+          "md": "markdown/第9章 镇静催眠药.md",
+          "pages": 41
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch11",
+      "kind": "chapter",
+      "chapter_num": 11,
+      "block": "bank02",
+      "language": "zh",
+      "title": "第十一章 精神障碍治疗药物",
+      "page": "chapter-11-psychotropic.html",
+      "bank_page": "bank-02-cns.html#bank02-ch11",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch11",
+      "question_count": 22,
+      "slide_question_count": 2,
+      "topics": [
+        "掌握脑内四条 DA 神经通路的生理功能及氯丙嗪阻断各自通路后产生的治疗效应与不良反应",
+        "掌握氯丙嗪的三大中枢作用（抗Ⅰ型精神病、镇吐不含晕动症、双向影响体温与冬眠合剂）及体位性低血压解救禁 Adr",
+        "熟悉第二代抗精神病药（氯氮平、奥氮平、利培酮、阿立哌唑）的特点及氯氮平粒细胞减少风险",
+        "掌握 TCAs（氯米帕明等抗 M 胆碱反应、心脏奎尼丁样毒性、强迫症首选）与 SSRIs（五朵金花个体化特点及禁联用 MAOIs）",
+        "掌握碳酸锂抗躁狂机制、0.8–1.5 mmol/L 治疗窗、与 Na+ 竞争重吸收及生理盐水加速排泄救治"
+      ],
+      "sources": [
+        {
+          "file": "第11章 精神障碍治疗药物.pdf",
+          "md": "markdown/第11章 精神障碍治疗药物.md",
+          "pages": 63
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch12",
+      "kind": "chapter",
+      "chapter_num": 12,
+      "block": "bank02",
+      "language": "zh",
+      "title": "第十二章 镇痛药",
+      "page": "chapter-12-analgesics.html",
+      "bank_page": "bank-02-cns.html#bank02-ch12",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch12",
+      "question_count": 22,
+      "slide_question_count": 2,
+      "topics": [
+        "掌握吗啡激动突触前后膜阿片受体抑制痛觉传入机制及中枢“三镇一抑二兴奋”、外周平滑肌/心血管作用",
+        "掌握吗啡四大临床应用（剧痛、内脏绞痛合用阿托品、心源性哮喘三机制、阿片酊止泻）及六项明确禁忌证",
+        "掌握哌替啶与吗啡的异同点（分娩止痛时间窗、无镇咳缩瞳、抗术后寒战、冬眠合剂、去甲哌替啶惊厥毒性）",
+        "熟悉芬太尼家族（芬太尼/瑞芬太尼）与纳洛酮在阿片急性中毒呼吸抑制抢救及成瘾诊断中的应用",
+        "了解可待因、美沙酮（脱毒）、曲马多、喷他佐辛（呼吸抑制封顶/忌心梗）、罗通定及癌症三阶梯原则"
+      ],
+      "sources": [
+        {
+          "file": "第12章 镇痛药.pdf",
+          "md": "markdown/第12章 镇痛药.md",
+          "pages": 36
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch13",
+      "kind": "chapter",
+      "chapter_num": 13,
+      "block": "bank02",
+      "language": "zh",
+      "title": "第十三章 解热镇痛抗炎药",
+      "page": "chapter-13-nsaids.html",
+      "bank_page": "bank-02-cns.html#bank02-ch13",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch13",
+      "question_count": 22,
+      "slide_question_count": 2,
+      "topics": [
+        "掌握 COX-1 与 COX-2 的生理/病理区分及 NSAIDs 解热（对比氯丙嗪）、镇痛（对比吗啡）、抗炎三共性",
+        "掌握阿司匹林 <1 g/d 一级消除与 >=1 g/d 零级消除转换，及解热镇痛、抗风湿、小剂量抗血栓（TXA2/PGI2）作用",
+        "掌握阿司匹林六大不良反应（胃肠溃疡、凝血障碍停1周/Vit K、水杨酸反应碳酸氢钠、哮喘激素、Reye综合征）及禁忌",
+        "掌握对乙酰氨基酚无外周抗炎作用、儿童病毒感染替代地位及 >10 g 急性中毒性肝坏死风险",
+        "熟悉布洛芬（胃肠刺激小）与塞来昔布（高选择性 COX-2 抑制剂）的临床特点及尼美舒利儿童限制"
+      ],
+      "sources": [
+        {
+          "file": "第13 章 解热镇痛抗炎药.pdf",
+          "md": "markdown/第13 章 解热镇痛抗炎药.md",
+          "pages": 35
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch15",
+      "kind": "chapter",
+      "chapter_num": 15,
+      "block": "bank03",
+      "language": "zh",
+      "title": "第十五章 利尿药及脱水药",
+      "page": "chapter-15-diuretics.html",
+      "bank_page": "bank-03-cardiovascular.html#bank03-ch15",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch15",
+      "question_count": 22,
+      "slide_question_count": 5,
+      "topics": [
+        "阐述呋塞米抑制髓袢升支粗段 Na+-K+-2Cl- 同向转运体的利尿及扩血管机制，并列出6项主要临床应用",
+        "掌握呋塞米的四大不良反应（电解质紊乱含低镁致顽固低钾、耳毒性及配伍禁忌、高尿酸、糖脂异常）",
+        "区分氢氯噻嗪利尿、降压（初期与持续机制）及抗利尿（肾性尿崩症）机制与临床应用",
+        "精准区分高效与中效利尿药对血钙、尿钙的不同影响及在结石/高钙血症中的应用",
+        "掌握螺内酯的保钾机制、与醛固酮水平的相关性及高血钾/性激素样不良反应"
+      ],
+      "sources": [
+        {
+          "file": "第15 章 利尿药及脱水药.pdf",
+          "md": "markdown/第15 章 利尿药及脱水药.md",
+          "pages": 38
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch16",
+      "kind": "chapter",
+      "chapter_num": 16,
+      "block": "bank03",
+      "language": "zh",
+      "title": "第十六章 抗高血压药",
+      "page": "chapter-16-antihypertensive.html",
+      "bank_page": "bank-03-cardiovascular.html#bank03-ch16",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch16",
+      "question_count": 22,
+      "slide_question_count": 8,
+      "topics": [
+        "默写抗高血压药六大分类及代表药，并明确 ABCD 一线降压药的各自地位",
+        "完整掌握卡托普利（ACEI）与氯沙坦（ARB）的机制、临床应用、5项核心对比及禁忌证",
+        "区分二氢吡啶类（硝苯地平、氨氯地平）与非二氢吡啶类（维拉帕米、地尔硫䓬）的作用与副作用差异",
+        "阐述氢氯噻嗪和普萘洛尔各自的降压机制、临床应用及代谢/心肺禁忌",
+        "熟悉可乐定的中枢 α2 机制及戒断应用、哌唑嗪的首剂效应及预防、硝普钠的避光静滴与硫氰化物中毒"
+      ],
+      "sources": [
+        {
+          "file": "第16章 抗高血压药-3学时.pptx",
+          "md": "markdown/第16章 抗高血压药-3学时.md",
+          "pages": 59
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch18",
+      "kind": "chapter",
+      "chapter_num": 18,
+      "block": "bank03",
+      "language": "zh",
+      "title": "第十八章 抗心绞痛药",
+      "page": "chapter-18-antianginal.html",
+      "bank_page": "bank-03-cardiovascular.html#bank03-ch18",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch18",
+      "question_count": 22,
+      "slide_question_count": 4,
+      "topics": [
+        "理解心肌耗氧的四大决定因素及心绞痛临床分型（稳定型 vs 不稳定型/变异型）",
+        "掌握硝酸甘油舌下含服原因及 NO-sGC-cGMP 舒张血管平滑肌的生化学机制",
+        "阐述硝酸甘油降耗氧、扩输送血管促侧支循环及增加心内膜下缺血区血流的机制",
+        "掌握硝酸甘油耐受性机制（-SH 耗竭与 ≥8 h 无药期）、高铁血红蛋白血症及颅内压高/主狭/肥厚梗阻禁用",
+        "阐述硝酸甘油与普萘洛尔合用治疗心绞痛的协同优势及血压过低警示"
+      ],
+      "sources": [
+        {
+          "file": "第18章 抗心绞痛.pdf",
+          "md": "markdown/第18章 抗心绞痛.md",
+          "pages": 34
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch20",
+      "kind": "chapter",
+      "chapter_num": 20,
+      "block": "bank03",
+      "language": "zh",
+      "title": "第廿章 抗心力衰竭药",
+      "page": "chapter-20-heart-failure.html",
+      "bank_page": "bank-03-cardiovascular.html#bank03-ch20",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch20",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "掌握 CHF 神经内分泌激活与新/旧金三角（ACEI/ARNI + MRA + β阻断药）抗心室重构机制",
+        "掌握 ACEI 抗 CHF 双重机制（降 Ang II + 积聚缓激肽）、临床地位与两大禁用指征（双侧肾动脉狭窄、妊娠/喉头水肿史）",
+        "掌握 β 受体阻断药（美托洛尔/比索洛尔/卡维地洛）抗 CHF 机制与“小剂量起点、禁突停”五项注意事项",
+        "掌握强心苷正性肌力机制（抑制 Na+-K+-ATPase + CICR）及降低衰竭心肌耗氧量的原因",
+        "掌握强心苷治疗房颤/房扑的电生理差异及各型病因心衰的疗效分层"
+      ],
+      "sources": [
+        {
+          "file": "第20章 抗心力衰竭药.pdf",
+          "md": "markdown/第20章 抗心力衰竭药.md",
+          "pages": 63
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch21",
+      "kind": "chapter",
+      "chapter_num": 21,
+      "block": "bank04",
+      "language": "zh",
+      "title": "第廿一章 影响自体活性物质的药物",
+      "page": "chapter-21-autacoids.html",
+      "bank_page": "bank-04-endocrine-blood.html#bank04-ch21",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch21",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "区分自体活性物质与经典激素，并熟记组胺 H1–H4 受体分布及对应生理/病理效应",
+        "掌握一、二、三代 H1 受体拮抗药的代表药（氯苯那敏、氯雷他定等）、特点及嗜睡/心脏毒性差异",
+        "掌握 H1 受体拮抗药的临床应用与局限（皮肤黏膜变态反应首选、第一代抗晕止吐；哮喘效差、过敏性休克无效）",
+        "掌握胃壁细胞泌酸三通路及 H2 受体拮抗药对基础和夜间胃酸的抑制机制",
+        "对比西咪替丁、雷尼替丁与法莫替丁在抑酸活性、肝药酶抑制（CYP）及抗雄激素作用上的区别"
+      ],
+      "sources": [
+        {
+          "file": "第21章 影响自体活性物质的药物.pdf",
+          "md": "markdown/第21章 影响自体活性物质的药物.md",
+          "pages": 21
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch22",
+      "kind": "chapter",
+      "chapter_num": 22,
+      "block": "bank04",
+      "language": "zh",
+      "title": "第廿二章 肾上腺皮质激素类药物",
+      "page": "chapter-22-glucocorticoids.html",
+      "bank_page": "bank-04-endocrine-blood.html#bank04-ch22",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch22",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "掌握糖皮质激素基因效应（GRα/HSP90/GRE）与非基因效应机制",
+        "熟记糖皮质激素“四抗”（抗炎/抗免疫/抗过敏/抗休克）、代谢及允许作用",
+        "掌握常用制剂等效剂量表（第7页）及肝功能不全选药原则（氢化可的松/泼尼松龙）",
+        "掌握严重感染（先停激素后停抗生素）、自身免疫病（肾病综合征晨起顿服）等临床应用",
+        "全面识别长期不良反应（库欣、感染、溃疡、骨质疏松/股骨头坏死等）与两类停药反应"
+      ],
+      "sources": [
+        {
+          "file": "第22章 肾上腺皮质激素类药物.pdf",
+          "md": "markdown/第22章 肾上腺皮质激素类药物.md",
+          "pages": 43
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch23",
+      "kind": "chapter",
+      "chapter_num": 23,
+      "block": "bank04",
+      "language": "zh",
+      "title": "第廿三章 胰岛素和其他降血糖药",
+      "page": "chapter-23-antidiabetic.html",
+      "bank_page": "bank-04-endocrine-blood.html#bank04-ch23",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch23",
+      "question_count": 22,
+      "slide_question_count": 3,
+      "topics": [
+        "掌握胰岛素的机制（Ins-R/TPK/GLUT4 与 Na+-K+-ATPase）、制剂分类（第14页）及应用/不良反应",
+        "掌握磺酰脲类阻断 K_ATP 通道促胰岛素释放机制、代际特征（格列喹酮/格列美脲）及低血糖/尿崩症应用",
+        "掌握二甲双胍降糖五机制、T2DM 一线地位及胃肠反应、Vit B12 缺乏与乳酸性酸中毒不良反应",
+        "掌握 α-葡萄糖苷酶抑制剂（阿卡波糖）延缓多糖分解机制及低血糖仅用葡萄糖/蜂蜜解救原则",
+        "掌握 GLP-1RA（利拉鲁肽/司美格鲁肽）与 DPP-4i（西格列汀）葡萄糖依赖机制、心肾获益及甲状腺髓样癌/胰腺炎禁忌"
+      ],
+      "sources": [
+        {
+          "file": "第23章 胰岛素和其他降血糖药.pdf",
+          "md": "markdown/第23章 胰岛素和其他降血糖药.md",
+          "pages": 49
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch24",
+      "kind": "chapter",
+      "chapter_num": 24,
+      "block": "bank04",
+      "language": "zh",
+      "title": "第廿四章 甲状腺激素和抗甲状腺药",
+      "page": "chapter-24-thyroid.html",
+      "bank_page": "bank-04-endocrine-blood.html#bank04-ch24",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch24",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "理解甲状腺激素合成、腺泡腔胶质贮存、蛋白水解酶释放及下丘脑-垂体负反馈调节",
+        "掌握甲状腺激素（L-T4 与 T3）的体内过程（第7页纯图）、药理作用、临床应用（含 T3 抑制试验）与服药注意事项",
+        "掌握硫脲类（MMI vs PTU）的作用机制、起效慢原因、三大临床应用（第18页纯图）与八大不良反应（第19页纯图）",
+        "熟悉碘及碘化物小剂量 vs 大剂量相反效应、术前 2 周合用原理、脱逸现象及三大不良反应（第24页纯图）",
+        "熟悉放射性碘 131I 的 β/γ 射线机制、成人 Graves 病适应证、甲减发生率及 20 岁以下/孕哺禁忌"
+      ],
+      "sources": [
+        {
+          "file": "第24章 甲状腺激素和抗甲状腺药.pdf",
+          "md": "markdown/第24章 甲状腺激素和抗甲状腺药.md",
+          "pages": 32
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch25",
+      "kind": "chapter",
+      "chapter_num": 25,
+      "block": "bank04",
+      "language": "zh",
+      "title": "第廿五章 作用于血液及造血器官的药物",
+      "page": "chapter-25-hematologic.html",
+      "bank_page": "bank-04-endocrine-blood.html#bank04-ch25",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch25",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "掌握肝素的作用机制（AT-III）、体内外特点、临床应用（含 DIC 早期）及出血（鱼精蛋白）/HIT（水蛭素/阿加曲班）处理",
+        "掌握华法林的作用机制（VKORC1/II、VII、IX、X）、与肝素 7 维对比（第27页表）、相互作用及过量维生素 K 解救",
+        "熟悉低分子量肝素（LMWH）与直接凝血酶抑制剂（水蛭素、阿加曲班）的机制与临床定位",
+        "掌握溶栓药（链激酶、尿激酶、阿替普酶、瑞替普酶）特点、治疗窗（<6 h）与氨甲苯酸/氨甲环酸解救，及阿司匹林抗血小板机制",
+        "掌握维生素 K 的促凝机制、临床应用及新生儿/G-6-PD 缺乏者 K1 vs K3/K4 禁忌区别"
+      ],
+      "sources": [
+        {
+          "file": "第25 章 作用于血液及造血器官的药物.pdf",
+          "md": "markdown/第25 章 作用于血液及造血器官的药物.md",
+          "pages": 51
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch31",
+      "kind": "chapter",
+      "chapter_num": 31,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅一章 抗菌药物概论",
+      "page": "chapter-31-antimicrobial-intro.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch31",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch31",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "准确区分抗菌药与抗生素、广谱与窄谱、MIC 与 MBC（18–24h 抑菌 vs 减少 99.9% 杀菌）。",
+        "掌握化疗指数公式 CI = LD50/ED50 及其局限性（青霉素 CI 高但仍致过敏性休克）。",
+        "理解 PAE（抗生素后效应）与 FEE（首次接触效应）对延长给药间隔与一日一次给药的指导意义。",
+        "熟记抗菌药物四大作用靶点（细胞壁、胞浆膜磷脂/麦角固醇、70S 30S/50S 核糖体、叶酸/核酸代谢）。",
+        "掌握细菌耐药六大机制及具体代表（PBP2a、OprD、PABA、β-内酰胺酶与钝化酶等）。"
+      ],
+      "sources": [
+        {
+          "file": "第31章 抗菌药物概论 2026.pdf",
+          "md": "markdown/第31章 抗菌药物概论 2026.md",
+          "pages": 32
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch32",
+      "kind": "chapter",
+      "chapter_num": 32,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅二章 β-内酰胺类抗生素",
+      "page": "chapter-32-beta-lactams.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch32",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch32",
+      "question_count": 22,
+      "slide_question_count": 4,
+      "topics": [
+        "掌握 6-APA / 7-ACA 结构、PBPs 转肽酶抑制与自溶酶激活机制，及“牵制机制”/ PBP2a 等六大耐药机制。",
+        "熟记青霉素G抗菌谱（六球四杆三螺一放）、丙磺舒相互作用、赫氏反应及过敏性休克“一问二试三观察”+ 0.1% 肾上腺素抢救。",
+        "掌握五类半合成青霉素代表药与抗菌特点（尤其甲氧西林不耐酸、氨苄/阿莫西林不耐酶且无效于铜绿、羧苄/哌拉西林抗铜绿）。",
+        "掌握 1–5 代头孢抗菌谱、肾毒性、BBB 穿透与“双硫仑样反应”（头孢孟多/头孢哌酮/拉氧头孢 72h 禁酒）。",
+        "熟悉亚胺培南-西司他丁（1:1）、头孢西丁、拉氧头孢、氨曲南及三大β-内酰胺酶抑制剂复方制剂。"
+      ],
+      "sources": [
+        {
+          "file": "第32章 β-内酰胺类抗生素2026.pdf",
+          "md": "markdown/第32章 β-内酰胺类抗生素2026.md",
+          "pages": 52
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch33",
+      "kind": "chapter",
+      "chapter_num": 33,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅三章 大环内酯与林可霉素类",
+      "page": "chapter-33-macrolides.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch33",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch33",
+      "question_count": 22,
+      "slide_question_count": 2,
+      "topics": [
+        "掌握红霉素的 50S 亚基抗菌机制、抗菌谱（六球四杆三螺一放 + 军团/支原/衣原/百日/空弯）及替代青霉素地位",
+        "掌握红霉素六大不良反应及“心肝儿中毒耳受伤”记忆模型（胆汁淤积肝损、Q-T 延长、可逆耳毒）",
+        "掌握阿奇霉素的药动学特征（t1/2 35–48h、服3停4）与抗肺炎支原体首选地位",
+        "掌握克林霉素的高骨浓度、金葡菌骨髓炎/厌氧菌首选适应证、伪膜性肠炎毒性及与红/氯霉素拮抗禁忌",
+        "熟悉克拉霉素（首过明显、肾排泄、抗幽门螺杆菌）、罗红霉素及第三代泰利霉素（无交叉耐药）特点"
+      ],
+      "sources": [
+        {
+          "file": "第33章 大环内酯与林可霉素类.pdf",
+          "md": "markdown/第33章 大环内酯与林可霉素类.md",
+          "pages": 21
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch34",
+      "kind": "chapter",
+      "chapter_num": 34,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅四章 氨基糖苷类及多粘菌素类",
+      "page": "chapter-34-aminoglycosides.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch34",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch34",
+      "question_count": 22,
+      "slide_question_count": 6,
+      "topics": [
+        "掌握氨基糖苷类体外内共性：口服难吸收/肌注完全、内耳与肾皮质蓄积、原形肾排泄",
+        "掌握 30S 亚基全过程抑制（起始/延伸错译/终止）、阳离子破膜及厌氧菌天然耐药机制",
+        "掌握三大耐药机制（三大钝化酶、摄取减少/外排、S12 蛋白突变）与碱性环境增效特点",
+        "掌握四大不良反应防治及“双加钙剂”抢救（肌阻滞：新斯的明+钙剂；过敏性休克：肾上腺素+钙剂）",
+        "掌握庆大霉素、妥布霉素（抗铜绿最强）、阿米卡星（耐药株首选）及依替米星（毒性最小）的临床定位"
+      ],
+      "sources": [
+        {
+          "file": "第34章 氨基糖苷类及多粘菌素类抗生素.pdf",
+          "md": "markdown/第34章 氨基糖苷类及多粘菌素类抗生素.md",
+          "pages": 24
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch35",
+      "kind": "chapter",
+      "chapter_num": 35,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅五章 四环素和氯霉素",
+      "page": "chapter-35-tetracyclines.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch35",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch35",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "能阐明四环素（30S 亚基 A 位）与氯霉素（50S 亚基肽酰基转移酶）机制差异及 50S 竞争拮抗药物",
+        "熟记四环素类“二菌四体”抗菌谱及无效菌（铜绿假单胞菌、变形杆菌）与首选适应证",
+        "掌握多价金属阳离子对四环素吸收的螯合影响及多西环素、米诺环素的药动/毒理特色",
+        "掌握四环素类二重感染（真菌 vs 伪膜性肠炎）的针对性防治方案及 8 岁以下/孕妇禁用依据",
+        "能区分氯霉素可逆性血细胞减少、不可逆再障（剂量无关）及灰婴综合征的线粒体与 UGT 机制"
+      ],
+      "sources": [
+        {
+          "file": "第35章 四环素和氯霉素.pdf",
+          "md": "markdown/第35章 四环素和氯霉素.md",
+          "pages": 21
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch36",
+      "kind": "chapter",
+      "chapter_num": 36,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅六章 人工合成抗菌药",
+      "page": "chapter-36-synthetic-antibacterials.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch36",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch36",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "掌握氟喹诺酮“阴二阳四”双靶点机制、SOS 修复与 1–5 代结构/安全性演化",
+        "掌握诺氟沙星、环丙沙星、左氧氟沙星、莫西沙星、洛美/氟罗/司帕沙星的特色及四大不良反应（CNS/光敏/软骨跟腱/胃肠）",
+        "掌握磺胺类竞争 PABA 机制、临床三大注意（首剂加倍/除脓/忌普鲁卡因）及 SD/SMZ/SASP/SML/SD-Ag 分工",
+        "掌握复方新诺明（SMZ+TMP 5:1）双重阻断叶酸代谢的协同机制与尿路结晶、新生儿核黄疸防治",
+        "掌握甲硝唑的无氧还原激活机制及厌氧菌、原虫、Hp、伪膜性肠炎五大核心用途"
+      ],
+      "sources": [
+        {
+          "file": "第36章 人工合成抗菌药.pdf",
+          "md": "markdown/第36章 人工合成抗菌药.md",
+          "pages": 49
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch37",
+      "kind": "chapter",
+      "chapter_num": 37,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第卅七章 抗结核病药",
+      "page": "chapter-37-antituberculosis.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch37",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch37",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "掌握异烟肼作用机制（分枝菌酸）、体内快慢乙酰化差异、Vit B6 防治周围神经炎及肝药酶抑制",
+        "掌握利福平作用机制（RNA 聚合酶）、空腹顿服/与 PAS 间隔 8–12 h、橘红色尿、流感综合征及强效酶诱导",
+        "熟悉乙胺丁醇机制（阿拉伯糖基转移酶）及特征性球后视神经炎（红绿色盲）监测",
+        "熟悉吡嗪酰胺酸性胞内杀菌防复发机制及肝毒性、高尿酸血症/痛风不良反应",
+        "了解链霉素胞外专杀定位及疗程 <= 3 月 / 总量 <= 30 g 限量，及二线抗结核药特色"
+      ],
+      "sources": [
+        {
+          "file": "第37章 抗结核病药 .pdf",
+          "md": "markdown/第37章 抗结核病药.md",
+          "pages": 32
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "ch41",
+      "kind": "chapter",
+      "chapter_num": 41,
+      "block": "bank05",
+      "language": "zh",
+      "title": "第四十一章 抗恶性肿瘤药",
+      "page": "chapter-41-antineoplastic.html",
+      "bank_page": "bank-05-chemo.html#bank05-ch41",
+      "pitfalls_page": "pitfalls-master.html#pitfall-ch41",
+      "question_count": 22,
+      "slide_question_count": 0,
+      "topics": [
+        "掌握肿瘤临床四大困境、G0 期复发根源及 CCSA vs CCNSA 动力学术语与招募/同步化策略",
+        "掌握五大抗代谢药（MTX、5-FU、6-MP、HU、Ara-C）S 期靶酶、应用及 MTX 救援/别嘌醇减量规则",
+        "掌握破坏 DNA（CTX/白消安/顺铂/BLM/喜树碱）与转录/蛋白类（ADM/VCR/紫杉醇/L-门冬酰胺酶）机制与专毒防治",
+        "牢记“无明显骨髓抑制”例外药物（糖皮质激素、博来霉素、L-门冬酰胺酶、长春新碱）及止吐三联方案",
+        "掌握免疫治疗（IL-2/IFN/CAR-T/PD-1/PD-L1/CTLA-4）机制、CRS 与 irAE 糖皮质激素处置原则"
+      ],
+      "sources": [
+        {
+          "file": "第41章 抗恶性肿瘤药.pdf",
+          "md": "markdown/第41章 抗恶性肿瘤药.md",
+          "pages": 69
+        }
+      ],
+      "status": "complete"
+    }
+  ]
+}

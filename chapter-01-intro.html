@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN" data-study-kind="chapter" data-template-version="1" data-theme="light" data-chapter-id="ch01">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第一章 绪论 · 药理学离线学习库</title>
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/pharma.css">
+  <script defer src="assets/vendor/katex/katex.min.js"></script>
+  <script defer src="assets/vendor/katex/mhchem.min.js"></script>
+  <script defer src="assets/study-flow/v1/search-index.js"></script>
+  <script defer src="assets/js/pharma-core.js"></script>
+  <script defer src="assets/js/pharma-chapter.js"></script>
+</head>
+<body>
+<header class="site-header" data-no-search>
+  <div class="header-inner">
+    <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-btn aria-label="切换菜单">☰ 目录</button>
+    <a class="brand-link" href="index.html">
+      <span class="brand-mark" aria-hidden="true">药</span>
+      <span>药理学 · 临床参考学习库</span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      <a class="nav-pill" href="index.html">学习门户</a>
+      <a class="nav-pill" href="pitfalls-master.html">易错与对比总汇</a>
+      <a class="nav-pill is-active" href="bank-01-general-ans.html">总论/传出题库</a>
+      <a class="nav-pill" href="bank-03-cardiovascular.html">心血管题库</a>
+      <a class="nav-pill" href="bank-05-chemo.html">化疗抗菌题库</a>
+    </nav>
+    <div class="header-search">
+      <div class="search-input-wrap">
+        <label class="sr-only" for="pharma-search-input">搜索知识点或题库</label>
+        <input id="pharma-search-input" class="search-input" type="search" placeholder="搜索药名、机制、公式、题干…" data-search-input autocomplete="off">
+        <button type="button" class="search-clear-btn" data-search-clear aria-label="清空搜索">✕</button>
+      </div>
+      <label class="sr-only" for="pharma-search-scope">搜索范围</label>
+      <select id="pharma-search-scope" class="search-scope-select" data-search-scope>
+        <option value="all">全学习库</option>
+        <option value="page">本页</option>
+      </select>
+      <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 深色模式</button>
+    </div>
+  </div>
+</header>
+
+<div class="search-results-panel" data-search-results data-no-search hidden></div>
+<button type="button" class="sidebar-reopen-pill" data-sidebar-reopen data-sidebar-open data-no-search>☰ 打开目录</button>
+<div class="drawer-backdrop" data-drawer-backdrop data-no-search></div>
+
+<div class="page-shell">
+  <aside class="sidebar" data-no-search aria-label="页面导航目录">
+    <div class="sidebar-top">
+      <span class="sidebar-title">本页导航</span>
+      <button type="button" class="sidebar-collapse-btn" data-sidebar-collapse>关闭目录</button>
+    </div>
+    
+    <div class="toc-group-label">章节结构</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#ch01-sec-syllabus">1. 考纲分层</a></li>
+      <li><a class="toc-link" href="#ch01-sec-mindmap">2. 思维导图与框架</a></li>
+      <li><a class="toc-link" href="#ch01-sec-concepts">3. 核心概念与机制</a></li>
+      <li><a class="toc-link" href="#ch01-sec-formulas">4. 核心公式与参数</a></li>
+      <li><a class="toc-link" href="#ch01-sec-drugs">5. 药物四维精要表</a></li>
+      <li><a class="toc-link" href="#ch01-sec-hooks">6. 记忆口诀与词根</a></li>
+      <li><a class="toc-link" href="#ch01-sec-figures">7. 课件原图精解</a></li>
+      <li><a class="toc-link" href="#ch01-sec-flashcards">8. 挖空背诵与掌握度</a></li>
+      <li><a class="toc-link" href="#ch01-sec-pitfalls">9. 高频易错与直达</a></li>
+      <li><a class="toc-link" href="#ch01-sec-sources">10. 课件溯源核验</a></li>
+    </ul>
+    <div class="toc-group-label">跨页直达</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="bank-01-general-ans.html#bank01-ch01">→ 本章题库练习</a></li>
+      <li><a class="toc-link" href="pitfalls-master.html#pitfall-ch01">→ 全书易错汇总</a></li>
+      <li><a class="toc-link" href="index.html#index-sec-chapters">← 返回章节矩阵</a></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    
+    <section class="hero-banner">
+      <div class="hero-kicker">
+        <span class="badge badge-accent">板块一：总论与传出神经系统</span>
+        <span>·</span>
+        <span>Y3版56-1总论8-绪论.pptx（共29页，重庆医科大学药理教研室蒋青松主讲；第19页纯图版撤市药品表已完整转录）</span>
+      </div>
+      <h1>第一章 绪论</h1>
+      <p class="hero-subtitle">药理学研究对象与双翼学科（PD/PK）、药物与毒物剂量转化、新药研发临床分期、撤市药警示及影像药理学交叉前沿</p>
+      <div class="hero-actions" data-no-search>
+        <a class="btn btn-primary" href="bank-01-general-ans.html#bank01-ch01">进入本章题库实战 →</a>
+        <a class="btn" href="pitfalls-master.html#pitfall-ch01">高频易错定位</a>
+        <span class="badge badge-master" data-mastery-counter>已掌握 0 / 5 (0%)</span>
+      </div>
+    </section>
+    <div class="chapter-toolbar" data-no-search>
+      <button type="button" class="btn btn-sm" data-cloze-toggle-all aria-pressed="false">🙈 一键挖空背诵</button>
+      <button type="button" class="btn btn-sm" data-expand-all>展开全部卡片</button>
+      <button type="button" class="btn btn-sm" data-collapse-all>收起全部卡片</button>
+      <span style="font-size:0.82rem;color:var(--ink-muted);margin-left:auto;">提示：点击任意挖空词条可单独显隐；打印（Ctrl+P）自动展开全答案</span>
+    </div>
+
+    <section id="ch01-sec-syllabus" class="section-card">
+      <div class="section-heading">
+        <h2>一、教学考纲分层</h2>
+        <span class="section-kicker">#ch01-sec-syllabus</span>
+      </div>
+      <div class="syllabus-grid">
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-master">掌握</span> 核心重点</h3>
+          <ul><li>药物、毒物、药理学（Pharmacology）、药物效应动力学（PD）和药物代谢动力学（PK）的定义</li><li>药物与毒物的本质关系：同一化学物质在不同剂量下可呈药物或毒物效应（如砒霜/三氧化二砷低剂量治疗 M3 型急性早幼粒细胞白血病）</li><li>PD（药物对机体的作用：药理作用与机制）与 PK（机体对药物的作用：ADME 体内过程及血药浓度经时变化）的双向区分</li></ul>
+        </div>
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-familiar">熟悉</span> 重要考点</h3>
+          <ul><li>新药的定义（未曾在中国境内外上市销售的药品）及新药研发长周期、高投入流程（12–15 年、8 亿美元以上、5,000–10,000 化合物筛选出 1 个上市新药）</li><li>临床试验 I、II、III、IV 期的主要目的、受试者类型、样本量规模及临床定位；老药新用实例（沙利度胺、阿司匹林）与严重不良反应撤市教训</li><li>影像药理学（Radiopharmacology / Pharmacological Imaging）三大交叉方向：分子影像靶向探针、定量影像 PK/PD、药物毒理影像学</li></ul>
+        </div>
+        <div class="syllabus-tier">
+          <h3><span class="badge badge-understand">了解</span> 拓展背景</h3>
+          <ul><li>药理学学科性质、两大任务（指导临床安全有效经济方便用药；创制寻找新药）及学习方法（总论明概念、各论清分类、抓代表药、重两重性）</li><li>药理学发展简史：古代天然药（黄连、牛黄、雄黄与《亚伯斯古医籍》1500 BC）、现代活性成分提取（毛地黄→地高辛、颠茄→阿托品）、近代药理学奠基人（Rudolf Buchheim、Claude Bernard、Oswald Schmiedeberg）</li><li>类器官技术等非动物实验新方法（NAM）在药物筛选与毒理学评价中的前沿趋势</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ch01-sec-mindmap" class="section-card">
+      <div class="section-heading">
+        <h2>二、本章思维导图与知识框架</h2>
+        <span class="section-kicker">#ch01-sec-mindmap</span>
+      </div>
+      
+      <div class="mindmap-outline"><ul><li><strong>一、药理学核心概念与双翼体系</strong><ul><li><strong>药理学</strong>：研究药物与机体（包括病原体）相互作用及其规律的学科</li><li><strong>药物效应动力学（PD）</strong>：What a drug does to the body → 药理作用、作用机制、不良反应</li><li><strong>药物代谢动力学（PK）</strong>：What the body does to a drug → 吸收（A）、分布（D）、代谢（M）、排泄（E）与血药浓度动态变化</li><li><strong>药物 vs 毒物</strong>：药物用于预防、诊断、治疗疾病；毒物危害机体，两者无绝对界限，关键在于<span class="cloze-blank">剂量</span></li></ul></li><li><strong>二、药理学任务、新药研发与药物警戒</strong><ul><li><strong>合理用药原则</strong>：安全、有效、经济、方便</li><li><strong>新药定义</strong>：未曾在中国境内外上市销售的药品（12–15 年，临床前 → Ⅰ/Ⅱ/Ⅲ 期上市 → Ⅳ 期上市后监测）</li><li><strong>历史警示与撤市</strong>：沙利度胺“反应停”致海豹样畸形；罗非昔布、西布曲明、阿司咪唑等心血管/瓣膜毒性撤市；老药新用（沙利度胺治麻风结节红斑与多发性骨髓瘤；阿司匹林防血栓）</li></ul></li><li><strong>三、学科简史与影像药理学前沿</strong><ul><li><strong>简史里程碑</strong>：Ebers papyrus（1500 BC）→ Buchheim（受体前驱）→ Claude Bernard（箭毒作用于神经-肌肉接头）→ Schmiedeberg（现代药理学创始人）</li><li><strong>影像药理学</strong>：分子影像（PET-CT/靶向探针）｜定量影像 PK/PD（动态增强 CT/MRI）｜药物毒理影像学（Micro-CT/MRI 无创脏器毒性监测）</li></ul></li></ul></div>
+    </section>
+
+    <section id="ch01-sec-concepts" class="section-card">
+      <div class="section-heading">
+        <h2>三、核心概念与作用机制（含超纲直观解析）</h2>
+        <span class="section-kicker">#ch01-sec-concepts</span>
+      </div>
+      <div class="concepts-body"><p><strong>1. 药理学研究的“双向箭头”：PD 与 PK 如何拆解临床问题？</strong><br>【高中学段直观类比】把药物与人体想象成一场“双向对话”：<strong>药物效应动力学（PD）</strong>关心的是“药物对身体干了什么”（好比钥匙插进锁孔后打开或关掉门——表现为什么症状、血压怎么变、为什么发生过敏）；而<strong>药物代谢动力学（PK）</strong>关心的是“身体对药物干了什么”（好比身体把这把钥匙吸进来、送到全身、在肝脏改造拆解、再经肾脏排出体外，多久在血里测不到）。临床增强 CT 注射碘对比剂后 5 分钟突发呼吸困难与低血压（BP 80/50 mmHg）属于药物引发的病理生理效应（<span class="cloze-blank">PD 范畴</span>，急性不良反应）；而第 2 天抽血已测不到对比剂则是机体通过肾脏将该药全部清除的结果（<span class="cloze-blank">PK 范畴</span>）。</p><p><strong>2. 药物与毒物没有绝对鸿沟：剂量决定“天使或魔鬼”</strong><br>凡能预防、诊断和治疗疾病的化学物质称为药物，危害机体的称为毒物，两者之间仅隔着一道“<span class="cloze-blank">剂量</span>”界限——任何药物超量都可变成毒物（包括过量饮水亦可水中毒）。反之，传统剧毒物质<strong>砒霜（三氧化二砷，<span class="math-inline" data-tex="\ce{As2O3}" data-formula-id="ch01-f01" data-source="Y3版56-1总论8-绪论.pptx（共29页，重庆医科大学药理教研室蒋青松主讲；第19页纯图版撤市药品表已完整转录）"></span>）</strong>在精确控制治疗剂量下，可诱导 <span class="cloze-blank">M3 型白血病（急性早幼粒细胞白血病）</span> 细胞分化与凋亡，成为经典救命良药，是“毒物变药物”的典型例证。</p><p><strong>3. 新药临床试验 I–IV 期分期定位与“老药新用”启示</strong><br>按我国药品注册定义，新药是指<span class="cloze-blank">未曾在中国境内外上市销售</span>的药品。研发需耗时 12–15 年、投入逾 8 亿美元，从 5,000–10,000 个候选化合物经临床前筛选（约 250 个）进入临床研究（约 5 个），最终仅约 1 个获批。<strong>I 期</strong>重在安全性、耐受性与人体 PK（20–100 例健康志愿者，抗肿瘤药等特殊药物为患者）；<strong>II 期</strong>在 100–300 例目标患者中初探疗效与剂量；<strong>III 期</strong>在 300–3,000 例甚至数千例患者中多中心随机对照确证疗效与获益-风险，是上市申请的关键依据；<strong>IV 期</strong>为上市后数千至上万人的真实世界监测，发现罕见或远期不良反应。1959–1961 年<strong>沙利度胺（反应停）</strong>因致畸造成上万例海豹样畸形儿撤市；然而科研人员后来揭示其抗血管生成与免疫调节作用，于 1998 年获批用于<span class="cloze-blank">麻风性结节红斑</span>、2006 年用于<span class="cloze-blank">多发性骨髓瘤</span>，与阿司匹林（1985 年拓展用于防治血栓形成）共同诠释了“老药新用”与严密药物警戒的双重价值。</p><p><strong>4. 我国部分严重不良反应撤市药品全景转录（源自课件第 19 页纯图版）</strong><br>课件第 19 页原图汇总了 8 种因严重心脏、血管或神经系统不良反应在我国撤市的代表药物，集中于<strong>心血管及心脏电生理毒性</strong>：①<strong>罗非昔布</strong>（骨关节炎、痛经｜心肌梗塞和心脏猝死｜默克｜2004 年）；②<strong>替加色罗</strong>（肠易激综合征｜严重缺血性心血管事件｜诺华｜2007 年）；③<strong>阿司咪唑</strong>（抗过敏治疗｜心脏毒性反应｜强生｜2007 年）；④<strong>培高利特</strong>（帕金森综合征｜心脏瓣膜的损害｜礼来｜2008 年）；⑤<strong>芬氟拉明</strong>（肥胖｜心脏瓣膜损害｜施维雅｜2009 年）；⑥<strong>西布曲明</strong>（肥胖｜增加心脏病及中风机率｜雅培｜2010 年）；⑦<strong>右丙氧芬</strong>（缓解轻中度疼痛｜导致心电图中 QRS 波异常｜美国 XANODYNE｜2011 年）；⑧<strong>丁咯地尔</strong>（脑血管扩张｜神经系统和心血管系统不良反应｜法国 CEPHALON｜2013 年）。</p><p><strong>5. 现代药理学奠基人与影像药理学（医学影像学专业核心交叉）</strong><br>公元前 1500 年埃及《亚伯斯古医籍》（Ebers papyrus）记载天然植物药（现代从毛地黄提取强心苷<span class="cloze-blank">地高辛</span>、从颠茄提取抗胆碱药<span class="cloze-blank">阿托品</span>）；近代实验药理学由三大先驱奠基：<strong>Rudolf Buchheim</strong> 提出药物与细胞相互作用（“受体”理论前驱），<strong>Claude Bernard</strong> 证实<span class="cloze-blank">箭毒作用于神经-肌肉接头</span>（最早药物作用机制研究），<strong>Oswald Schmiedeberg</strong> 为现代药理学创始人。结合医学影像专业，<strong>影像药理学</strong>重点涵盖：①<strong>分子影像</strong>（PET-CT、荧光成像与靶向探针，活体可视化药物分布、靶点结合与穿透血脑屏障/肿瘤能力）；②<strong>定量影像 PK/PD</strong>（动态增强 CT/MRI 计算组织血流与通透性，建立影像标志物与药效动力学模型）；③<strong>药物毒理影像学</strong>（Micro-CT、小动物 MRI 无创动态观测肺、肾、心肌等脏器毒性）。前沿评价还引入了<strong>类器官技术</strong>（2025 年 7 月欧盟计划自 2026 年起逐步淘汰化学品安全评估动物实验，强制采用类器官等新方法 NAM）。</p></div>
+    </section>
+
+    <section id="ch01-sec-formulas" class="section-card">
+      <div class="section-heading">
+        <h2>四、核心公式、药代/药效参数与化学式</h2>
+        <span class="section-kicker">#ch01-sec-formulas</span>
+      </div>
+      <div class="formula-grid">
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">药理学双向研究逻辑关系式（PD vs PK）</span>
+                <span class="formula-source">Y3版56-1总论8-绪论.pptx#slide=4,6,7</span>
+              </div>
+              <div class="math-display" data-tex="\text{药物} \underset{\text{PK（处置/ADME：吸收、分布、代谢、排泄）}}{\overset{\text{PD（效应/机制：药理作用与不良反应）}}{\rightleftharpoons}} \text{机体（含病原体）}" data-formula-id="ch01-f01" data-source="Y3版56-1总论8-绪论.pptx#slide=4,6,7"></div>
+              <p class="formula-meaning">PD（药物效应动力学）刻画药物对机体的作用及机制；PK（药物代谢动力学）刻画机体对药物的体内处置过程及血药浓度随时间的变化规律。</p>
+            </div>
+            <div class="formula-card">
+              <div class="formula-card-head">
+                <span class="formula-label">药物与毒物的剂量转化及三氧化二砷代表例</span>
+                <span class="formula-source">Y3版56-1总论8-绪论.pptx#slide=14</span>
+              </div>
+              <div class="math-display" data-tex="\text{物质}\xrightarrow{\text{治疗剂量}}\text{药物（如 }\ce{As2O3}\text{ 诱导 M3 型白血病细胞分化凋亡）}\quad ; \quad \text{物质}\xrightarrow{\text{过量}}\text{毒物}" data-formula-id="ch01-f02" data-source="Y3版56-1总论8-绪论.pptx#slide=14"></div>
+              <p class="formula-meaning">药物与毒物并无绝对界限，随剂量与用药对象不同而相互转化。</p>
+            </div></div>
+    </section>
+
+    <section id="ch01-sec-drugs" class="section-card">
+      <div class="section-heading">
+        <h2>五、药物四维精要对比表</h2>
+        <span class="section-kicker">#ch01-sec-drugs</span>
+      </div>
+      <div class="table-scroll">
+        <table class="pharma-table">
+          <thead>
+            <tr>
+              <th>代表药物</th>
+              <th>作用机制</th>
+              <th>临床应用</th>
+              <th>不良反应与禁忌</th>
+            </tr>
+          </thead>
+          <tbody><tr><td><strong><span class="cloze-blank">三氧化二砷</span>（砒霜，<span class="math-inline" data-tex="\ce{As2O3}" data-formula-id="ch01-f02" data-source="Y3版56-1总论8-绪论.pptx（共29页，重庆医科大学药理教研室蒋青松主讲；第19页纯图版撤市药品表已完整转录）"></span>）</strong></td><td>低治疗剂量下诱导急性早幼粒细胞分化并触发癌细胞凋亡（体现“毒物→药物”的剂量转化）</td><td>治疗 <span class="cloze-blank">M3 型白血病</span>（急性早幼粒细胞白血病）</td><td>高剂量即为剧毒毒物，需严格监测剂量与肝肾/心电毒性</td></tr><tr><td><strong><span class="cloze-blank">地高辛</span> / <span class="cloze-blank">阿托品</span>（天然植物活性成分代表）</strong></td><td>分别源于毛地黄（foxglove）与颠茄（deadly nightshade），体现从粗提生药走向单体活性成分的现代药理学转折</td><td>地高辛用于心力衰竭与房颤；阿托品作为 M 胆碱受体阻断剂用于解痉、散瞳及有机磷中毒解救</td><td>毛地黄类安全范围窄易中毒；阿托品阻断 M 受体广泛引起口干、视力模糊、心率加快等</td></tr><tr><td><strong><span class="cloze-blank">沙利度胺</span>（反应停）</strong></td><td>原为镇静止吐药，具强烈致畸性；后揭示其抗血管生成与免疫调节机制（老药新用典范）</td><td>曾因致畸撤市；1998 年重新用于<span class="cloze-blank">麻风性结节红斑</span>，2006 年用于<span class="cloze-blank">多发性骨髓瘤</span></td><td>妊娠期绝对禁用（引起胎儿<span class="cloze-blank">海豹样畸形</span>）；神经毒性与血栓风险</td></tr><tr><td><strong><span class="cloze-blank">罗非昔布</span> / <span class="cloze-blank">替加色罗</span>（撤市药代表）</strong></td><td>罗非昔布（默克，2004 撤市）选择性抑制 COX-2 打破血栓素与前列环素平衡；替加色罗（诺华，2007 撤市）激动 5-HT4 受体</td><td>原分别用于骨关节炎/痛经与肠易激综合征（已因严重风险撤市）</td><td>罗非昔布致<span class="cloze-blank">心肌梗塞和心脏猝死</span>；替加色罗致严重缺血性心血管事件</td></tr><tr><td><strong><span class="cloze-blank">芬氟拉明</span> / <span class="cloze-blank">西布曲明</span> / 培高利特（撤市药代表）</strong></td><td>芬氟拉明与培高利特激活心脏瓣膜 5-HT2B 受体诱发瓣膜病变；西布曲明抑制 5-HT/NA 再摄取升高心血管负荷</td><td>前两者原用于肥胖症（2009/2010 撤市），培高利特原用于帕金森综合征（2008 撤市）</td><td>芬氟拉明、培高利特致<span class="cloze-blank">心脏瓣膜损害</span>；西布曲明增加心脏病及中风机率</td></tr><tr><td><strong><span class="cloze-blank">阿司咪唑</span> / <span class="cloze-blank">右丙氧芬</span> / 丁咯地尔（撤市药代表）</strong></td><td>阿司咪唑阻断心肌钾通道致 QT 延长；右丙氧芬抑制心肌钠通道诱发 QRS 异常</td><td>原分别用于抗过敏（2007）、轻中度疼痛（2011）、脑血管扩张（2013 均已撤市）</td><td>阿司咪唑致心脏毒性；右丙氧芬致<span class="cloze-blank">心电图 QRS 波异常</span>；丁咯地尔致神经及心血管系统不良反应</td></tr><tr><td><strong><span class="cloze-blank">碘对比剂</span>（增强 CT 示例）</strong></td><td>静注后随血液循环分布并经肾小球滤过原形排出（PK），极少数体质触发免疫或非免疫肥大细胞脱颗粒反应（PD）</td><td>增强 CT 影像诊断（属“诊断疾病”的广义药物范畴）</td><td>5 min 内出现皮肤瘙痒、呼吸困难、低血压（BP 80/50 mmHg）等急性不良反应，需迅速抗休克抢救</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ch01-sec-hooks" class="section-card">
+      <div class="section-heading">
+        <h2>六、记忆口诀与药名词根规律</h2>
+        <span class="section-kicker">#ch01-sec-hooks</span>
+      </div>
+      
+        <div class="hook-card">
+          <h3>PD 与 PK 一句话区分（动作发起者决定归属）</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>药理学的两大分支始终围绕“药物”与“机体”谁作用于谁：只要问“药怎么改变身体”，就是 PD；只要问“身体怎么搬运/拆解/排出药”，就是 PK。</div>
+          <div class="hook-mnemonic">“PD 是药搞人（效应+机理），PK 是人搞药（吸收分布代谢排）”。</div>
+          <div class="hook-verify">课件参考：课件第4、7页原文：PD = what a drug does to the body；PK = what the body does to a drug。</div>
+        </div>
+        <div class="hook-card">
+          <h3>新药临床试验 I–IV 期目标与人群口诀</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>新药上人必须遵循“先测安全（健康人少量），再探有效（少患者摸剂量），再大样本确证（上千人批准上市），上市后持续盯罕毒（数千上万人）”的递进逻辑。</div>
+          <div class="hook-mnemonic">“一期健志测安全（20–100），二期患者探量效（100–300），三期千例定上市（300–3000），四期上市查罕毒（数千至上万）”。</div>
+          <div class="hook-verify">课件参考：课件第18页表格：I期健康志愿者（抗肿瘤药等特殊药物为患者）20–100人；II期100–300人；III期300–3000人；IV期数千人至上万人。</div>
+        </div>
+        <div class="hook-card">
+          <h3>八种撤市药品按核心损伤归类记忆</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>课件第19页列出的8种我国撤市药几乎全部因严重心脏或心脑血管毒性退场，可按“心梗缺血 / 心脏瓣膜 / 心律心电”三组记忆。</div>
+          <div class="hook-mnemonic">“梗缺（罗非昔布、替加色罗、西布曲明），瓣膜（培高利特、芬氟拉明），心电毒（阿司咪唑心脏毒、右丙氧芬QRS、丁咯地尔神经心血管）”。</div>
+          <div class="hook-verify">课件参考：第19页原图（sources/ch01-p19-withdrawn-drugs.png）：罗非昔布(2004心肌梗塞和心脏猝死)、替加色罗(2007缺血性心血管事件)、阿司咪唑(2007心脏毒性)、培高利特(2008心脏瓣膜损害)、芬氟拉明(2009心脏瓣膜损害)、西布曲明(2010心脏病及中风)、右丙氧芬(2011 QRS波异常)、丁咯地尔(2013神经和心血管不良反应)。</div>
+        </div>
+        <div class="hook-card">
+          <h3>药理学三大奠基人物对应口诀</h3>
+          <div class="hook-mechanism"><strong>机制锚点：</strong>现代实验药理学从经验生药走向细胞与受体机理，关键在于把“药效”定位到具体组织接头并建立独立实验室学科。</div>
+          <div class="hook-mnemonic">“布赫（Buchheim）启受体，伯纳（Bernard）箭毒接头里，施密（Schmiedeberg）现代药理第一人”。</div>
+          <div class="hook-verify">课件参考：课件第24页：Rudolf Buchheim 为“受体”理论前驱；Claude Bernard 证实箭毒作用于神经-肌肉接头；Oswald Schmiedeberg 为现代药理学创始人。</div>
+        </div>
+    </section>
+
+    <section id="ch01-sec-figures" class="section-card">
+      <div class="section-heading">
+        <h2>七、课件原图精解与灯箱图库</h2>
+        <span class="section-kicker">#ch01-sec-figures</span>
+      </div>
+      <div class="figure-grid">
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch01-p14-drug-vs-poison.png" data-lightbox-caption="药物与毒物的剂量界限示意图（天然来源与剂型转化）" data-lightbox-source="Y3版56-1总论8-绪论.pptx#slide=14">
+                <img src="sources/ch01-p14-drug-vs-poison.png" alt="药物与毒物的剂量界限示意图（天然来源与剂型转化）" loading="lazy">
+              </button>
+              <figcaption>药物与毒物的剂量界限示意图（天然来源与剂型转化）<span class="figure-source-tag">Y3版56-1总论8-绪论.pptx#slide=14</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch01-p17-new-drug-rd.png" data-lightbox-caption="新药研发高投入长周期（12–15年，5000–10000→250→5→1）阶段流程图" data-lightbox-source="Y3版56-1总论8-绪论.pptx#slide=17">
+                <img src="sources/ch01-p17-new-drug-rd.png" alt="新药研发高投入长周期（12–15年，5000–10000→250→5→1）阶段流程图" loading="lazy">
+              </button>
+              <figcaption>新药研发高投入长周期（12–15年，5000–10000→250→5→1）阶段流程图<span class="figure-source-tag">Y3版56-1总论8-绪论.pptx#slide=17</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch01-p19-withdrawn-drugs.png" data-lightbox-caption="我国部分严重不良反应撤市药品列表（纯图版：2004–2013年8种药品）" data-lightbox-source="Y3版56-1总论8-绪论.pptx#slide=19">
+                <img src="sources/ch01-p19-withdrawn-drugs.png" alt="我国部分严重不良反应撤市药品列表（纯图版：2004–2013年8种药品）" loading="lazy">
+              </button>
+              <figcaption>我国部分严重不良反应撤市药品列表（纯图版：2004–2013年8种药品）<span class="figure-source-tag">Y3版56-1总论8-绪论.pptx#slide=19</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <button type="button" class="figure-trigger" data-lightbox-src="sources/ch01-p20-organoid-tech.png" data-lightbox-caption="类器官技术与2026年欧盟逐步淘汰动物实验新方法（NAM）政策背景" data-lightbox-source="Y3版56-1总论8-绪论.pptx#slide=20">
+                <img src="sources/ch01-p20-organoid-tech.png" alt="类器官技术与2026年欧盟逐步淘汰动物实验新方法（NAM）政策背景" loading="lazy">
+              </button>
+              <figcaption>类器官技术与2026年欧盟逐步淘汰动物实验新方法（NAM）政策背景<span class="figure-source-tag">Y3版56-1总论8-绪论.pptx#slide=20</span></figcaption>
+            </figure></div>
+    </section>
+
+    <section id="ch01-sec-flashcards" class="section-card">
+      <div class="section-heading">
+        <h2>八、主动回忆闪卡与章节掌握度自查</h2>
+        <span class="section-kicker">#ch01-sec-flashcards</span>
+      </div>
+      <div class="flashcard-list">
+        <details id="ch01-fc-01" class="flashcard">
+          <summary>什么是药理学、药物效应动力学（PD）与药物代谢动力学（PK）？三者有何关系？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>药理学是研究药物与机体（包括病原体）相互作用及其规律的学科，包含两大支柱：PD 研究药物对机体的作用及机制（药理作用与机制）；PK 研究机体对药物的处置过程（吸收、分布、代谢、排泄）及血药浓度随时间的变化规律。</div>
+            <div class="flashcard-hint">💡 机制提示：双向箭头：PD = 药→人；PK = 人→药</div>
+          </div>
+        </details>
+        <details id="ch01-fc-02" class="flashcard">
+          <summary>为什么用于“诊断疾病”的碘对比剂也属于药物？增强 CT 注射后 5 min 休克与第 2 天测不到药物分别对应哪门学科？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>药物的定义为“用于预防、诊断及治疗疾病的物质”，碘对比剂用于影像诊断故属药物。注射后 5 min 突发皮肤瘙痒、呼吸困难、BP 80/50 mmHg 属于药物引起的机体不良反应（PD 范畴）；2 h 缓解及第 2 天血中测不到对比剂反映药物被机体代谢和经肾排泄清除（PK 范畴）。</div>
+            <div class="flashcard-hint">💡 机制提示：预防+诊断+治疗皆为药物；应急反应看 PD，第 2 天排空看 PK</div>
+          </div>
+        </details>
+        <details id="ch01-fc-03" class="flashcard">
+          <summary>中国药品管理法规对“新药”的定义是什么？I–IV 期临床试验各有何核心目的？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>新药是指未曾在中国境内外上市销售的药品。I 期（20–100例健康志愿者，抗肿瘤药等特殊药物为患者）测安全性、耐受性与 PK；II 期（100–300例患者）初探疗效与剂量；III 期（300–3000例患者）多中心对照确证疗效与安全性以供上市申请；IV 期（数千至上万人）开展上市后真实世界研究与罕见/远期 ADR 监测。</div>
+            <div class="flashcard-hint">💡 机制提示：“中国境内外”均未上市；I安→II探→III证→IV监</div>
+          </div>
+        </details>
+        <details id="ch01-fc-04" class="flashcard">
+          <summary>列出课件第 19 页因心脏瓣膜损害或心电图 QRS 波异常而在我国撤市的代表药品，并说明“反应停”沙利度胺如何实现老药新用？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>心脏瓣膜损害撤市：培高利特（2008，帕金森）、芬氟拉明（2009，肥胖）；心电图 QRS 波异常撤市：右丙氧芬（2011，止痛）；另有罗非昔布（2004 心梗猝死）、替加色罗（2007 缺血事件）、阿司咪唑（2007 心脏毒）、西布曲明（2010 心脏病及中风）、丁咯地尔（2013 神经心血管不良反应）。沙利度胺曾因致海豹样畸形撤市，后因发现其免疫调节与抗血管生成作用，先后重新获批治疗麻风性结节红斑（1998）与多发性骨髓瘤（2006）。</div>
+            <div class="flashcard-hint">💡 机制提示：8 种撤市药多毁在心脏；反应停因机理再发现而“起死回生”</div>
+          </div>
+        </details>
+        <details id="ch01-fc-05" class="flashcard">
+          <summary>影像药理学（Radiopharmacology）包含哪三大交叉研究方向？</summary>
+          <div class="flashcard-answer">
+            <div><strong>答：</strong>①分子影像（PET-CT、荧光成像与靶向探针，活体可视化药物分布、靶点结合与血脑屏障穿透）；②定量影像 PK/PD（利用动态增强 CT/MRI 计算组织血流与通透性并建模）；③药物毒理影像学（用 Micro-CT、小动物 MRI 无创动态观测肺、肾、心肌等脏器毒性）。</div>
+            <div class="flashcard-hint">💡 机制提示：分子探针看分布 + 动态增强算 PK/PD + Micro-CT/MRI 无创看毒理</div>
+          </div>
+        </details></div>
+      <h3 style="margin-top:18px;">考纲要点掌握度打卡（自动保存至本地）</h3>
+      <div style="display:flex;align-items:center;gap:12px;margin:8px 0;">
+        <span class="badge badge-master" data-mastery-counter>已掌握 0 / 5 (0%)</span>
+        <div class="progress-track" style="flex:1;"><div class="progress-fill" data-mastery-bar style="width:0%"></div></div>
+      </div>
+      <div class="mastery-list">
+        <label id="ch01-m-01" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch01-m-01">
+          <span>准确默写药物、毒物、药理学、PD 和 PK 的定义，并能用临床案例区分 PD 与 PK</span>
+        </label>
+        <label id="ch01-m-02" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch01-m-02">
+          <span>理解药物与毒物的剂量转化关系（如三氧化二砷低剂量治疗 M3 型急性早幼粒细胞白血病）</span>
+        </label>
+        <label id="ch01-m-03" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch01-m-03">
+          <span>掌握新药定义及 I–IV 期临床试验的研究目的、受试者类型和人数规模</span>
+        </label>
+        <label id="ch01-m-04" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch01-m-04">
+          <span>熟悉课件第 19 页 8 种严重不良反应撤市药品及沙利度胺（反应停）的警示与老药新用</span>
+        </label>
+        <label id="ch01-m-05" class="mastery-item">
+          <input type="checkbox" data-mastery-id="ch01-m-05">
+          <span>了解药理学三大先驱（Buchheim、Bernard、Schmiedeberg）、天然活性成分来源及影像药理学三大方向</span>
+        </label></div>
+    </section>
+
+    <section id="ch01-sec-pitfalls" class="section-card">
+      <div class="section-heading">
+        <h2>九、本章高频易错点与双向复习直达</h2>
+        <span class="section-kicker">#ch01-sec-pitfalls</span>
+      </div>
+      <div class="pitfall-callout" style="margin-bottom:10px;"><strong>新药定义漏掉“境内外”限定：</strong>我国定义新药为“未曾在<strong>中国境内外</strong>上市销售的药品”，而非仅“未在中国境内上市”（已在国外上市仅未进入中国者不属于此严格定义）。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>把增强 CT 对比剂误认为“非药物”或混淆 PD 与 PK：</strong>药物包括预防、<strong>诊断</strong>及治疗疾病的物质，故碘对比剂属于药物。注射对比剂 5 min 发生呼吸困难、低血压属于 <strong>PD（机体对药理/病理刺激的效应）</strong>；第 2 天抽血测不到对比剂属于 <strong>PK（体内消除过程）</strong>。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>I 期临床试验受试者并非一律是健康志愿者：</strong>I 期通常招募 20–100 名健康志愿者，但<strong>抗肿瘤药等细胞毒或高风险特殊药物</strong>必须改用患者作为受试者，不可对健康人使用高毒抗肿瘤药。</div><div class="pitfall-callout" style="margin-bottom:10px;"><strong>将培高利特/芬氟拉明与罗非昔布/阿司咪唑的撤市心脏毒理混淆：</strong>培高利特（2008）与芬氟拉明（2009）特异性导致<strong>心脏瓣膜损害</strong>；罗非昔布（2004）致心肌梗塞和心脏猝死；右丙氧芬（2011）致<strong>心电图 QRS 波异常</strong>；阿司咪唑（2007）致心脏毒性反应。</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
+        <a class="btn btn-primary" href="bank-01-general-ans.html#bank01-ch01">前往本章题库刷题（板块一：总论与传出神经系统）→</a>
+        <a class="btn" href="pitfalls-master.html#pitfall-ch01">查看全书易错点总汇对应章节 →</a>
+      </div>
+    </section>
+
+    <section id="ch01-sec-sources" class="section-card">
+      <div class="section-heading">
+        <h2>十、课件来源与核验记录</h2>
+        <span class="section-kicker">#ch01-sec-sources</span>
+      </div>
+      <p>Y3版56-1总论8-绪论.pptx（共29页，重庆医科大学药理教研室蒋青松主讲；第19页纯图版撤市药品表已完整转录）</p>
+      <p style="font-size:0.86rem;color:var(--ink-muted);margin-bottom:0;">
+        核验标准：依据原始教学课件、随附 Markdown 及原图逐条比对药名、受体亚型、公式符号与禁忌证；纯图版幻灯片均已完整归档并转录关键结论。
+      </p>
+    </section>
+  </main>
+</div>
+
+<div id="pharma-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption-text" data-no-search hidden>
+  <div class="lightbox-dialog">
+    <div class="lightbox-toolbar">
+      <strong style="font-size:0.9rem;">原图高清查看</strong>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-sm" data-lightbox-zoom>🔍 放大原图</button>
+        <button type="button" class="btn btn-sm" data-lightbox-close aria-label="关闭原图弹窗">✕ 关闭</button>
+      </div>
+    </div>
+    <div class="lightbox-body" data-lightbox-body>
+      <img data-lightbox-img alt="课件原图预览">
+    </div>
+    <div class="lightbox-caption">
+      <div id="lightbox-caption-text" data-lightbox-caption></div>
+      <div class="figure-source-tag" data-lightbox-source></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

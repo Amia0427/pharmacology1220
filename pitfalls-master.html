@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="zh-CN" data-study-kind="pitfalls" data-template-version="1" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全书高频易错与药物对比总汇 · 药理学离线学习库</title>
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/pharma.css">
+  <script defer src="assets/vendor/katex/katex.min.js"></script>
+  <script defer src="assets/vendor/katex/mhchem.min.js"></script>
+  <script defer src="assets/study-flow/v1/search-index.js"></script>
+  <script defer src="assets/js/pharma-core.js"></script>
+  <script defer src="assets/js/pharma-chapter.js"></script>
+</head>
+<body>
+<header class="site-header" data-no-search>
+  <div class="header-inner">
+    <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-btn aria-label="切换菜单">☰ 目录</button>
+    <a class="brand-link" href="index.html">
+      <span class="brand-mark" aria-hidden="true">药</span>
+      <span>药理学 · 临床参考学习库</span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      <a class="nav-pill" href="index.html">学习门户</a>
+      <a class="nav-pill is-active" href="pitfalls-master.html">易错与对比总汇</a>
+      <a class="nav-pill" href="bank-01-general-ans.html">总论/传出题库</a>
+      <a class="nav-pill" href="bank-03-cardiovascular.html">心血管题库</a>
+      <a class="nav-pill" href="bank-05-chemo.html">化疗抗菌题库</a>
+    </nav>
+    <div class="header-search">
+      <div class="search-input-wrap">
+        <label class="sr-only" for="pharma-search-input">搜索知识点或题库</label>
+        <input id="pharma-search-input" class="search-input" type="search" placeholder="搜索药名、机制、公式、题干…" data-search-input autocomplete="off">
+        <button type="button" class="search-clear-btn" data-search-clear aria-label="清空搜索">✕</button>
+      </div>
+      <label class="sr-only" for="pharma-search-scope">搜索范围</label>
+      <select id="pharma-search-scope" class="search-scope-select" data-search-scope>
+        <option value="all">全学习库</option>
+        <option value="page">本页</option>
+      </select>
+      <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 深色模式</button>
+    </div>
+  </div>
+</header>
+
+<div class="search-results-panel" data-search-results data-no-search hidden></div>
+<button type="button" class="sidebar-reopen-pill" data-sidebar-reopen data-sidebar-open data-no-search>☰ 打开目录</button>
+<div class="drawer-backdrop" data-drawer-backdrop data-no-search></div>
+
+<div class="page-shell">
+  <aside class="sidebar" data-no-search aria-label="页面导航目录">
+    <div class="sidebar-top">
+      <span class="sidebar-title">本页导航</span>
+      <button type="button" class="sidebar-collapse-btn" data-sidebar-collapse>关闭目录</button>
+    </div>
+    
+    <div class="toc-group-label">总汇导航</div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#pitfall-sec-overview">全书失分模式总览</a></li>
+      <li><a class="toc-link" href="#pitfall-sec-tables">跨章易混药总表</a></li>
+      <li><a class="toc-link" href="#pitfall-sec-formulas">高危公式与计算陷阱</a></li>
+    </ul>
+    <div class="toc-group-label">27 章逐章易错</div>
+    <ul class="toc-list"><li><a class="toc-link" href="#pitfall-ch01">第一章 绪论</a></li><li><a class="toc-link" href="#pitfall-ch02">第二章 药物效应动力学</a></li><li><a class="toc-link" href="#pitfall-ch03">第三章 药物代谢动力学</a></li><li><a class="toc-link" href="#pitfall-ch04">第四章 传出神经系统药理概论</a></li><li><a class="toc-link" href="#pitfall-ch05">第五章 拟胆碱药和抗胆碱药</a></li><li><a class="toc-link" href="#pitfall-ch06">第六章 肾上腺素受体激动药和拮抗药</a></li><li><a class="toc-link" href="#pitfall-ch09">第九章 镇静催眠药</a></li><li><a class="toc-link" href="#pitfall-ch11">第十一章 精神障碍治疗药物</a></li><li><a class="toc-link" href="#pitfall-ch12">第十二章 镇痛药</a></li><li><a class="toc-link" href="#pitfall-ch13">第十三章 解热镇痛抗炎药</a></li><li><a class="toc-link" href="#pitfall-ch15">第十五章 利尿药及脱水药</a></li><li><a class="toc-link" href="#pitfall-ch16">第十六章 抗高血压药</a></li><li><a class="toc-link" href="#pitfall-ch18">第十八章 抗心绞痛药</a></li><li><a class="toc-link" href="#pitfall-ch20">第廿章 抗心力衰竭药</a></li><li><a class="toc-link" href="#pitfall-ch21">第廿一章 影响自体活性物质的药物</a></li><li><a class="toc-link" href="#pitfall-ch22">第廿二章 肾上腺皮质激素类药物</a></li><li><a class="toc-link" href="#pitfall-ch23">第廿三章 胰岛素和其他降血糖药</a></li><li><a class="toc-link" href="#pitfall-ch24">第廿四章 甲状腺激素和抗甲状腺药</a></li><li><a class="toc-link" href="#pitfall-ch25">第廿五章 作用于血液及造血器官的药物</a></li><li><a class="toc-link" href="#pitfall-ch31">第卅一章 抗菌药物概论</a></li><li><a class="toc-link" href="#pitfall-ch32">第卅二章 β-内酰胺类抗生素</a></li><li><a class="toc-link" href="#pitfall-ch33">第卅三章 大环内酯与林可霉素类</a></li><li><a class="toc-link" href="#pitfall-ch34">第卅四章 氨基糖苷类及多粘菌素类</a></li><li><a class="toc-link" href="#pitfall-ch35">第卅五章 四环素和氯霉素</a></li><li><a class="toc-link" href="#pitfall-ch36">第卅六章 人工合成抗菌药</a></li><li><a class="toc-link" href="#pitfall-ch37">第卅七章 抗结核病药</a></li><li><a class="toc-link" href="#pitfall-ch41">第四十一章 抗恶性肿瘤药</a></li></ul>
+  </aside>
+  <main class="main-content">
+    
+    <section id="pitfall-sec-overview" class="hero-banner">
+      <div class="hero-kicker"><span class="badge badge-slide">全书 27 章高频易错总汇</span></div>
+      <h1>《药理学》全书高频易错点与易混药物总表</h1>
+      <div class="hero-subtitle"><p>本页汇总《药理学》全书 27 章在<strong>受体翻转、传出神经对比、中枢抑制深度、心肾离子耦合、降压/心衰/降糖合并症选药、抗凝溶栓解救、抗菌谱与不良反应鉴别、药动/药效公式计算</strong>中最易失分的跨章节高频对比表与公式陷阱。每张对比表均附双向直达链接，可一键跳转对应章节四维精要表与系统题库实战。</p></div>
+    </section>
+
+    <section id="pitfall-sec-tables" class="section-card">
+      <div class="section-heading">
+        <h2>跨章易混药物权威对比总表</h2>
+        <span class="section-kicker">#pitfall-sec-tables</span>
+      </div>
+      
+        <div id="cross-cholinergic-vs-anticholinergic" style="margin-bottom:22px;">
+          <h3>表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>药物类别与代表药</th><th>核心作用机制与穿膜特点</th><th>对眼 / 腺体 / 平滑肌 / 心血管效应</th><th>核心临床应用</th><th>特征不良反应、解救与禁忌</th></tr></thead>
+              <tbody><tr><td><strong>毛果芸香碱</strong><br>（直接 M 受体激动药）</td><td>直接激动 M 受体；能透过角膜</td><td>缩瞳、降眼压（虹膜变薄开大前房角）、调节痉挛（睫状肌收缩、悬韧带松弛、晶状体变凸）；腺体分泌显著↑</td><td>闭角型/开角型青光眼、虹膜睫状体炎（与扩瞳药交替）、口腔干燥症、阿托品中毒解救</td><td>滴眼须按压内眦防全身吸收致 M 样症状（流泪、流涎、出汗、支气管痉挛）</td></tr><tr><td><strong>新斯的明</strong> vs <strong>毒扁豆碱</strong><br>（易逆性抗 AChE 药）</td><td><strong>新斯的明</strong>：季铵盐难过 BBB 与角膜；抑 AChE + 直接激动骨骼肌 <span class="math-inline" data-tex="N_M" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f01" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span> + 促 ACh 释放<br><strong>毒扁豆碱</strong>：叔胺易过 BBB 与角膜</td><td>新斯的明兴奋骨骼肌最强，胃肠/膀胱平滑肌次之；毒扁豆碱眼部缩瞳降眼压更强久</td><td>新斯的明：重症肌无力、非除极化肌松药中毒解救、术后腹气胀/尿潴留、阵发性室上速；毒扁豆碱：急性青光眼</td><td>新斯的明过量致胆碱能危象（用阿托品对抗 M 样），禁用于机械性肠/尿道梗阻；毒扁豆碱全身吸收毒性大且易头痛</td></tr><tr><td><strong>碘解磷定 / 氯解磷定</strong><br>（胆碱酯酶复活药）</td><td>肟基夺取磷酰化 AChE 上的磷酰基恢复酶活性；对已“老化”酶无效</td><td>对解除骨骼肌 <strong>N 样肌颤与呼吸肌麻痹</strong>最快最强，对 M 样和中枢症状缓解弱</td><td>有机磷酸酯类急性中毒解救（必须早期使用，联合阿托品）</td><td>单用不能拮抗已蓄积的 ACh 激动 M 受体，须联用早期、足量、反复阿托品至“阿托品化”</td></tr><tr><td><strong>阿托品</strong> vs <strong>山莨菪碱</strong> vs <strong>东莨菪碱</strong><br>（M 受体阻断药）</td><td><strong>阿托品</strong>：全面阻断 M 受体（大剂量阻 <span class="math-inline" data-tex="N_N" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f02" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span>）<br><strong>山莨菪碱</strong>：难过 BBB，外周选择性高<br><strong>东莨菪碱</strong>：极易过 BBB，中枢抑制强</td><td>阿托品：扩瞳、升眼压（虹膜变厚堵前房角）、调节麻痹；抑腺体、松平滑肌；0.5 mg 降心率（阻 <span class="math-inline" data-tex="M_1" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f03" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span>），1–2 mg 升心率（阻 <span class="math-inline" data-tex="M_2" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f04" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span>）；大剂量扩血管</td><td>阿托品：有机磷中毒首选、内脏绞痛、缓慢心律失常、虹晶粘、感染性休克；山莨菪碱：绞痛与感染性休克；东莨菪碱：麻醉前、晕动病、抗帕金森</td><td>三者均<strong>禁用于青光眼与前列腺肥大</strong>；阿托品中毒用毛果芸香碱/毒扁豆碱解救；东莨菪碱嗜睡镇静显著</td></tr><tr><td><strong>琥珀胆碱</strong> vs <strong>筒箭毒碱</strong><br>（<span class="math-inline" data-tex="N_M" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f05" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span> 肌松药）</td><td><strong>琥珀胆碱</strong>：除极化型（持续激动 <span class="math-inline" data-tex="N_M" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f06" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span> 致持久去极化，假性 ChE 水解）<br><strong>筒箭毒碱</strong>：非除极化型（竞争阻断 <span class="math-inline" data-tex="N_M" data-formula-id="pitfall-cholinergic-vs-anticholinergic-f07" data-source="表 1：拟胆碱药 vs 抗胆碱药（M 受体药、抗 AChE 药、生物碱与两类肌松药）对比"></span>）</td><td>琥珀胆碱先短暂<strong>肌束颤动</strong>后肌松（4–6 min）；筒箭毒碱无肌束颤动，促组胺释放及神经节阻断（约 80 min）</td><td>琥珀胆碱：气管插管等短时操作；筒箭毒碱：全麻辅助肌松（现多被顺阿曲库铵等取代）</td><td>琥珀胆碱致肌痛、<strong>高血钾</strong>、升眼压，<strong>严禁用新斯的明解救</strong>（会抑假性 ChE 加重阻滞）；筒箭毒碱可用<strong>新斯的明解救</strong></td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-05-cholinergic.html#ch05-sec-drugs">第五章 药物四维精要表 →</a><a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch05">板块一 第五章题库 →</a></div>
+        </div>
+        <div id="cross-catecholamines-cv" style="margin-bottom:22px;">
+          <h3>表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>药物（均属 CA，口服无效）</th><th>受体选择性</th><th>心率 / 心输出量</th><th>收缩压 / 舒张压 / 脉压差</th><th>血管与临床核心定位 / 禁忌与翻转规律</th></tr></thead>
+              <tbody><tr><td><strong>去甲肾上腺素（NA）</strong></td><td>强激动 <span class="math-inline" data-tex="\alpha_1, \alpha_2" data-formula-id="pitfall-catecholamines-cv-f01" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span>，弱激动 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-catecholamines-cv-f02" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span>，对 <span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-catecholamines-cv-f03" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span> 无作用</td><td>离体加快；整体因升压反射兴奋迷走，使<strong>整体心率↓</strong>；心输出量变化不大或略↓</td><td>收缩压↑、舒张压↑、脉压差小（小剂量仅 SP↑ 脉压略增）</td><td>只能静滴（或稀释口服治上消化道出血）；外漏致坏死用热敷 + <strong>酚妥拉明</strong>局封；禁用于高血压、动脉硬化、无尿/急性肾衰；<strong>α 阻断后只取消升压，不发生大幅翻转降压</strong></td></tr><tr><td><strong>肾上腺素（Adr）</strong></td><td>强激动 <span class="math-inline" data-tex="\alpha_1, \beta_1, \beta_2" data-formula-id="pitfall-catecholamines-cv-f04" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span></td><td>显著兴奋心脏（心率↑、收缩力↑、心输出量↑、耗氧↑）</td><td>治疗量 SP↑、DP 不变或略↓、脉压↑；大剂量 SP/DP 均↑；静注呈<strong>双相反应（先升后微降）</strong></td><td><strong>过敏性休克与心脏骤停首选</strong>、哮喘急性发作、配局麻药延吸收；过敏性休克首选大腿前外侧肌注，无绝对禁忌证；<strong>预给 α 阻断药（酚妥拉明/氯丙嗪）后出现“肾上腺素作用翻转”（升压变明显降压）</strong></td></tr><tr><td><strong>异丙肾上腺素（ISOP）</strong></td><td>强激动 <span class="math-inline" data-tex="\beta_1, \beta_2" data-formula-id="pitfall-catecholamines-cv-f05" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span>，无 <span class="math-inline" data-tex="\alpha" data-formula-id="pitfall-catecholamines-cv-f06" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span> 作用</td><td>心率↑↑、收缩力↑↑、心输出量↑（易诱发心律失常）</td><td>SP↑、<strong>DP↓↓（舒张骨骼肌血管）、脉压明显增大、平均血压↓</strong></td><td>支气管哮喘急性缓解、房室传导阻滞、心脏骤停、感染性休克（补足血容后）；<strong>禁用于冠心病、心肌炎、甲亢</strong>；无 α 作用故不发生翻转</td></tr><tr><td><strong>多巴胺（DA）</strong></td><td>剂量分层：<span class="math-inline" data-tex="<5" data-formula-id="pitfall-catecholamines-cv-f07" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span> 激 <span class="math-inline" data-tex="D_1" data-formula-id="pitfall-catecholamines-cv-f08" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span>；<span class="math-inline" data-tex="5\text{--}10" data-formula-id="pitfall-catecholamines-cv-f09" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span> 激 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-catecholamines-cv-f10" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span>；<span class="math-inline" data-tex="\gt 10\,\mu\mathrm{g/(kg\cdot min)}" data-formula-id="pitfall-catecholamines-cv-f11" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span> 激 <span class="math-inline" data-tex="\alpha_1" data-formula-id="pitfall-catecholamines-cv-f12" data-source="表 2：儿茶酚胺（CA）“三肾一多”心血管效应、剂量分层与肾上腺素翻转对比"></span></td><td>低中剂量心收缩力↑、心率影响小；大剂量心率加快</td><td>低剂量扩肾/肠/冠脉排钠利尿；中剂量 SP↑；高剂量 DP↑、脉压↓、缩肾致少尿</td><td>课件列举伴心功能或尿量下降的休克、急性心衰短期支持；<a href="chapter-06-adrenergic.html#ch06-sec-drugs">不推荐用低剂量多巴胺防治急性肾损伤</a>；严防滴速过高转为 α₁ 缩肾少尿</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-06-adrenergic.html#ch06-sec-drugs">第六章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-06-adrenergic.html#ch06-sec-formulas">第六章 多巴胺与翻转公式 →</a><a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch06">板块一 第六章题库 →</a></div>
+        </div>
+        <div id="cross-bzd-vs-barbiturates" style="margin-bottom:22px;">
+          <h3>表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>比较维度</th><th>苯二氮䓬类（地西泮、艾司唑仑、三唑仑等）</th><th>巴比妥类（苯巴比妥、异戊巴比妥、硫喷妥钠）</th><th>Z-drugs（唑吡坦、扎来普隆）& 水合氯醛</th></tr></thead>
+              <tbody><tr><td><strong><span class="math-inline" data-tex="\text{GABA}_\text{A}" data-formula-id="pitfall-bzd-vs-barbiturates-f01" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 受体机制</strong></td><td>结合 BZ 位点增强 GABA 亲和力，增加 <span class="math-inline" data-tex="\ce{Cl-}" data-formula-id="pitfall-bzd-vs-barbiturates-f02" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 通道<strong>开放频率</strong>（完全依赖内源性 GABA）</td><td>结合巴比妥位点延长 <span class="math-inline" data-tex="\ce{Cl-}" data-formula-id="pitfall-bzd-vs-barbiturates-f03" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 通道<strong>开放时间</strong>；高浓度无 GABA 时直接开通道，大剂量阻 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-bzd-vs-barbiturates-f04" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 释放</td><td>唑吡坦/扎来普隆选择性激动 <span class="math-inline" data-tex="\text{BZ}_1" data-formula-id="pitfall-bzd-vs-barbiturates-f05" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 受体亚型；水合氯醛不缩短 REMS</td></tr><tr><td><strong>对睡眠时相影响</strong></td><td>延长 NREMS 2 期、适度缩短 SWS（减夜惊梦游），对 <strong>REMS 影响小</strong>（停药反跳轻）</td><td><strong>明显缩短 REMS</strong>，骤停易致 REMS 反跳（频繁噩梦、焦虑激惹）</td><td>唑吡坦/扎来普隆几乎不破坏正常生理睡眠周期（佐匹克隆延长 SWS）</td></tr><tr><td><strong>中枢抑制深度与安全范围</strong></td><td>治疗指数大、安全范围宽，<strong>加大剂量一般不致麻醉或呼吸麻痹死亡</strong></td><td>随剂量加深依次镇静→催眠→抗惊厥→<strong>麻醉→延髓呼吸衰竭</strong>（5–10 倍催眠量可致死）</td><td>Z-drugs 宿醉及依赖性显著低于经典 BZs；水合氯醛过量抑呼吸及心肌</td></tr><tr><td><strong>药理谱与代表地位</strong></td><td>抗焦虑、镇静催眠、<strong>癫痫持续状态首选静注地西泮</strong>（肌注慢而不规则）、中枢肌松</td><td>抗癫痫/惊厥、诱肝药酶治新生儿黄疸、硫喷妥钠静脉麻醉；催眠已被 BZs 取代</td><td>唑吡坦/扎来普隆<strong>无抗癫痫及中枢肌松作用</strong>；10% 水合氯醛灌肠治小儿高热惊厥</td></tr><tr><td><strong>肝药酶与中毒抢救</strong></td><td>不诱导肝药酶；特效拮抗剂：<strong>氟马西尼</strong>（竞争阻断 BZ 位点）</td><td><strong>强效肝药酶诱导剂</strong>；抢救：高锰酸钾洗胃 + <strong><span class="math-inline" data-tex="\ce{Na2SO4}" data-formula-id="pitfall-bzd-vs-barbiturates-f06" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 导泻（禁用 <span class="math-inline" data-tex="\ce{MgSO4}" data-formula-id="pitfall-bzd-vs-barbiturates-f07" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span>）</strong> + <span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-bzd-vs-barbiturates-f08" data-source="表 3：苯二氮䓬类 vs 巴比妥类 vs 新型 Z-drugs（镇静催眠药深度对比）"></span> 碱化尿液</td><td>氟马西尼可拮抗 Z-drugs；水合氯醛中毒无氟马西尼指征，对症呼吸循环支持</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-09-sedative-hypnotic.html#ch09-sec-drugs">第九章 药物四维精要表 →</a><a class="btn btn-sm" href="bank-02-cns.html#bank02-ch09">板块二 第九章题库 →</a></div>
+        </div>
+        <div id="cross-diuretics-dehydrating" style="margin-bottom:22px;">
+          <h3>表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>代表药物与效价分级</th><th>作用部位与分子靶点</th><th>稀释 / 浓缩功能影响</th><th>对血钾与血钙影响</th><th>特征用途、特有不良反应与禁忌</th></tr></thead>
+              <tbody><tr><td><strong>呋塞米 / 布美他尼 / 托拉塞米</strong><br>（高效袢利尿药）</td><td>髓袢升支粗段：<br>抑制 <span class="math-inline" data-tex="\ce{Na+-K+-2Cl-}" data-formula-id="pitfall-diuretics-dehydrating-f01" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span> 同向转运体，扩血管（<span class="math-inline" data-tex="\ce{PGE2}" data-formula-id="pitfall-diuretics-dehydrating-f02" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span>↑）</td><td><strong>同时降低稀释与浓缩功能</strong>（排钠约 23%，效能 <span class="math-inline" data-tex="E_{\max}" data-formula-id="pitfall-diuretics-dehydrating-f03" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span> 最高）</td><td><strong>排钾（低血钾）</strong>、低镁（低镁致顽固低钾）、<strong>降血钙（尿钙↑）</strong></td><td>急性肺水肿/脑水肿/高钙血症/防急性肾衰；致低氯碱中毒、<strong>耳毒性</strong>（依他尼酸最重、布美他尼最小；禁配氨基糖苷类）、高尿酸；肾衰选托拉塞米较安全</td></tr><tr><td><strong>氢氯噻嗪 / 吲达帕胺</strong><br>（中效噻嗪及类噻嗪）</td><td>远曲小管近端：<br>抑制 <span class="math-inline" data-tex="\ce{Na+-Cl-}" data-formula-id="pitfall-diuretics-dehydrating-f04" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span> 同向转运体</td><td><strong>仅降低稀释功能</strong>，不影响肾脏浓缩功能</td><td><strong>排钾（低血钾）</strong>、低镁、<strong>升血钙（增强 PTH 促钙重吸收，降尿钙）</strong></td><td>高血压基础药、轻中度心性水肿、<strong>高尿钙肾结石</strong>、<strong>肾性尿崩症（抗利尿）</strong>；致“三高”（高糖、高脂、高尿酸；痛风/糖尿病慎用）；吲达帕胺不影响糖脂</td></tr><tr><td><strong>螺内酯 / 氨苯蝶啶</strong><br>（低效保钾利尿药）</td><td>远曲小管远端与集合管：<br>螺内酯阻<strong>醛固酮受体</strong>；氨苯蝶啶阻管腔 <span class="math-inline" data-tex="\ce{Na+}" data-formula-id="pitfall-diuretics-dehydrating-f05" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span> 通道</td><td>微弱降低集合管排钾保钠</td><td><strong>留钾（易致高血钾）</strong>；螺内酯效价与醛固酮水平正相关</td><td>伴醛固酮升高的肝硬化腹水/CHF（常与排钾药合用）；螺内酯致<strong>性激素样作用</strong>（男性乳房发育）；氨苯蝶啶抑二氢叶酸还原酶致<strong>巨幼贫</strong>；肾衰及高钾禁用</td></tr><tr><td><strong>乙酰唑胺</strong><br>（低效碳酸酐酶抑制药）</td><td>近曲小管及眼/脑：<br>抑制<strong>碳酸酐酶（CA）</strong>，减 <span class="math-inline" data-tex="\ce{H+-Na+}" data-formula-id="pitfall-diuretics-dehydrating-f06" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span> 交换</td><td>排 <span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-diuretics-dehydrating-f07" data-source="表 4：高效 / 中效 / 低效利尿药与脱水药作用部位、电解质变化与禁忌对比"></span>，利尿弱（受球-管平衡及下游代偿限制）</td><td>轻度排钾、引起<strong>代谢性酸中毒</strong></td><td>抑制房水/脑脊液生成，用于<strong>青光眼、急性高山病、纠正代谢性碱中毒</strong></td></tr><tr><td><strong>20% 甘露醇</strong><br>（渗透性脱水药）</td><td>静注提高血浆渗透压脱水，经肾小球滤过不被重吸收产生渗透利尿</td><td>增加水排出及髓质血流</td><td>一过性扩增血容量、稀释电解质</td><td><strong>脑水肿首选</strong>、青光眼、预防急性肾衰；口服不吸收仅作泻药；<strong>活动性颅内出血与充血性心力衰竭禁用</strong></td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-15-diuretics.html#ch15-sec-drugs">第十五章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-15-diuretics.html#ch15-sec-formulas">第十五章 离子耦合公式 →</a><a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch15">板块三 第十五章题库 →</a></div>
+        </div>
+        <div id="cross-antihypertensives-5classes" style="margin-bottom:22px;">
+          <h3>表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>类别与代表药</th><th>核心降压机制</th><th>合并症首选 / 黄金联合</th><th>特有不良反应</th><th>明确禁忌证</th></tr></thead>
+              <tbody><tr><td><strong>利尿药（D）</strong><br>氢氯噻嗪、吲达帕胺</td><td>初期排钠减血容量；长期使平滑肌胞内 <span class="math-inline" data-tex="\ce{Na+}" data-formula-id="pitfall-antihypertensives-5classes-f01" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span>↓ → <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-antihypertensives-5classes-f02" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span>↓ 直接扩血管</td><td>老年高血压、单纯收缩期高血压、伴 CHF；常与 ACEI/ARB/CCB 联合</td><td>低钾、低镁、高钙；噻嗪类致高尿酸、高血糖、高血脂（吲达帕胺对糖脂无明显影响）</td><td><strong>痛风</strong>忌用噻嗪类；合并低钾血症或潜在糖尿病慎/忌用</td></tr><tr><td><strong>β 受体阻断药（B）</strong><br>普萘洛尔、美托洛尔、卡维地洛</td><td>阻心脏 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-antihypertensives-5classes-f03" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 降 CO；阻肾脏 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-antihypertensives-5classes-f04" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 抑肾素；阻中枢及前膜 <span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-antihypertensives-5classes-f05" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 降交感</td><td>伴高肾素、窦性心动过速、心绞痛/心梗后、稳定期 CHF（联用二氢吡啶 CCB 理想）</td><td>诱发哮喘、心动过缓、AVB、升高 TG/VLDL、掩盖低血糖警报、骤停<strong>反跳现象</strong></td><td><strong>支气管哮喘</strong>、急性严重左心衰、窦缓、重度 AVB；忌与<strong>维拉帕米</strong>合用</td></tr><tr><td><strong>钙通道阻滞药（C）</strong><br>二氢吡啶（硝苯地平/氨氯地平）vs 非二氢吡啶（维拉帕米/地尔硫䓬）</td><td>阻滞 L 型 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-antihypertensives-5classes-f06" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 通道：二氢吡啶选扩外周小动脉与冠脉；非二氢吡啶强抑心肌、窦房结与房室结</td><td>伴左室肥厚、无症状动脉粥样硬化、老年高血压；非二氢吡啶适伴窦速/室上速；可联 ACEI/ARB/β 阻断（仅二氢吡啶）</td><td>硝苯地平（短效）致面红、踝部水肿、<strong>反射性心率加快</strong>（氨氯地平平稳无反射）；维拉帕米致心动过缓与便秘</td><td>非二氢吡啶禁用于重度心衰、窦缓、II–III° AVB 及合用 β 阻断药；短效硝苯地平不适 CHF</td></tr><tr><td><strong>ACEI（A）</strong><br>卡托普利、依那普利、赖诺普利</td><td>抑制 ACE：减少 <span class="math-inline" data-tex="\ce{Ang\,II}" data-formula-id="pitfall-antihypertensives-5classes-f07" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 与醛固酮；<strong>抑制缓激肽降解</strong>（K-K 系统增强）；抑交感并逆转重构</td><td>伴糖尿病肾病（降囊内压）、左室肥厚、CHF、心梗后；黄金联用氢氯噻嗪或 CCB</td><td>刺激性<strong>无痰干咳</strong>、血管神经性水肿、高血钾；含 <span class="math-inline" data-tex="\ce{-SH}" data-formula-id="pitfall-antihypertensives-5classes-f08" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 的卡托普利致<strong>青霉胺样反应</strong>；长期有 Ang II/ALD 逃逸</td><td><strong>双侧肾动脉狭窄、妊娠妇女</strong>、高血钾及血管水肿史禁用；禁与 ARNI 同用</td></tr><tr><td><strong>ARB（A）</strong><br>氯沙坦、缬沙坦、厄贝沙坦</td><td>选择性阻断 <span class="math-inline" data-tex="\ce{AT_1}" data-formula-id="pitfall-antihypertensives-5classes-f09" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 受体（完全阻断 ACE 及糜酶途径生成的 Ang II），保留 <span class="math-inline" data-tex="\ce{AT_2}" data-formula-id="pitfall-antihypertensives-5classes-f10" data-source="表 5：一线抗高血压五大类（ABCD：利尿药、β阻断药、CCB、ACEI、ARB）对比"></span> 扩血管效应；不影响缓激肽</td><td>同 ACEI，<strong>不能耐受 ACEI 干咳者的首选替代</strong>；无 Ang II/ALD 逃逸现象</td><td><strong>不引起干咳</strong>；可致低血压、高血钾、胎毒（氯沙坦兼可排尿酸）</td><td><strong>双侧肾动脉狭窄、妊娠妇女</strong>、高血钾禁用</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-16-antihypertensive.html#ch16-sec-drugs">第十六章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-16-antihypertensive.html#ch16-sec-concepts">第十六章 ACEI vs ARB 原表 →</a><a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch16">板块三 第十六章题库 →</a></div>
+        </div>
+        <div id="cross-hf-antianginal-core" style="margin-bottom:22px;">
+          <h3>表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>疾病与药物 / 组合</th><th>核心作用靶点与机制</th><th>临床地位与适用证</th><th>协同/电生理/血流重分配亮点</th><th>关键风险、中毒救治与禁用界限</th></tr></thead>
+              <tbody><tr><td><strong>CHF 新旧金三角与四联基石</strong><br>ACEI/ARB 或 ARNI + MRA + β阻断药 + SGLT-2i</td><td>ARNI（沙库巴曲缬沙坦）抑脑啡肽酶 + 阻 <span class="math-inline" data-tex="\ce{AT_1}" data-formula-id="pitfall-hf-antianginal-core-f01" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>；MRA（螺内酯/依普利酮）抗醛固酮重构；β阻断药（卡维地洛/比索洛尔/美托洛尔）抗交感上调 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-hf-antianginal-core-f02" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>；SGLT-2i（达格列净）降糖排钠护心肾</td><td>慢性收缩性 CHF 降低病死率核心基石（取代单纯强心旧策略）</td><td>达格列净 + ARNI + β阻断药 + MRA 构成现代四联；伊伐布雷定专阻窦房结 <span class="math-inline" data-tex="I_f" data-formula-id="pitfall-hf-antianginal-core-f03" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>；<strong>维立西呱</strong>直接激动 sGC 恢复 NO-cGMP 通路</td><td>β 阻断药须<strong>稳定期小剂量慢滴定，忌突停</strong>；ARNI 禁与 ACEI 同用（需洗脱期）；短效硝苯地平恶化 CHF 禁用</td></tr><tr><td><strong>强心苷类</strong><br>地高辛 / 洋地黄毒苷 / 毛花苷丙</td><td>适度抑制心肌膜 <span class="math-inline" data-tex="\ce{Na+-K+-ATPase}" data-formula-id="pitfall-hf-antianginal-core-f04" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> → <span class="math-inline" data-tex="\ce{Na+}_i" data-formula-id="pitfall-hf-antianginal-core-f05" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>↑ → 胞内 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-hf-antianginal-core-f06" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>↑ + CICR → 正性肌力；增迷走负性频率/传导</td><td><strong>房颤伴快速心室率</strong>的低排量收缩性 CHF；房颤、房扑减慢心室率</td><td>正性肌力同时缩小心室容积降室壁张力并减慢心率，故<strong>降低衰竭心肌总耗氧量</strong>；增加房室结隐匿性传导治房颤，缩心房 ERP 转房扑为房颤</td><td>停药指征：<strong>黄绿视、窦缓、频发室早</strong>。快速型救治：<strong>补钾（严重 AVB 禁用！）</strong>、苯妥英钠/利多卡因；缓慢型用阿托品；极重用 Fab 抗体。奎尼丁/维拉帕米/红霉素升高地高辛浓度</td></tr><tr><td><strong>硝酸甘油</strong><br>（舌下含服，1–2 min 起效）</td><td>在平滑肌经含巯基酶释放 <span class="math-inline" data-tex="\ce{NO}" data-formula-id="pitfall-hf-antianginal-core-f07" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> → 激活 sGC → <span class="math-inline" data-tex="\ce{cGMP}" data-formula-id="pitfall-hf-antianginal-core-f08" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>↑；小量扩静脉降前负荷、大剂量扩动脉</td><td>各型心绞痛（<strong>稳定型急救首选</strong>）、急性心梗、CHF</td><td><strong>选扩心外膜输送血管</strong>促侧支循环（防冠脉窃流）；降 LVEDP 促血流由心外膜向<strong>心内膜下缺血区</strong>重分配</td><td>口服首关消除极高（<span class="math-inline" data-tex="F\approx 8\%" data-formula-id="pitfall-hf-antianginal-core-f09" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span>）；连用耗竭 <span class="math-inline" data-tex="\ce{-SH}" data-formula-id="pitfall-hf-antianginal-core-f10" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> 致耐受（留 ≥8 h 无药期）；超量致高铁血红蛋白血症；<strong>颅内压高、严重主狭、肥厚梗阻心肌病禁用</strong></td></tr><tr><td><strong>硝酸甘油 + 普萘洛尔</strong> vs <strong>变异型心绞痛选药</strong></td><td>β 阻断药降心率与收缩力；硝苯地平强力阻断冠脉平滑肌 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-hf-antianginal-core-f11" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> 通道解痉</td><td>稳定/劳累型心绞痛宜联用硝酸甘油 + 普萘洛尔；<strong>变异型心绞痛首选硝苯地平</strong></td><td>普萘洛尔消除硝酸甘油反射性心率加快；硝酸甘油消除普萘洛尔所致心室容积增大和射血时间延长（注意防血压过低）</td><td><strong>变异型心绞痛不宜用普萘洛尔</strong>（阻 <span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-hf-antianginal-core-f12" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> 使 <span class="math-inline" data-tex="\alpha" data-formula-id="pitfall-hf-antianginal-core-f13" data-source="表 6：抗心力衰竭（新旧金三角/四联/强心苷）与抗心绞痛核心药对比"></span> 缩冠脉占优）；维拉帕米忌与 β 阻断药合用</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-18-antianginal.html#ch18-sec-drugs">第十八章 抗心绞痛药物表 →</a><a class="btn btn-sm" href="chapter-20-heart-failure.html#ch20-sec-drugs">第廿章 抗心衰药物表 →</a><a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch20">板块三 第廿章题库 →</a></div>
+        </div>
+        <div id="cross-glucocorticoids-equivalency" style="margin-bottom:22px;">
+          <h3>表 7：糖皮质激素短 / 中 / 长效半衰期、等效剂量、肝活化与临床给药方案对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>作用时程与代表药</th><th>血浆 <span class="math-inline" data-tex="t_{1/2}" data-formula-id="pitfall-glucocorticoids-equivalency-f01" data-source="表 7：糖皮质激素短 / 中 / 长效半衰期、等效剂量、肝活化与临床给药方案对比"></span> / 持续时间</th><th>水盐 / 糖 / 抗炎活性比</th><th>等效抗炎剂量</th><th>体内活化、临床首选与维持禁忌</th></tr></thead>
+              <tbody><tr><td><strong>短效：氢化可的松 / 可的松</strong></td><td>90 min / 30 min；持续 8–12 h</td><td>氢化：1.0 / 1.0 / 1.0<br>可的松：0.8 / 0.8 / 0.8</td><td><strong>20.00 mg</strong>（氢化）<br><strong>25.00 mg</strong>（可的松）</td><td><strong>可的松须经肝转化为氢化可的松</strong>方具活性（肝功不全禁用可的松）；适于替代疗法每日晨服及急性休克/过敏冲击</td></tr><tr><td><strong>中效：泼尼松 / 泼尼松龙</strong></td><td>60 min / 200 min；持续 12–36 h</td><td>泼尼松：0.8 / 4.0 / 3.5<br>泼尼松龙：0.8 / 4.0 / 4.0</td><td><strong>5.00 mg</strong></td><td><strong>泼尼松须经肝转化为泼尼松龙</strong>（肝功不全宜直接用泼尼松龙）；<strong>每日晨或隔日晨 7–8 时顿服维持首选</strong>（顺应晨 8–10 时高峰减 HPA 抑制）</td></tr><tr><td><strong>中效：甲泼尼松龙 / 曲安西龙</strong></td><td>180 min / &gt;200 min；持续 12–36 h</td><td>甲泼：0.5 / 5.0 / 5.0<br>曲安：0 / 5.0 / 5.0</td><td><strong>4.00 mg</strong></td><td>水盐潴留极微或为 0；甲泼尼松龙适于重症大剂量冲击；曲安西龙多用于局部注射抗炎</td></tr><tr><td><strong>长效：地塞米松 / 倍他米松</strong></td><td>100–300 min；持续 <strong>36–54 h</strong></td><td>地塞：<strong>0</strong> / 20–30 / 30<br>倍他：<strong>0</strong> / 20–30 / 25–35</td><td><strong>0.75 mg</strong>（地塞）<br><strong>0.60 mg</strong>（倍他）</td><td>抗炎极强、水盐潴留为 0；适于急性脑水肿、感染中毒性休克短期辅助；<strong>HPA 轴抑制最强最久，严禁用于隔日或长期维持</strong></td></tr><tr><td><strong>全身停药与感染/局部原则</strong></td><td>停药后 HPA 恢复可需 1 年以上</td><td>抗炎不抗菌、免疫抑制</td><td>结核需常规量 1/2–1/3</td><td>严重细菌感染须联足量抗生素且<strong>先停激素后停抗生素</strong>；角膜溃疡禁用；停药前缓慢减量 + 停后 ACTH 7 天，1 年内应激需补足量激素</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-22-glucocorticoids.html#ch22-sec-drugs">第廿二章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-22-glucocorticoids.html#ch22-sec-concepts">第廿二章 等效剂量原表 →</a><a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch22">板块四 第廿二章题库 →</a></div>
+        </div>
+        <div id="cross-insulin-oral-antidiabetics" style="margin-bottom:22px;">
+          <h3>表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>类别与代表药</th><th>核心机制与给药特征</th><th>1 型 / 2 型糖尿病适用定位</th><th>典型不良反应与禁忌</th><th>临床急救 / 配伍关键提示</th></tr></thead>
+              <tbody><tr><td><strong>胰岛素及类似物</strong><br>短效（正规/中性）、速效（门冬/赖脯）、中效（NPH）、长效（甘精/地特）</td><td>激活 <span class="math-inline" data-tex="\alpha_2\beta_2" data-formula-id="pitfall-insulin-oral-antidiabetics-f01" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 受体 TPK → GLUT4 转位促摄糖；激活 <span class="math-inline" data-tex="\ce{Na+-K+-ATPase}" data-formula-id="pitfall-insulin-oral-antidiabetics-f02" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 促 <span class="math-inline" data-tex="\ce{K+}" data-formula-id="pitfall-insulin-oral-antidiabetics-f03" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 内流</td><td><strong>1 型核心首选</strong>、重症 2 型、妊娠、DKA/高渗昏迷（<strong>仅短效正规/中性胰岛素可静注</strong>）、高钾血症</td><td>低血糖（最常见）、过敏、脂肪萎缩、急性/慢性胰岛素抵抗</td><td>避免合用 <strong>β 阻断剂</strong>（掩盖低血糖心悸并阻断肝糖原分解）；甘精/地特无明显峰值模拟基础分泌</td></tr><tr><td><strong>磺酰脲类 &amp; 格列奈类</strong><br>格列本脲/齐特/喹酮/美脲；瑞格/那格列奈</td><td>阻断胰岛 β 细胞 <span class="math-inline" data-tex="\ce{K_{ATP}}" data-formula-id="pitfall-insulin-oral-antidiabetics-f04" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 通道 → 去极化 → <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-insulin-oral-antidiabetics-f05" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 内流促释放；格列奈 15 min 起效餐前服</td><td>胰岛功能尚存的 2 型糖尿病（<strong>格列喹酮</strong>胆道排泄适肾功不全；格列奈不含硫适磺酰脲过敏）；<strong>1 型无效</strong></td><td>低血糖（格列美脲血糖依赖性较低；格列奈较轻）、胃肠反应、粒细胞/血小板↓</td><td>格列本脲/氯磺丙脲具抗利尿作用可治尿崩症；高蛋白结合率注意药物置换低血糖</td></tr><tr><td><strong>GLP-1RA &amp; DPP-4i</strong><br>利拉鲁肽、司美格鲁肽；西格列汀</td><td><strong>葡萄糖依赖性</strong>激动 GLP-1R（或抑 DPP-4 保护内源性 GLP-1），促泌并抑胰高血糖素</td><td>2 型糖尿病减重与控糖；司美格鲁肽降 MACE 及 CKD 肾事件；西格列汀 80% 肾排（中重度肾衰慎用）</td><td>胃肠道恶心呕吐；GLP-1RA 慎用于胰腺炎史、<strong>禁用于甲状腺髓样癌家族史</strong>，警惕 NAION 视神经病变</td><td>因葡萄糖依赖性，单用极少诱发低血糖</td></tr><tr><td><strong>双胍类 &amp; TZDs</strong><br>二甲双胍；罗格列酮、吡格列酮</td><td>二甲双胍抑吸收/糖异生、促摄取利用（不促泌）；TZDs 激活核受体 <span class="math-inline" data-tex="\mathrm{PPAR\gamma}" data-formula-id="pitfall-insulin-oral-antidiabetics-f06" data-source="表 8：胰岛素制剂分类与各类促泌/非促泌降血糖药核心辨析"></span> 增敏（须有胰岛素存在）</td><td><strong>二甲双胍为 2 型（尤肥胖伴抵抗）一线基石</strong>，对正常人血糖无影响；TZDs 治顽固抵抗 2 型（1 型/DKA 禁用）</td><td>二甲双胍致胃肠不适、<strong>Vit B12 缺乏致巨幼贫</strong>、罕见乳酸性酸中毒；TZDs 致<strong>充血性心衰</strong>、水钠潴留、骨质疏松骨折</td><td>TZDs（如罗格列酮）禁用于有心衰或心衰倾向者（I/II 级慎用）</td></tr><tr><td><strong>α-糖苷酶抑制剂 &amp; SGLT-2i &amp; 普兰林肽</strong><br>阿卡波糖；达格/恩格列净；普兰林肽</td><td>阿卡波糖抑肠刷状缘酶延缓多糖分解；SGLT-2i 抑近曲小管重吸收排尿糖；普兰林肽拟胰淀粉样多肽</td><td>阿卡波糖控餐后高血糖；SGLT-2i 强效护心肾；<strong>普兰林肽是除胰岛素外第二个可用于 1 型</strong>的药物</td><td>阿卡波糖致腹胀排气；SGLT-2i 致泌尿生殖感染、脱水低血压及罕见 DKA</td><td>阿卡波糖联用出现低血糖时<strong>只能用葡萄糖或蜂蜜解救（蔗糖/淀粉无效）</strong></td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-23-antidiabetic.html#ch23-sec-drugs">第廿三章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-23-antidiabetic.html#ch23-sec-concepts">第廿三章 胰岛素制剂与信号 →</a><a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch23">板块四 第廿三章题库 →</a></div>
+        </div>
+        <div id="cross-anticoagulants-thrombolytics" style="margin-bottom:22px;">
+          <h3>表 9：肝素 vs 低分子肝素 vs 直接凝血酶抑制剂 vs 华法林 vs 溶栓药对比</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>药物类别与代表药</th><th>化学特性与抗凝/溶栓机制</th><th>体内/体外活性与起效/维持</th><th>临床监测 / 妊娠安全性 / 主要用途</th><th>特异不良反应与过量急救对抗药</th></tr></thead>
+              <tbody><tr><td><strong>普通肝素（Heparin）</strong></td><td>强酸性粘多糖（带大量负电），结合并激活 <strong>AT-III</strong>，加速灭活 IIa、Xa、IXa、XIa、XIIa</td><td><strong>体内、体外均有效</strong>；注射给药，静注 10 min 起效（<span class="math-inline" data-tex="t_{1/2}=1\text{--}5\,\mathrm{h}" data-formula-id="pitfall-anticoagulants-thrombolytics-f01" data-source="表 9：肝素 vs 低分子肝素 vs 直接凝血酶抑制剂 vs 华法林 vs 溶栓药对比"></span>）</td><td>监测 APTT；不透胎盘<strong>妊娠期相对安全</strong>；治急性血栓防扩展、DIC 早期、体外循环抗凝</td><td>出血：静脉注射带正电的<strong>鱼精蛋白</strong>中和；<strong>HIT（血小板减少症）</strong>：立即停药改用<strong>重组水蛭素或阿加曲班</strong>；久用骨质疏松</td></tr><tr><td><strong>低分子量肝素（LMWH）</strong><br>依诺肝素、替地肝素</td><td>短链粘多糖，结合 AT-III <strong>强抑 Xa、弱抑 IIa</strong>，很少诱发血小板释放 PF4</td><td>体内抗栓强、生物利用度高，皮下每日 1 次即可</td><td>一般无需常规实验室监测；妊娠相对安全；广泛用于门诊 DVT 防治与 ACS</td><td>出血与 HIT 发生率显著低于普通肝素；严重过量鱼精蛋白仅能部分中和（主要抗 IIa 成分）</td></tr><tr><td><strong>直接凝血酶抑制剂</strong><br>重组水蛭素、阿加曲班</td><td>直接抑制游离及结合态<strong>凝血酶（IIa）</strong>，不依赖 AT-III</td><td>注射给药，速效</td><td>监测 APTT；<strong>HIT 患者替代抗凝首选</strong>、PCI 及 DIC</td><td><strong>目前均无特效解毒剂</strong>，阿加曲班安全范围窄</td></tr><tr><td><strong>华法林（Warfarin）</strong><br>香豆素类</td><td>脂溶性小分子，抑制 <strong>VKORC1</strong> 阻断 Vit K 循环，妨碍肝合成 <strong>II、VII、IX、X</strong> <span class="math-inline" data-tex="\gamma" data-formula-id="pitfall-anticoagulants-thrombolytics-f02" data-source="表 9：肝素 vs 低分子肝素 vs 直接凝血酶抑制剂 vs 华法林 vs 溶栓药对比"></span>-羧化（对已活化因子无效）</td><td><strong>仅体内有效</strong>；口服吸收近 100%，起效慢（12–24 h），停药维持 3–14 天</td><td>监测 PT / INR；<strong>孕妇禁用（致畸）</strong>；慢性口服防房颤/瓣膜病/DVT（前 1–2 d 常联用肝素）</td><td>过量出血：立即停药，<strong>大量注射维生素 K1 或输新鲜血液</strong>；广谱抗生素/保泰松/肝病增效易出血，利福平/苯巴比妥降效</td></tr><tr><td><strong>纤维蛋白溶解药（溶栓药）</strong><br>链激酶、尿激酶、阿替普酶、瑞替普酶</td><td>链激酶（间接/有抗原性）、尿激酶（直接/无抗原性）、阿替普酶/瑞替普酶（选择性局部）激活纤溶酶原→纤溶酶溶解血栓</td><td>仅对 <strong>&lt;6 h 内新鲜血栓</strong>有效（抗凝药只防扩展不能溶栓）</td><td>急性心梗、肺栓塞、缺血性脑卒中溶栓</td><td>出血：应用竞争阻抑纤溶酶原的<strong>氨甲苯酸或氨甲环酸</strong>；链激酶可致过敏；瑞替普酶颅内出血率高</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-25-hematologic.html#ch25-sec-drugs">第廿五章 药物四维精要表 →</a><a class="btn btn-sm" href="chapter-25-hematologic.html#ch25-sec-concepts">第廿五章 肝素 vs 华法林原表 →</a><a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch25">板块四 第廿五章题库 →</a></div>
+        </div>
+        <div id="cross-beta-lactams-generations" style="margin-bottom:22px;">
+          <h3>表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>类别 / 代际</th><th>代表药物</th><th>抗菌谱与穿膜 / 耐酶特性</th><th>临床核心适应证</th><th>特征不良反应与禁忌对照</th></tr></thead>
+              <tbody><tr><td><strong>天然青霉素</strong></td><td>青霉素 G（6-APA）</td><td><strong>六球四杆三螺一放</strong>；不耐酸、不耐酶；炎症时透 BBB；原形肾排（丙磺舒延长半衰期）</td><td>溶血性链球菌扁桃体炎、肺炎球菌、流脑、梅毒/钩体首选</td><td><strong>过敏性休克</strong>（一问二试三观察，肌注 <strong>0.1% 肾上腺素</strong>）；治梅毒/钩体出现<strong>赫氏反应</strong></td></tr><tr><td><strong>半合成青霉素</strong><br>耐酸 / 耐酶 / 广谱 / 抗铜绿</td><td>青霉素 V；苯唑/双氯/甲氧西林；氨苄/阿莫西林；羧苄/哌拉西林</td><td>耐酶异唑类耐青霉素酶但对 MRSA 无效（注：<strong>甲氧西林不耐酸</strong>）；广谱耐酸可口服用但不耐酶、无效于铜绿；抗铜绿不耐酸不耐酶</td><td>产酶金葡菌选苯唑/双氯；伤寒及幽门螺杆菌选阿莫西林；烧伤铜绿感染选哌拉/羧苄西林（+庆大）</td><td>与青霉素 G 有交叉过敏；对产酶菌与铜绿选错无效</td></tr><tr><td><strong>1 代 &amp; 2 代头孢菌素</strong></td><td>1 代：头孢唑啉、头孢氨苄<br>2 代：头孢呋辛、头孢孟多</td><td>7-ACA 母核；1 代主抗 <span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-beta-lactams-generations-f01" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span> 耐青霉素酶，对 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f02" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span> 弱；2 代 <span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-beta-lactams-generations-f03" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span> 略弱于 1 代、<span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f04" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span> 增强、可透 BBB（头孢呋辛）</td><td>1 代耐酶金葡及轻中度感染；2 代呼吸道/胆道/围术期及脑膜炎（呋辛）</td><td>1 代<strong>肾毒性明显</strong>（避配氨基糖苷/呋塞米）；<strong>头孢孟多</strong>含甲硫四唑侧链致<strong>双硫仑样反应（停药 72 h 禁酒）</strong></td></tr><tr><td><strong>3 代、4 代 &amp; 5 代头孢</strong></td><td>3 代：“派他去噻”（哌酮、他啶、曲松、噻肟）<br>4 代：头孢吡肟<br>5 代：头孢洛林酯、头孢吡普</td><td>3 代 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f05" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span> 强、基本无肾毒、透 BBB（<strong>曲松/噻肟过脑膜，哌酮/他啶抗铜绿</strong>）；4 代对酶高稳兼强 <span class="math-inline" data-tex="\text{G}^+/\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f06" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span>；5 代可结合 <strong>PBP2a</strong></td><td>3 代重度 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f07" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span>、脑膜炎及铜绿；4 代多重耐药院内感染；5 代抗 <strong>MRSA</strong></td><td><strong>头孢哌酮</strong>致双硫仑样反应（72 h 禁酒）及凝血障碍；与青霉素有 5%–10% 交叉过敏</td></tr><tr><td><strong>非典型 β-内酰胺 &amp; 糖肽对照</strong></td><td>亚胺培南+西司他丁（泰能）、头孢西丁/拉氧头孢、氨曲南；万古霉素</td><td>亚胺培南需西司他丁（1:1）抑肾脱氢肽酶（对 MRSA 无效）；头孢西丁/拉氧抗厌氧；氨曲南窄谱 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-beta-lactams-generations-f08" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span>；<strong>万古霉素仅抗 <span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-beta-lactams-generations-f09" data-source="表 10：β-内酰胺类代际演进（青霉素 G、半合成青霉素、1–5 代头孢、非典型与糖肽补充）"></span></strong></td><td>泰能治重症混合耐药；拉氧/西丁治腹腔妇科厌氧菌；万古霉素治 MRSA 及<strong>口服治伪膜性肠炎</strong></td><td>拉氧头孢致双硫仑样反应；万古霉素不可肌注，快速静滴致<strong>红人综合征</strong>及耳肾毒性</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-32-beta-lactams.html#ch32-sec-drugs">第卅二章 药物四维精要表 →</a><a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch32">板块五 第卅二章题库 →</a></div>
+        </div>
+        <div id="cross-protein-nucleic-antimicrobials" style="margin-bottom:22px;">
+          <h3>表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析</h3>
+          <div class="table-scroll">
+            <table class="pharma-table">
+              <thead><tr><th>药物类别与代表药</th><th>作用靶点与杀/抑菌性质</th><th>标志性抗菌谱 / 首选定位</th><th>药代与特殊配伍禁忌</th><th>标志性不良反应与解救口诀</th></tr></thead>
+              <tbody><tr><td><strong>大环内酯类</strong><br>红霉素、阿奇霉素、克拉霉素、泰利霉素</td><td>结合 <strong>50S 亚基</strong>阻断 A→P 移位（速效抑菌；三代泰利霉素克服 MLS 耐药）</td><td>青霉素过敏替代；<strong>军团菌、支原体（阿奇最强）、衣原体、百日咳、空肠弯曲菌</strong>；克拉霉素抗 Hp</td><td><strong>红/阿奇走胆汁，克拉走肾</strong>；阿奇 <span class="math-inline" data-tex="t_{1/2}=35\text{--}48\,\mathrm{h}" data-formula-id="pitfall-protein-nucleic-antimicrobials-f01" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span>（服 3 停 4）；禁配克林霉素/氯霉素（50S 拮抗）</td><td>胃肠刺激、<strong>胆汁淤积性肝炎（最重）</strong>、QT 延长、<strong>可逆性耳毒性</strong></td></tr><tr><td><strong>林可霉素类</strong><br>克林霉素、林可霉素</td><td>结合 <strong>50S 亚基</strong>抑肽酰基转移酶（速效抑菌，存在 MLS 交叉耐药）</td><td><strong>金葡菌骨髓炎与化脓性关节炎首选</strong>；脆弱拟杆菌等厌氧菌；对肠球菌、需氧 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-protein-nucleic-antimicrobials-f02" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span> 杆菌、支原体、MRSA 无效</td><td>骨组织浓度极高；<strong>禁与红霉素或氯霉素联用</strong>（50S 竞争拮抗）</td><td><strong>艰难梭菌所致伪膜性肠炎</strong>（停药 + 口服万古霉素或甲硝唑）</td></tr><tr><td><strong>氨基糖苷类</strong><br>链霉素、庆大、妥布、阿米卡星、依替米星</td><td>结合 <strong>30S 亚基</strong>全过程阻断（起始/错译/终止）+ 置换外膜 <span class="math-inline" data-tex="\ce{Ca^{2+}/Mg^{2+}}" data-formula-id="pitfall-protein-nucleic-antimicrobials-f03" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span>（<strong>静止期杀菌</strong>）</td><td>链：兔热病/鼠疫首选；庆大：一般 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-protein-nucleic-antimicrobials-f04" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span> 杆菌；妥布：<strong>抗铜绿最强</strong>；阿米卡星：<strong>耐药株首选</strong>；依替米星：<strong>毒性最小</strong></td><td>氧依赖跨膜→<strong>厌氧菌天然耐药</strong>；碱性尿增效；口服难吸收、不静推；避配万古/呋塞米/一代头孢/镇静药</td><td>耳毒（常不可逆）、肾毒、肌阻滞（<strong>新斯的明+钙剂</strong>）、链霉素休克（<strong>肾上腺素+钙剂</strong>）</td></tr><tr><td><strong>四环素类 &amp; 氯霉素</strong><br>多西环素、米诺环素；氯霉素</td><td>四环素阻 <strong>30S 亚基 A 位</strong>；氯霉素左旋体阻 <strong>50S</strong> 肽酰基转移酶（均速效抑菌）</td><td>四环素：“<strong>二菌四体</strong>”+ 阿米巴（多西环素首选）；氯霉素：易透 BBB/眼屏障，限用于脑膜炎/脑脓肿替代及眼科</td><td>多价阳离子（<span class="math-inline" data-tex="\ce{Ca^{2+}/Mg^{2+}/Fe^{2+}/Al^{3+}}" data-formula-id="pitfall-protein-nucleic-antimicrobials-f05" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span>）阻天然四环素吸收（多西/米诺不受食物影响）；氯霉素 90% 肝 UGT 结合</td><td>四环素：二重感染（念珠菌制霉菌素；伪膜性肠炎万古/甲硝唑）、<strong>四环素牙/骨抑制（&lt;8 岁及孕妇禁用）</strong>；氯霉素：可逆血细胞↓、<strong>不可逆再障（剂量无关）</strong>、<strong>灰婴综合征</strong></td></tr><tr><td><strong>氟喹诺酮 &amp; 磺胺 + TMP</strong><br>左氧氟/环丙/莫西；SD/SMZ+TMP</td><td>氟喹诺酮“<strong>阴二阳四</strong>”（<span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-protein-nucleic-antimicrobials-f06" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span> DNA 回旋酶/<span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-protein-nucleic-antimicrobials-f07" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span> 拓扑酶 IV，静止期杀菌）；SMZ+TMP（5:1）双阻叶酸合成变杀菌</td><td>环丙抗铜绿、左氧肺部、莫西扩厌氧（诺氟除外非典型菌）；SD 透 BBB 治流脑首选；SASP 溃疡性结肠炎；SML/SD-Ag 烧伤</td><td>磺胺需<strong>首剂加倍、除脓、忌配普鲁卡因</strong>；大量饮水 + <span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-protein-nucleic-antimicrobials-f08" data-source="表 11：蛋白/核酸合成抑制抗菌药与一线抗结核药横向辨析"></span> 碱化尿液（呋喃妥因反之酸性尿强）；氟喹诺酮避配茶碱/NSAIDs</td><td>氟喹诺酮：CNS 兴奋（阻 GABA）、光敏（司帕/氟罗/洛美）、<strong>软骨/跟腱炎（儿童/孕妇不宜）</strong>；磺胺：结晶尿、G6PD 溶血、<strong>新生儿核黄疸（&lt;2 岁及孕妇禁用）</strong></td></tr><tr><td><strong>一线抗结核五药</strong><br>H 异烟肼、R 利福平、S 链霉素、E 乙胺丁醇、Z 吡嗪酰胺</td><td>H 抑分枝菌酸（繁殖杀/静止抑）；R 抑 RNA 聚合酶（全期）；Z 酸内变吡嗪酸杀缓慢菌；E 抑阿拉伯糖基转移酶；S 仅杀胞外菌</td><td>“早期、联合、适量、规律、全程”；H 穿透最强各型首选；Z 酸性胞内防复发；S 胞外专杀</td><td>H 抑肝药酶（快乙酰化伤肝、慢乙酰化周围神经炎）；<strong>R 泛诱肝药酶</strong>，须空腹顿服（与 PAS 间隔 8–12 h）；S 疗程 ≤3 月/≤30 g</td><td>校核口诀“<strong>乙后异周链听力，利肝胺肝</strong>”：乙胺丁醇球后视神经炎、异烟肼周围神经炎（同服 Vit B6）、链霉素耳毒、利福平/吡嗪酰胺肝毒（+橘红尿/流感样 vs 痛风）</td></tr></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><a class="btn btn-sm" href="chapter-33-macrolides.html#ch33-sec-drugs">第卅三章 大环内酯 →</a><a class="btn btn-sm" href="chapter-34-aminoglycosides.html#ch34-sec-drugs">第卅四章 氨基糖苷 →</a><a class="btn btn-sm" href="chapter-35-tetracyclines.html#ch35-sec-drugs">第卅五章 四环素氯霉素 →</a><a class="btn btn-sm" href="chapter-36-synthetic-antibacterials.html#ch36-sec-drugs">第卅六章 人工合成抗菌药 →</a><a class="btn btn-sm" href="chapter-37-antituberculosis.html#ch37-sec-drugs">第卅七章 抗结核病药 →</a><a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch35">板块五 化疗题库 →</a></div>
+        </div>
+    </section>
+
+    <section id="pitfall-sec-formulas" class="section-card">
+      <div class="section-heading">
+        <h2>全书高危计算与公式陷阱汇总</h2>
+        <span class="section-kicker">#pitfall-sec-formulas</span>
+      </div>
+      <div class="formula-grid">
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 1：药效学量效参数（KD、pD2、效能 Emax vs 效价强度 EC50）</span>
+            <span class="formula-source">2-药效学 影像.pdf#page=21,22,40,41,42</span>
+          </div>
+          <div class="math-display" data-tex="K_D = \frac{k_2}{k_1} = \frac{[D][R]}{[DR]},\quad pD_2 = -\lg K_D,\quad E = \alpha \cdot \frac{E_{\max}\cdot [D]}{K_D + [D]}" data-formula-id="pitfall-trap-01" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>误认为“效价强度越高，药效就越强（最大效应越大）”，或误把 <span class="math-inline" data-tex="K_D" data-formula-id="pitfall-trap-01-f01" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></span> 数值大当成亲和力大。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong>“效能高 = 作用强（半对数曲线纵轴顶棚 <span class="math-inline" data-tex="E_{\max}" data-formula-id="pitfall-trap-01-f02" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></span> 高，如呋塞米）；效价高 = 用量少（横轴 <span class="math-inline" data-tex="EC_{50}" data-formula-id="pitfall-trap-01-f03" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></span> 靠左，如环戊噻嗪）”。<span class="math-inline" data-tex="K_D" data-formula-id="pitfall-trap-01-f04" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></span> 与亲和力成<strong>反比</strong>（越小越亲和），而亲和力指数 <span class="math-inline" data-tex="pD_2 = -\lg K_D" data-formula-id="pitfall-trap-01-f05" data-source="2-药效学 影像.pdf#page=21,22,40,41,42"></span> 与亲和力成<strong>正比</strong>（越大越亲和）。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 2：安全性评价指标（TI 相等时为何仍需比较 CSF 与安全范围）</span>
+            <span class="formula-source">2-药效学 影像.pdf#page=26,27,29</span>
+          </div>
+          <div class="math-display" data-tex="TI = \frac{LD_{50}}{ED_{50}} \;(\text{通常 } TI \ge 3),\qquad \mathrm{CSF} = \frac{LD_1}{ED_{99}},\qquad \text{安全范围} = \frac{LD_5}{ED_{95}}" data-formula-id="pitfall-trap-02" data-source="2-药效学 影像.pdf#page=26,27,29"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>只要看到 A 药与 B 药的治疗指数 <span class="math-inline" data-tex="TI" data-formula-id="pitfall-trap-02-f01" data-source="2-药效学 影像.pdf#page=26,27,29"></span> 数值相等（例如均为 4），便直接判定两药临床安全性完全相同。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong><span class="math-inline" data-tex="TI" data-formula-id="pitfall-trap-02-f02" data-source="2-药效学 影像.pdf#page=26,27,29"></span> 仅比较 50% 中位点距离，忽略了量-效曲线的<strong>斜率</strong>差异！当曲线斜率平缓时，95% 有效量 <span class="math-inline" data-tex="ED_{95}" data-formula-id="pitfall-trap-02-f03" data-source="2-药效学 影像.pdf#page=26,27,29"></span> 与 5% 致死量 <span class="math-inline" data-tex="LD_5" data-formula-id="pitfall-trap-02-f04" data-source="2-药效学 影像.pdf#page=26,27,29"></span> 可能接近甚至重叠（当 LD5 不高于 ED95 时，<span class="math-inline" data-tex="LD_5/ED_{95} \le 1" data-formula-id="pitfall-trap-02-f05" data-source="2-药效学 影像.pdf#page=26,27,29"></span>），因此必须进一步核验可靠安全系数 <span class="math-inline" data-tex="\mathrm{CSF}" data-formula-id="pitfall-trap-02-f06" data-source="2-药效学 影像.pdf#page=26,27,29"></span> 与安全范围。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 3：竞争性 vs 非竞争性拮抗参数（pA2 vs pA2&#x27;）与反向激动剂曲线</span>
+            <span class="formula-source">2-药效学 影像.pdf#page=45,46,47,48</span>
+          </div>
+          <div class="math-display" data-tex="pA_2 = -\lg[B] \;(\text{使激动剂浓度加倍才产生原同等效应}),\qquad pA_2&#x27; \;(\text{使 } E_{\max} \text{ 减半})" data-formula-id="pitfall-trap-03" data-source="2-药效学 影像.pdf#page=45,46,47,48"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>混淆部分激动剂、竞争性拮抗剂、非竞争性拮抗剂与反向激动剂的曲线形态及 <span class="math-inline" data-tex="pA_2" data-formula-id="pitfall-trap-03-f01" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 意义（误以为竞争性拮抗剂降低 <span class="math-inline" data-tex="E_{\max}" data-formula-id="pitfall-trap-03-f02" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 或普通拮抗剂能压低基础活性）。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong>竞争性拮抗剂可逆竞争同位点，使曲线<strong>平行右移且 <span class="math-inline" data-tex="E_{\max}" data-formula-id="pitfall-trap-03-f03" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 不变</strong>（<span class="math-inline" data-tex="pA_2" data-formula-id="pitfall-trap-03-f04" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 越大拮抗越强）；非竞争性拮抗剂使曲线<strong>右移且 <span class="math-inline" data-tex="E_{\max}" data-formula-id="pitfall-trap-03-f05" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 下降</strong>（用 <span class="math-inline" data-tex="pA_2'" data-formula-id="pitfall-trap-03-f06" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 评价）；普通拮抗剂只阻断激动剂而维持基础活性不变，唯有<strong>反向激动剂</strong>偏向结合静息态 <span class="math-inline" data-tex="R" data-formula-id="pitfall-trap-03-f07" data-source="2-药效学 影像.pdf#page=45,46,47,48"></span> 使效应降至基础活性以下。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 4：Henderson-Hasselbalch 离子障方向与尿液碱化/酸化例外</span>
+            <span class="formula-source">Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48</span>
+          </div>
+          <div class="math-display" data-tex="\text{弱酸: } \frac{[\ce{A-}]}{[\ce{HA}]} = 10^{\mathrm{pH}-\mathrm{p}K_a},\qquad \text{弱碱: } \frac{[\ce{BH+}]}{[\ce{B}]} = 10^{\mathrm{p}K_a-\mathrm{pH}}" data-formula-id="pitfall-trap-04" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>死背指数顺序时把弱酸与弱碱的 <span class="math-inline" data-tex="\mathrm{pH}-\mathrm{p}K_a" data-formula-id="pitfall-trap-04-f01" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></span> 与 <span class="math-inline" data-tex="\mathrm{p}K_a-\mathrm{pH}" data-formula-id="pitfall-trap-04-f02" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></span> 写反，或把尿液碱化机械套用到呋喃妥因等所有尿路抗菌药上。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong>抓紧“<strong>同性相聚促吸收（非离子型 <span class="math-inline" data-tex="\ce{HA}" data-formula-id="pitfall-trap-04-f03" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></span> / <span class="math-inline" data-tex="\ce{B}" data-formula-id="pitfall-trap-04-f04" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></span> 多），异性相斥离子障促排泄</strong>”：弱酸性药物（巴比妥、水杨酸、四环素、磺胺）在碱性尿（<span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-trap-04-f05" data-source="Y3版56-3总论8-药代.ppt#slide=10,12,43 &amp; 第36章#page=38,48"></span>）中解离型↑促进排泄（或提高溶解度防结晶尿）；但<strong>呋喃妥因</strong>恰在酸性尿中杀菌力最强，而氨基糖苷类则在碱性尿中抗菌活性增强。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 5：生物利用度 F、表观分布容积 Vd 与清除率 CL 的物理意义误区</span>
+            <span class="formula-source">Y3版56-3总论8-药代.ppt#slide=19,20,25,31</span>
+          </div>
+          <div class="math-display" data-tex="F_{\text{abs}} = \frac{\mathrm{AUC}_{\text{血管外}}}{\mathrm{AUC}_{\text{静注}}}\times 100\%,\qquad V_d = \frac{X}{C},\qquad CL = k \cdot V_d" data-formula-id="pitfall-trap-05" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>误认为 <span class="math-inline" data-tex="V_d" data-formula-id="pitfall-trap-05-f01" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 不可能大于人体体液总容积（约 42 L），或认为 <span class="math-inline" data-tex="\mathrm{AUC}" data-formula-id="pitfall-trap-05-f02" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 相等的两制剂必然生物等效（忽视 <span class="math-inline" data-tex="T_{\max}" data-formula-id="pitfall-trap-05-f03" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 与 <span class="math-inline" data-tex="C_{\max}" data-formula-id="pitfall-trap-05-f04" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span>）。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong><span class="math-inline" data-tex="V_d = X/C" data-formula-id="pitfall-trap-05-f05" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 是“表观”理论容积：当高脂溶性或组织亲和力极强的药物（如地高辛、阿奇霉素、氯喹）大量富集于外周组织导致血浆浓度 <span class="math-inline" data-tex="C" data-formula-id="pitfall-trap-05-f06" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 极低时，<span class="math-inline" data-tex="V_d" data-formula-id="pitfall-trap-05-f07" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span> 可高达数百升，远超体液总量！评价生物等效性需同时核对吸收总量（<span class="math-inline" data-tex="\mathrm{AUC}" data-formula-id="pitfall-trap-05-f08" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span>/<span class="math-inline" data-tex="F" data-formula-id="pitfall-trap-05-f09" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span>）与吸收速率（<span class="math-inline" data-tex="T_{\max}" data-formula-id="pitfall-trap-05-f10" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span>、<span class="math-inline" data-tex="C_{\max}" data-formula-id="pitfall-trap-05-f11" data-source="Y3版56-3总论8-药代.ppt#slide=19,20,25,31"></span>）。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 6：一级消除 vs 零级消除动力学半衰期公式与坐标直线判别</span>
+            <span class="formula-source">Y3版56-3总论8-药代.ppt#slide=35,36</span>
+          </div>
+          <div class="math-display" data-tex="\text{一级: } t_{1/2} = \frac{0.693}{k} \;(\text{常数,\ } \lg C\text{-}t \text{ 直线}) \qquad \text{vs} \qquad \text{零级: } t_{1/2} = \frac{0.5\,C_0}{K_0} \;(\text{依赖 } C_0,\ C\text{-}t \text{ 直线})" data-formula-id="pitfall-trap-06" data-source="Y3版56-3总论8-药代.ppt#slide=35,36"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>误以为任何药物的半衰期都是固定不变的，或把一级消除与零级消除对应的直线坐标系搞反。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong><strong>一级消除（恒比消除）</strong>半衰期恒定不变（<span class="math-inline" data-tex="0.693/k" data-formula-id="pitfall-trap-06-f01" data-source="Y3版56-3总论8-药代.ppt#slide=35,36"></span>），仅在半对数坐标 <span class="math-inline" data-tex="\lg C\text{-}t" data-formula-id="pitfall-trap-06-f02" data-source="Y3版56-3总论8-药代.ppt#slide=35,36"></span> 呈直线；<strong>零级消除（恒量消除，酶/载体饱和）</strong>半衰期正比于初始血药浓度 <span class="math-inline" data-tex="C_0" data-formula-id="pitfall-trap-06-f03" data-source="Y3版56-3总论8-药代.ppt#slide=35,36"></span>（剂量越大半衰期越长），在普通直角坐标 <span class="math-inline" data-tex="C\text{-}t" data-formula-id="pitfall-trap-06-f04" data-source="Y3版56-3总论8-药代.ppt#slide=35,36"></span> 呈直线。如大剂量阿司匹林、乙醇、苯妥英钠可呈零级或非线性消除。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 7：稳态血药浓度 4–6 t1/2 规律、首剂加倍与峰谷波动调控</span>
+            <span class="formula-source">Y3版56-3总论8-药代.ppt#slide=38,40,41</span>
+          </div>
+          <div class="math-display" data-tex="\text{单次残存率} = \left(\frac{1}{2}\right)^n\;(n=4\text{--}6:\ 6.25\%\text{--}1.5625\%),\qquad D_L = C_{ss}\cdot V_d" data-formula-id="pitfall-trap-07" data-source="Y3版56-3总论8-药代.ppt#slide=38,40,41"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>误以为“首剂加倍”会永久提升稳态血药浓度高度，或认为“增大每次剂量”能缩小稳态浓度的峰谷波动。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong>按一级消除恒量恒时给药，达稳态时间仅取决于 <span class="math-inline" data-tex="t_{1/2}" data-formula-id="pitfall-trap-07-f01" data-source="Y3版56-3总论8-药代.ppt#slide=38,40,41"></span>（固定需 <strong>4–6 个 <span class="math-inline" data-tex="t_{1/2}" data-formula-id="pitfall-trap-07-f02" data-source="Y3版56-3总论8-药代.ppt#slide=38,40,41"></span></strong>），而最终 <span class="math-inline" data-tex="C_{ss}" data-formula-id="pitfall-trap-07-f03" data-source="Y3版56-3总论8-药代.ppt#slide=38,40,41"></span> 高度取决于日维持剂量（<span class="math-inline" data-tex="D/\tau" data-formula-id="pitfall-trap-07-f04" data-source="Y3版56-3总论8-药代.ppt#slide=38,40,41"></span>）。<strong>首剂加倍（负荷量法）</strong>仅用于立即达到既有稳态而不升高最终稳态值；要减小峰谷波动，必须在<strong>单位时间总药量不变的前提下缩短给药间隔</strong>。</p>
+        </div>
+        <div class="formula-card">
+          <div class="formula-card-head">
+            <span class="formula-label">陷阱 8：心肾细胞离子耦合路径（袢利尿降钙 vs 噻嗪升钙、低镁致顽固低钾、强心苷钠钙交换）</span>
+            <span class="formula-source">第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47</span>
+          </div>
+          <div class="math-display" data-tex="\text{呋塞米: } \dashv\,\ce{Na+-K+-2Cl-} \to \text{腔正电位}\downarrow \to \ce{Ca^{2+}}\text{ 排出}\uparrow \quad ; \quad \text{强心苷: } \dashv\,\ce{Na+-K+-ATPase} \to \ce{Na+}_i\uparrow \to \ce{Ca^{2+}}_i\uparrow" data-formula-id="pitfall-trap-08" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></div>
+          <div class="pitfall-callout" style="margin-top:8px;"><strong>常见陷阱：</strong>将呋塞米（降血钙）与氢氯噻嗪（升血钙）对钙离子排泄的方向弄反；忽视合并低镁时单补钾无效；或在强心苷中毒并发严重房室传导阻滞时盲目补钾。</div>
+          <p style="margin:8px 0 0;font-size:0.9rem;"><strong>纠偏要点：</strong>① 髓袢靠腔内 <span class="math-inline" data-tex="\ce{K+}" data-formula-id="pitfall-trap-08-f01" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></span> 外流正电位推动 <span class="math-inline" data-tex="\ce{Ca^{2+}/Mg^{2+}}" data-formula-id="pitfall-trap-08-f02" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></span> 重吸收，故呋塞米使尿钙↑/血钙↓（治高钙血症），而远曲小管氢氯噻嗪增强 PTH 及基底膜 <span class="math-inline" data-tex="\ce{Na+-Ca^{2+}}" data-formula-id="pitfall-trap-08-f03" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></span> 交换使尿钙↓/血钙↑（防肾结石）；② 胞内 <span class="math-inline" data-tex="\ce{Mg^{2+}}" data-formula-id="pitfall-trap-08-f04" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></span> 阻止 <span class="math-inline" data-tex="\ce{K+}" data-formula-id="pitfall-trap-08-f05" data-source="第15 章 利尿药及脱水药.pdf#page=9,14,19 &amp; 第20章 抗心力衰竭药.pdf#page=36,39,47"></span> 通道外流，低钾伴低镁须同步补镁；③ 强心苷过度抑钠泵致胞内失钾与钙超载，快速型室早可补钾/苯妥英钠，但<strong>严重房室传导阻滞禁用钾盐</strong>（加重阻滞，改用阿托品）。</p>
+        </div></div>
+    </section>
+
+        <section id="pitfall-ch01" class="section-card">
+          <div class="section-heading">
+            <h2>第一章 绪论 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-01-intro.html#ch01-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch01">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>PD 与 PK 方向互换（药→人 vs 人→药）：</strong>药物效应动力学（PD）研究<strong>药物对机体</strong>的作用及机制（如静注碘对比剂 5 min 发生休克）；药物代谢动力学（PK）研究<strong>机体对药物</strong>的吸收、分布、代谢、排泄及血药浓度经时变化（如第 2 天血中测不到对比剂）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>新药定义漏掉“中国境内外”限定：</strong>新药是指<strong>未曾在中国境内外上市销售</strong>的药品；已在国外上市仅未在国内上市者不满足此严格定义。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>I 期临床试验受试者的抗肿瘤药例外：</strong>I 期通常招募 20–100 名健康志愿者，但<strong>抗肿瘤药等高毒特殊药物</strong>不得使用健康人，必须招募目标患者探索最大耐受剂量。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>第 19 页撤市药品核心心血管毒理混淆：</strong><strong>培高利特（2008）、芬氟拉明（2009）</strong>因心脏瓣膜损害撤市；<strong>罗非昔布（2004）</strong>因心肌梗塞/猝死撤市；<strong>右丙氧芬（2011）</strong>因心电图 QRS 波异常撤市；<strong>西布曲明（2010）</strong>因心脏病及中风撤市；<strong>替加色罗（2007）</strong>因缺血性心血管事件撤市。</div>
+        </section>
+
+        <section id="pitfall-ch02" class="section-card">
+          <div class="section-heading">
+            <h2>第二章 药物效应动力学 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-02-pharmacodynamics.html#ch02-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch02">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>效能（Emax）与效价强度（EC50）概念颠倒：</strong><strong>效能高 = 最大效应强</strong>（纵轴顶棚高，如呋塞米）；<strong>效价高 = 达到同等效应用量少</strong>（横轴靠左，如环戊噻嗪）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>九大不良反应与“剂量/药理作用/可预知”归属混淆：</strong>副作用、毒性反应、后遗效应均属药理作用且可预知；<strong>变态反应</strong>非药理作用、与剂量无关；<strong>特异质反应</strong>系先天遗传异常（如 G-6-PD 缺乏），但程度与剂量有关。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>TI 相等不等于同样安全：</strong>两药 <span class="math-inline" data-tex="TI = LD_{50}/ED_{50}" data-formula-id="pitfall-ch02-f01" data-source="第二章 药物效应动力学"></span> 相同时，量-效曲线斜率平缓者可能出现 <span class="math-inline" data-tex="ED_{95}" data-formula-id="pitfall-ch02-f02" data-source="第二章 药物效应动力学"></span> 与 <span class="math-inline" data-tex="LD_5" data-formula-id="pitfall-ch02-f03" data-source="第二章 药物效应动力学"></span> 重叠，须看 <span class="math-inline" data-tex="\mathrm{CSF} = LD_1/ED_{99}" data-formula-id="pitfall-ch02-f04" data-source="第二章 药物效应动力学"></span> 与安全范围 <span class="math-inline" data-tex="LD_5/ED_{95}" data-formula-id="pitfall-ch02-f05" data-source="第二章 药物效应动力学"></span>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>KD 与 pD2、pA2 的正反比陷阱：</strong><span class="math-inline" data-tex="K_D" data-formula-id="pitfall-ch02-f06" data-source="第二章 药物效应动力学"></span> 与亲和力成<strong>反比</strong>（越小越亲和）；<span class="math-inline" data-tex="pD_2 = -\lg K_D" data-formula-id="pitfall-ch02-f07" data-source="第二章 药物效应动力学"></span> 及 <span class="math-inline" data-tex="pA_2 = -\lg[B]" data-formula-id="pitfall-ch02-f08" data-source="第二章 药物效应动力学"></span> 均与亲和力成<strong>正比</strong>（越大越强）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>竞争性/非竞争性拮抗剂与反向激动剂曲线及调节方向：</strong>竞争性平行右移（Emax 不变）；非竞争性右下移（Emax 降）；反向激动剂稳静息态 R 使效应低于基础线。长期用激动剂致<strong>下调脱敏</strong>（异丙肾上腺素），长期用拮抗剂致<strong>上调增敏</strong>（普萘洛尔停药反跳）。</div>
+        </section>
+
+        <section id="pitfall-ch03" class="section-card">
+          <div class="section-heading">
+            <h2>第三章 药物代谢动力学 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-03-pharmacokinetics.html#ch03-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch03">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>生物转化≠解毒或灭活：</strong>肝药酶代谢根本目的在于增大极性利于排泄；前体药（如<strong>可的松 → 氢化可的松</strong>）反而须经代谢激活。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>胎盘无明显药物屏障作用：</strong>不同于血脑屏障和血眼屏障，<strong>胎盘对绝大多数药物无屏障作用</strong>，孕期用药风险极高。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>一级 vs 零级消除的半衰期与线性图颠倒：</strong>一级消除 <span class="math-inline" data-tex="t_{1/2} = 0.693/k" data-formula-id="pitfall-ch03-f01" data-source="第三章 药物代谢动力学"></span> 恒定，半对数坐标呈直线；零级消除 <span class="math-inline" data-tex="t_{1/2} = 0.5 C_0/K_0" data-formula-id="pitfall-ch03-f02" data-source="第三章 药物代谢动力学"></span> 随浓度升高而延长，普通直角坐标呈直线。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>稳态波动控制与首剂加倍误区：</strong>减小峰谷波动是在单位时间总剂量不变时<strong>缩短给药间隔</strong>；首剂加倍（负荷量法）只加速达稳态，不永久抬高最终 <span class="math-inline" data-tex="C_{ss}" data-formula-id="pitfall-ch03-f03" data-source="第三章 药物代谢动力学"></span>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>对比剂 PK 决策与幻灯 18F-FBG 笔误澄清：</strong>碘对比剂（<span class="math-inline" data-tex="t_{1/2}\approx 2\,\mathrm{h}" data-formula-id="pitfall-ch03-f04" data-source="第三章 药物代谢动力学"></span>）与钆对比剂（<span class="math-inline" data-tex="t_{1/2}\approx 1.5\,\mathrm{h}" data-formula-id="pitfall-ch03-f05" data-source="第三章 药物代谢动力学"></span>，警惕 NSF）在讲义第32页均标为“禁用”（eGFR &lt; 30）。<a href="chapter-03-pharmacokinetics.html#ch03-sec-drugs">临床补充</a>：静脉碘对比剂为相对禁忌，Ⅱ组钆剂按指征权衡；<span class="math-inline" data-tex="\ce{^{18}F-FDG}" data-formula-id="pitfall-ch03-f06" data-source="第三章 药物代谢动力学"></span>（第 42 页幻灯笔误为 18F-FBG）依赖放射性衰变消除（110 min），肾功不全无需调量。</div>
+        </section>
+
+        <section id="pitfall-ch04" class="section-card">
+          <div class="section-heading">
+            <h2>第四章 传出神经系统药理概论 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-04-ans-intro.html#ch04-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch04">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>交感神经节后纤维的两个胆碱能特例：</strong>并非所有交感神经节后纤维都释放去甲肾上腺素（NA）：支配<strong>温热性汗腺</strong>和<strong>骨骼肌血管舒张</strong>的交感节后纤维释放 <strong>ACh</strong>（作用于 M 受体）；仅手心脚心汗腺受 <span class="math-inline" data-tex="\alpha_1" data-formula-id="pitfall-ch04-f01" data-source="第四章 传出神经系统药理概论"></span> 受体调控。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>ACh 与 NA 失活主导途径截然不同：</strong>ACh 依赖突触间隙的<strong>真性乙酰胆碱酯酶（AChE）</strong>水解失活（血浆假性 ChE 不终止其作用）；NA 主要依赖突触前膜<strong>摄取-1（神经摄取/储存型）</strong>回收再利用，MAO 与 COMT 仅灭活未摄取的小部分。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>突触前膜 α₂ 负反馈 vs β₂ 正反馈反转陷阱：</strong>突触前膜 <strong><span class="math-inline" data-tex="\alpha_2" data-formula-id="pitfall-ch04-f02" data-source="第四章 传出神经系统药理概论"></span> 受体</strong>激动负反馈<strong>抑制</strong> NA 释放（降压机制），阻断 <span class="math-inline" data-tex="\alpha_2" data-formula-id="pitfall-ch04-f03" data-source="第四章 传出神经系统药理概论"></span> 则促 NA 释放；突触前膜 <strong><span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-ch04-f04" data-source="第四章 传出神经系统药理概论"></span> 受体</strong>正反馈<strong>促进</strong> NA 释放。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>“β₂ 代谢糖原降”口诀理解误区：</strong>激动 <span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-ch04-f05" data-source="第四章 传出神经系统药理概论"></span> 受体促进肝脏<strong>糖原分解</strong>与糖异生，降低的是“肝糖原储备”，实际结果是<strong>升高血糖</strong>，而非降血糖。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>内脏壁肌与括约肌的反向调控 &amp; 肾上腺髓质受体：</strong>激动 M 受体使胃肠和膀胱逼尿肌<strong>收缩</strong>，却使胃肠和尿道<strong>括约肌舒张</strong>；肾上腺髓质直接受交感节前纤维支配，其表面受体为 <strong><span class="math-inline" data-tex="N_1\,(N_N)" data-formula-id="pitfall-ch04-f06" data-source="第四章 传出神经系统药理概论"></span> 受体</strong>。</div>
+        </section>
+
+        <section id="pitfall-ch05" class="section-card">
+          <div class="section-heading">
+            <h2>第五章 拟胆碱药和抗胆碱药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-05-cholinergic.html#ch05-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch05">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>两类肌松药与新斯的明解救禁忌边界：</strong>非除极化型（<strong>筒箭毒碱</strong>）无肌束颤动、促组胺释放，过量可用<strong>新斯的明</strong>解救；除极化型（<strong>琥珀胆碱</strong>）有短暂肌束颤动、易致高血钾与升眼压，<strong>严禁用新斯的明解救</strong>（反加重呼吸肌麻痹）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>眼部肌肉调控反向逻辑（调节痉挛 vs 调节麻痹）：</strong>毛果芸香碱激动 M 受体使瞳孔括约肌收缩（虹膜根部变薄、前房角扩大降眼压），同时使睫状肌收缩、<strong>悬韧带松弛</strong>、晶状体变凸（调节痉挛，看近清看远糊）；阿托品作用完全相反（扩瞳、前房角变窄升眼压、悬韧带拉紧致调节麻痹）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>有机磷酸酯类解救：阿托品化指征与“老化”时间窗：</strong>阿托品仅拮抗 M 样与中枢症状，对骨骼肌 N 样症状无效；碘解磷定/氯解磷定可夺取磷酰基复活 AChE（恢复骨骼肌最快），但必须在磷酰化酶发生不可逆<strong>“老化”</strong>前尽早给药。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>阿托品对心脏小剂量减慢 vs 大剂量加快，且对胃酸无效：</strong>小剂量（0.5 mg）阻断突触前膜 <span class="math-inline" data-tex="M_1" data-formula-id="pitfall-ch05-f01" data-source="第五章 拟胆碱药和抗胆碱药"></span> 受体可致心率轻度减慢；治疗量（1–2 mg）阻断窦房结 <span class="math-inline" data-tex="M_2" data-formula-id="pitfall-ch05-f02" data-source="第五章 拟胆碱药和抗胆碱药"></span> 受体解除迷走抑制使心率加快。阿托品对唾液/汗腺分泌抑制极强，但对胃酸抑制很弱，消化性溃疡需选 <strong><span class="math-inline" data-tex="M_1" data-formula-id="pitfall-ch05-f03" data-source="第五章 拟胆碱药和抗胆碱药"></span> 阻断药哌仑西平</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>山莨菪碱（外周强）vs 东莨菪碱（中枢抑）及新斯的明季铵盐特性：</strong>山莨菪碱极性高难入脑，专攻内脏绞痛与感染性休克微循环；东莨菪碱易入脑呈中枢抑制，用于晕动病、麻醉前与帕金森病。新斯的明为季铵盐难过角膜与 BBB，故不用于点眼及中枢疾病（中枢阿尔茨海默病用叔胺类加兰他敏）。</div>
+        </section>
+
+        <section id="pitfall-ch06" class="section-card">
+          <div class="section-heading">
+            <h2>第六章 肾上腺素受体激动药和拮抗药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-06-adrenergic.html#ch06-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-01-general-ans.html#bank01-ch06">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>肾上腺素作用翻转与 α 阻断药中毒抢救选药：</strong>α 受体阻断药（酚妥拉明、氯丙嗪）阻断 α₁ 后，肾上腺素（Adr）仅剩 β₂ 扩骨骼肌血管作用，升压反变降压（翻转）；因此 α 阻断药过量所致低血压必须用<strong>去甲肾上腺素</strong>升压，严禁用肾上腺素。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>去甲肾上腺素在整体条件下引起心率减慢 &amp; 外漏局封：</strong>NA 强力缩血管致血压飙升，反射性兴奋迷走神经使其在<strong>整体中表现为心率减慢</strong>（而非加快）。静脉外漏引起局部缺血坏死时，立即停药、热敷并用<strong>酚妥拉明</strong>或普鲁卡因作皮下浸润注射。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>多巴胺三级剂量分层与大剂量少尿陷阱：</strong>低剂量（<span class="math-inline" data-tex="<5\,\mu\mathrm{g/(kg\cdot min)}" data-formula-id="pitfall-ch06-f01" data-source="第六章 肾上腺素受体激动药和拮抗药"></span>）激动 <span class="math-inline" data-tex="D_1" data-formula-id="pitfall-ch06-f02" data-source="第六章 肾上腺素受体激动药和拮抗药"></span> 扩张肾血管排钠利尿；中剂量（<span class="math-inline" data-tex="5\text{--}10" data-formula-id="pitfall-ch06-f03" data-source="第六章 肾上腺素受体激动药和拮抗药"></span>）激动 <span class="math-inline" data-tex="\beta_1" data-formula-id="pitfall-ch06-f04" data-source="第六章 肾上腺素受体激动药和拮抗药"></span> 兴奋心脏；高剂量（<span class="math-inline" data-tex="\gt 10" data-formula-id="pitfall-ch06-f05" data-source="第六章 肾上腺素受体激动药和拮抗药"></span>）激动 <span class="math-inline" data-tex="\alpha_1" data-formula-id="pitfall-ch06-f06" data-source="第六章 肾上腺素受体激动药和拮抗药"></span> 强烈收缩肾与皮肤血管，反而导致少尿或加重肾衰。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>β 受体拮抗药在心衰中的两面性及反跳现象：</strong>急性或严重左室心功能不全<strong>禁用</strong> β 阻断药；但慢性稳定型充血性心衰小剂量起始应用<strong>卡维地洛、比索洛尔、美托洛尔</strong>有益。长期用药因 β 受体数目上调，<strong>绝不可骤停</strong>以防反跳性心绞痛/心梗，且需防掩盖低血糖心悸。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>异丙肾上腺素（ISOP）与沙丁胺醇/多巴酚丁胺选择性区别：</strong>ISOP 同时强激动 β₁ 和 β₂（心悸、心律失常重，舒张压显著下降，禁用于冠心病、心肌炎、甲亢）；心衰强心选 β₁ 选择性<strong>多巴酚丁胺</strong>，平喘选 β₂ 选择性<strong>沙丁胺醇</strong>可大幅减轻心脏副作用。</div>
+        </section>
+
+        <section id="pitfall-ch09" class="section-card">
+          <div class="section-heading">
+            <h2>第九章 镇静催眠药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-09-sedative-hypnotic.html#ch09-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch09">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>GABA-A 氯通道机制“频率 vs 时间”混淆：</strong><strong>苯二氮䓬类</strong>增加 <span class="math-inline" data-tex="\ce{Cl-}" data-formula-id="pitfall-ch09-f01" data-source="第九章 镇静催眠药"></span> 通道<strong>开放频率</strong>（需内源性 GABA，故不麻醉）；<strong>巴比妥类</strong>延长 <span class="math-inline" data-tex="\ce{Cl-}" data-formula-id="pitfall-ch09-f02" data-source="第九章 镇静催眠药"></span> 通道<strong>开放时间</strong>，高浓度可直接开通道且抑制 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-ch09-f03" data-source="第九章 镇静催眠药"></span> 依赖性递质释放。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>地西泮给药途径误区（口服快 vs 肌注慢）：</strong>地西泮高脂溶性，口服吸收快而完全，但<strong>肌注吸收慢而不规则</strong>；癫痫持续状态急救须缓慢<strong>静脉注射</strong>（注意静注可抑制心血管与呼吸）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>巴比妥急性中毒导泻与解救药陷阱：</strong>巴比妥中毒须用<strong>硫酸钠（<span class="math-inline" data-tex="\ce{Na2SO4}" data-formula-id="pitfall-ch09-f04" data-source="第九章 镇静催眠药"></span>）</strong>导泻并用 <span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-ch09-f05" data-source="第九章 镇静催眠药"></span> 碱化尿液，<strong>禁用硫酸镁</strong>（防加重中枢抑制）；<strong>氟马西尼</strong>仅特异性解救苯二氮䓬类，对巴比妥无效。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>睡眠分期反跳与 Z-drugs 作用谱局限：</strong>夜惊/梦游发生于 NREMS 3–4期（SWS）；巴比妥大幅砍掉 <strong>REMS</strong> 致停药多梦反跳；唑吡坦、扎来普隆专攻 <span class="math-inline" data-tex="\text{BZ}_1" data-formula-id="pitfall-ch09-f06" data-source="第九章 镇静催眠药"></span> 受体，<strong>无肌松与抗癫痫作用</strong>。</div>
+        </section>
+
+        <section id="pitfall-ch11" class="section-card">
+          <div class="section-heading">
+            <h2>第十一章 精神障碍治疗药物 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-11-psychotropic.html#ch11-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch11">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>四种锥体外系反应（EPS）分类与解救药区分：</strong><strong>帕金森综合征</strong>、<strong>急性肌张力障碍</strong>（1–5天出现，舌/面/颈肌痉挛）和<strong>静坐不能</strong>由胆碱能相对亢进引起，均用<strong>苯海索</strong>有效；3月后出现的<strong>迟发性运动障碍</strong>（口-舌-颊不自主运动，停药难消失）与 <span class="math-inline" data-tex="\text{D}_2" data-formula-id="pitfall-ch11-f01" data-source="第十一章 精神障碍治疗药物"></span> 受体增敏有关，须停原药换用<strong>氯氮平</strong>（禁用苯海索）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>氯丙嗪适应证边界与低血压禁忌肾上腺素：</strong>氯丙嗪对<strong>Ⅰ型精神分裂症</strong>有效、<strong>Ⅱ型无效甚至加重</strong>；止吐对<strong>晕动症无效</strong>；过量低血压因 α 阻断<strong>禁用肾上腺素</strong>（升压翻转），须改用去甲肾上腺素或间羟胺。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>氯丙嗪“一升三降”与三大明确禁忌证：</strong>阻断结节-漏斗 <span class="math-inline" data-tex="\text{D}_2" data-formula-id="pitfall-ch11-f02" data-source="第十一章 精神障碍治疗药物"></span> 受体致催乳素↑，GH、促性腺激素（FSH、LH）及 ACTH↓；因此<strong>乳腺增生、乳腺癌</strong>禁用，另<strong>青光眼</strong>与<strong>癫痫惊厥史</strong>禁用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>二代抗精神病药（氯氮平 vs 奥氮平 vs 阿立哌唑）：</strong>均对Ⅰ、Ⅱ型有效且 EPS 轻；<strong>氯氮平</strong>治迟发性运动障碍但易致<strong>粒细胞减少</strong>；<strong>奥氮平</strong>致嗜睡与体重增加；<strong>阿立哌唑</strong>部分激动 <span class="math-inline" data-tex="\text{D}_2/\text{5-HT}_{1\text{A}}" data-formula-id="pitfall-ch11-f03" data-source="第十一章 精神障碍治疗药物"></span>，不升催乳素和体重。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>抗抑郁药抗 M 胆碱反应与 5-HT 综合征禁忌：</strong><strong>TCAs（氯米帕明等）</strong>与 SSRIs 中唯一的<strong>帕罗西汀</strong>可因阻断 M 受体致排尿不畅/尿潴留；TCAs/SSRIs 均严禁与 MAOIs 合用（防致死性 5-HT 综合征）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>碳酸锂安全窗与缺钠诱发中毒：</strong>治疗浓度 <strong>0.8–1.5 mmol/L</strong>；近曲小管与 <span class="math-inline" data-tex="\ce{Na+}" data-formula-id="pitfall-ch11-f04" data-source="第十一章 精神障碍治疗药物"></span> 竞争重吸收，低盐或联用排钠利尿药极易中毒；中毒无特效解毒药，须补<strong>氯化钠</strong>促排或血液透析。</div>
+        </section>
+
+        <section id="pitfall-ch12" class="section-card">
+          <div class="section-heading">
+            <h2>第十二章 镇痛药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-12-analgesics.html#ch12-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch12">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>心源性哮喘 vs 支气管哮喘对吗啡截然相反：</strong><strong>心源性哮喘</strong>（左心衰肺水肿）可用吗啡（镇静、扩外周血管减前后负荷、抑浅快呼吸）；<strong>支气管哮喘</strong>及肺心病绝对禁用吗啡（抑呼吸 + 促组胺释放 + 收缩支气管）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>内脏绞痛必须合用阿托品：</strong>吗啡和哌替啶均兴奋胃肠、输尿管及胆道奥迪氏括约肌，单用会加重痉挛与胆内压升高；治疗胆绞痛、肾绞痛必须合用 <strong>M 阻断药阿托品</strong>解痉。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>吗啡与哌替啶在分娩、瞳孔及耐受上的四大差异：</strong><strong>分娩止痛</strong>：吗啡禁用（延长产程），哌替啶可用但<strong>临产前 2–4 h 忌用</strong>；<strong>瞳孔</strong>：吗啡针尖缩瞳（不耐受），哌替啶无缩瞳反可散瞳；<strong>中毒</strong>：哌替啶过量代谢物<strong>去甲哌替啶</strong>致震颤惊厥。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>喷他佐辛禁忌心梗 &amp; 纳洛酮 vs 纳曲酮区分：</strong>喷他佐辛大剂量促 NA 释放升血压心率，<strong>不宜用于心梗剧痛</strong>；纳洛酮注射短效急救呼吸抑制，须防药效过后残余阿片再抑制；纳曲酮口服 <span class="math-inline" data-tex="F" data-formula-id="pitfall-ch12-f01" data-source="第十二章 镇痛药"></span> 高、维持长。</div>
+        </section>
+
+        <section id="pitfall-ch13" class="section-card">
+          <div class="section-heading">
+            <h2>第十三章 解热镇痛抗炎药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-13-nsaids.html#ch13-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-02-cns.html#bank02-ch13">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>解热/镇痛靶点对比（NSAIDs vs 氯丙嗪 vs 吗啡）：</strong>NSAIDs 抑下丘脑 <span class="math-inline" data-tex="\ce{PGE2}" data-formula-id="pitfall-ch13-f01" data-source="第十三章 解热镇痛抗炎药"></span>，<strong>只降发热体温不降正常体温</strong>（对比氯丙嗪降正常体温）；NSAIDs 抑外周 PG 仅治<strong>慢性炎性钝痛</strong>、不成瘾（对比吗啡治锐痛但成瘾）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>阿司匹林剂量分段动力学与术前停药窗口：</strong><span class="math-inline" data-tex="&lt;1\,\mathrm{g/d}" data-formula-id="pitfall-ch13-f02" data-source="第十三章 解热镇痛抗炎药"></span> 一级消除（<span class="math-inline" data-tex="t_{1/2}" data-formula-id="pitfall-ch13-f03" data-source="第十三章 解热镇痛抗炎药"></span> 2–3 h），<span class="math-inline" data-tex="\ge 1\,\mathrm{g/d}" data-formula-id="pitfall-ch13-f04" data-source="第十三章 解热镇痛抗炎药"></span> 零级消除（<span class="math-inline" data-tex="t_{1/2}" data-formula-id="pitfall-ch13-f05" data-source="第十三章 解热镇痛抗炎药"></span> 15–30 h）；小剂量（75–150 mg/d）不可逆抑血小板 COX-1，<strong>术前需停用 1 周</strong>（新生血小板 7–8 d）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>阿司匹林特殊不良反应处置（水杨酸反应 / 哮喘 / 瑞夷 / 出血）：</strong>水杨酸反应（&gt;5 g/d）：停药+静滴<strong>碳酸氢钠</strong>；阿司匹林哮喘（白三烯↑）：<strong>糖皮质激素</strong>（肾上腺素效差）；儿童病毒热换用<strong>对乙酰氨基酚</strong>防 Reye 综合征；凝血障碍出血用 <strong>Vit K</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>对乙酰氨基酚无外周抗炎 &amp; 选择性 COX-2 抑制剂界限：</strong><strong>对乙酰氨基酚</strong>无明显外周抗炎作用，过量（&gt;10 g）生成对乙酰苯醌亚胺致急性肝坏死；<strong>塞来昔布</strong>无抗血栓作用；<strong>尼美舒利口服制剂 12 岁以下儿童禁用</strong>。</div>
+        </section>
+
+        <section id="pitfall-ch15" class="section-card">
+          <div class="section-heading">
+            <h2>第十五章 利尿药及脱水药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-15-diuretics.html#ch15-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch15">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>血钙调节方向颠倒（高效降血钙 vs 中效升血钙）：</strong>呋塞米消除髓袢管腔正电位导致 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-ch15-f01" data-source="第十五章 利尿药及脱水药"></span>、<span class="math-inline" data-tex="\ce{Mg^{2+}}" data-formula-id="pitfall-ch15-f02" data-source="第十五章 利尿药及脱水药"></span> 排出↑，用于<strong>高钙血症</strong>；氢氯噻嗪增强 PTH 作用促使远曲小管重吸收 <span class="math-inline" data-tex="\ce{Ca^{2+}}" data-formula-id="pitfall-ch15-f03" data-source="第十五章 利尿药及脱水药"></span>，尿钙↓血钙↑，用于预防<strong>高尿钙伴肾结石</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>顽固低钾必查低镁：</strong>排钾利尿药常同时丢失钾与镁；因 <span class="math-inline" data-tex="\ce{Mg^{2+}}" data-formula-id="pitfall-ch15-f04" data-source="第十五章 利尿药及脱水药"></span> 结合钾通道阻止 <span class="math-inline" data-tex="\ce{K+}" data-formula-id="pitfall-ch15-f05" data-source="第十五章 利尿药及脱水药"></span> 外流，若不先纠正低镁血症，单补钾极难纠偏。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>袢利尿药同类特征与耳毒性配伍禁忌：</strong><strong>布美他尼</strong>耳毒性最小（呋塞米的 1/6）；<strong>托拉塞米</strong>少经肾排泄、肾衰较安全且对糖脂影响小；<strong>依他尼酸</strong>易致永久性耳聋。袢利尿药均禁与氨基糖苷类、头孢菌素等耳毒性药物合用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>排钾 vs 留钾归属与叶酸缺乏陷阱：</strong>乙酰唑胺作用于近曲小管，仍使大量 <span class="math-inline" data-tex="\ce{Na+}" data-formula-id="pitfall-ch15-f06" data-source="第十五章 利尿药及脱水药"></span> 下移促排钾（属排钾药）；螺内酯抗醛固酮（依赖体内醛固酮水平，致性激素样乳房发育）；氨苯蝶啶堵 <span class="math-inline" data-tex="\ce{Na+}" data-formula-id="pitfall-ch15-f07" data-source="第十五章 利尿药及脱水药"></span> 通道且抑制二氢叶酸还原酶致巨幼红细胞贫血。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>甘露醇给药途径与两大禁忌：</strong>20% 甘露醇口服不吸收，必须静注或静滴；由于先扩增循环血容量，<strong>充血性心力衰竭</strong>与<strong>活动性颅内出血</strong>禁用。</div>
+        </section>
+
+        <section id="pitfall-ch16" class="section-card">
+          <div class="section-heading">
+            <h2>第十六章 抗高血压药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-16-antihypertensive.html#ch16-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch16">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>ACEI 与 ARB 的机制、咳嗽与逃逸差异：</strong>ACEI 只阻 ACE 途径且增强 K-K（缓激肽）系统，故<strong>刺激性干咳</strong>常见且有 Ang II/ALD 逃逸；ARB 精准阻断 AT1（保留 AT2），不影响缓激肽，<strong>不引起干咳</strong>且无逃逸；但两者均<strong>禁用在双侧肾动脉狭窄与妊娠期</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>卡托普利（含 -SH）特有青霉胺样反应：</strong>卡托普利因含巯基（<span class="math-inline" data-tex="\ce{-SH}" data-formula-id="pitfall-ch16-f01" data-source="第十六章 抗高血压药"></span>）可致粒细胞减少、皮疹、味觉/嗅觉缺失及脱发；依那普利、赖诺普利不含巯基，无典型青霉胺样反应。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>二氢吡啶类 vs 非二氢吡啶类 CCB 心脏/血管方向相反：</strong>短效硝苯地平快速扩血管常致<strong>反射性心率加快</strong>（宜用缓/控释片或氨氯地平）；维拉帕米与地尔硫䓬则强效抑制窦房结与房室结（心动过缓、传导阻滞、负性肌力），<strong>忌与 β 受体阻断药合用</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>合并症选药红黑榜（Slide 54 核心）：</strong>伴哮喘忌 β 阻断药；伴痛风/潜在糖尿病忌噻嗪类；伴消化性溃疡宜可乐定、忌利血平；伴抑郁忌利血平和甲基多巴；伴前列腺增生宜哌唑嗪（<strong>首剂减半、睡前服</strong>防首剂晕厥）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>硝普钠避光与硫氰化物中毒；肼屈嗪冠脉窃流：</strong>硝普钠口服不吸收，须<strong>避光新鲜配制静滴</strong>，久用防硫氰化物蓄积中毒（精神病、甲低）；肼屈嗪单扩小动脉，易引起反射性交感↑及冠脉“窃流”诱发心绞痛。</div>
+        </section>
+
+        <section id="pitfall-ch18" class="section-card">
+          <div class="section-heading">
+            <h2>第十八章 抗心绞痛药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-18-antianginal.html#ch18-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch18">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>变异型心绞痛：首选硝苯地平，不宜用普萘洛尔：</strong>普萘洛尔阻断冠脉 <span class="math-inline" data-tex="\beta_2" data-formula-id="pitfall-ch18-f01" data-source="第十八章 抗心绞痛药"></span> 受体使 <span class="math-inline" data-tex="\alpha" data-formula-id="pitfall-ch18-f02" data-source="第十八章 抗心绞痛药"></span> 受体缩血管占优势，反而加重冠脉痉挛；硝苯地平直接阻滞冠脉钙通道解除痉挛，为最有效首选。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>硝酸甘油 + 普萘洛尔 vs 维拉帕米 + 普萘洛尔：</strong>硝酸甘油+普萘洛尔（及硝苯地平+普萘洛尔）取长补短、协同降氧耗（仅防血压降过度）；而维拉帕米+普萘洛尔叠加抑制心脏传导与收缩力，禁忌合用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>硝酸甘油体内过程与耐受性预防：</strong>口服首过消除极高（生物利用度仅 8%），急救必须<strong>舌下含服</strong>；连续用药消耗血管壁<strong>巯基（-SH）</strong>产生耐受性，每日须留出<strong>不少于 8 小时</strong>无药间歇期。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>硝酸甘油的特殊禁忌与超量毒性：</strong>除颅内压增高/颅脑外伤/颅内出血禁用外，严重主动脉瓣狭窄与肥厚梗阻性心肌病亦不宜使用；超剂量产 <span class="math-inline" data-tex="\ce{NO2-}" data-formula-id="pitfall-ch18-f03" data-source="第十八章 抗心绞痛药"></span> 致<strong>高铁血红蛋白血症</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>普萘洛尔与硝酸甘油各自的“单用短板”勿互换：</strong>硝酸甘油单用大剂量引起<strong>反射性心率加快</strong>；普萘洛尔单用使<strong>心室容积增大、射血时间延长</strong>。</div>
+        </section>
+
+        <section id="pitfall-ch20" class="section-card">
+          <div class="section-heading">
+            <h2>第廿章 抗心力衰竭药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-20-heart-failure.html#ch20-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-03-cardiovascular.html#bank03-ch20">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>严重房室传导阻滞禁用补钾救治强心苷中毒：</strong>补钾虽能与强心苷竞争 <span class="math-inline" data-tex="\ce{Na+-K+-ATPase}" data-formula-id="pitfall-ch20-f01" data-source="第廿章 抗心力衰竭药"></span> 抢救快速型心律失常，但高血钾本身进一步抑制房室传导；因此合并严重房室传导阻滞（或缓慢型心律失常）时禁用钾盐，应改用<strong>阿托品</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>强心苷中毒“胃肠症状”与“心衰未控胃肠淤血”鉴别：</strong>厌食、恶心、呕吐既是强心苷中毒最常见的早期反应（兴奋 CTZ），也可能是地高辛用量不足、右心衰体循环淤血引起胃肠水肿所致；须结合心电图、色视及血药浓度（地高辛 &gt; 3 ng/mL）综合鉴别，切忌误判加量导致严重中毒。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>抗菌药（四环素、红霉素）与奎尼丁/维拉帕米升高地高辛血药浓度：</strong>部分人群肠道内的<strong>迟缓真杆菌</strong>负责灭活地高辛，合用四环素或红霉素杀灭肠道菌群后会减少地高辛代谢；<strong>奎尼丁</strong>使 90% 患者地高辛浓度翻倍（合用需减量 30%–50%）；<strong>维拉帕米</strong>抑制地高辛肾小管分泌（需减量 50%）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>ARNI 不可与 ACEI 联用，短效硝苯地平不可用于 CHF：</strong>沙库巴曲抑制脑啡肽酶本身亦减少缓激肽降解，若与 ACEI 合用极易暴发致命性血管神经性水肿（须停用 ACEI 后经洗脱期再换 ARNI）；短效 CCB（硝苯地平）反射激活交感且具负性肌力，增加 CHF 病死率，仅长效氨氯地平/非洛地平可用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>非苷类正性肌力药不可作为慢性 CHF 常规长期口服：</strong>儿茶酚胺类（多巴酚丁胺）及 PDE III 抑制剂（米力农、维司力农）虽能短期增强收缩力改善症状，但长期应用均会增加心肌耗氧与恶性心律失常，<strong>增加病死率并缩短生存时间</strong>，仅偶用于急性危重短期支持。</div>
+        </section>
+
+        <section id="pitfall-ch21" class="section-card">
+          <div class="section-heading">
+            <h2>第廿一章 影响自体活性物质的药物 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-21-autacoids.html#ch21-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch21">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>H1 受体拮抗药对过敏性休克无效且对哮喘效差：</strong>氯苯那敏、氯雷他定等是荨麻疹、花粉症和过敏性鼻炎首选，但因白三烯/PAF 等多种介质参与及 <span class="math-inline" data-tex="\mathrm{H_2}" data-formula-id="pitfall-ch21-f01" data-source="第廿一章 影响自体活性物质的药物"></span> 扩血管效应，其对支气管哮喘疗效差、对过敏性休克<strong>无效</strong>（休克首选肾上腺素）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>第一代 H1 拮抗药的职业禁忌与二代特非拉定心脏风险：</strong>第一代（苯海拉明、异丙嗪、氯苯那敏）易入脑引起<strong>嗜睡</strong>（驾驶员及高空作业者工作期禁用），但具备抗胆碱止吐作用（治晕动病）；第二代中<strong>特非拉定、阿司咪唑</strong>可诱发心律失常。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>西咪替丁的 CYP 肝药酶强抑制与抗雄激素副作用：</strong>第一代 H2 拮抗药<strong>西咪替丁</strong>（含咪唑环）强力抑制 CYP1A2/2C9/2D6/3A4（合用华法林/茶碱易中毒），且具抗雄激素与促催乳素作用（致男性乳房发育、女性溢乳）；<strong>雷尼替丁</strong>与<strong>法莫替丁</strong>依次去除该缺陷且抑酸更强。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>组胺兴奋心脏归属 H2 受体而非 H1 受体：</strong>组胺激动 <span class="math-inline" data-tex="\mathrm{H_1}" data-formula-id="pitfall-ch21-f02" data-source="第廿一章 影响自体活性物质的药物"></span> 受体主司平滑肌收缩与皮肤微血管通透性升高（水肿/荨麻疹）；而胃酸分泌、持久扩血管降压及心脏<strong>正性肌力/正性频率</strong>由 <span class="math-inline" data-tex="\mathrm{H_2}" data-formula-id="pitfall-ch21-f03" data-source="第廿一章 影响自体活性物质的药物"></span> 受体介导。</div>
+        </section>
+
+        <section id="pitfall-ch22" class="section-card">
+          <div class="section-heading">
+            <h2>第廿二章 肾上腺皮质激素类药物 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-22-glucocorticoids.html#ch22-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch22">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>肝功能不全误用泼尼松/可的松陷阱：</strong>可的松和泼尼松须在肝内分别转化为<strong>氢化可的松</strong>和<strong>泼尼松龙</strong>才具活性；肝功↓时不仅转化障碍且 CBG 合成↓致游离型↑，故宜直接选用氢化可的松或泼尼松龙。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>维持疗法误用长效激素及违背晨峰节律：</strong>内源性皮质激素晨 8–10 时达峰，维持量应选短效每日晨或中效（泼尼松/泼尼松龙）隔日晨 7–8 时顿服；<strong>地塞米松/倍他米松</strong>持续 36–54 h，严重抑制 HPA 轴，禁用于长期维持。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>抗炎不抗菌：停药顺序与病毒/结核用药铁律：</strong>严重细菌中毒性感染须联用足量有效抗生素，停药时<strong>先停激素、后停抗生素</strong>；病毒性感染一般禁用；结核仅急性渗出期在抗结核药基础上小剂量（1/2–1/3）短效应用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>两类停药反应辨析与“1年内应激补药”：</strong>骤停致低血压休克属<strong>医源性肾上腺皮质功能不全</strong>（缓减、连用 ACTH 7 天、停药 1 年内遇感染/手术等应激及时补足量 GCs）；原病复发恶化属<strong>反跳现象</strong>（加大剂量控制后再慢减）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>骨骼与局部眼用特异禁忌：</strong>高脂血症致脂肪栓子阻塞骨终末动脉引起<strong>股骨头无菌性坏死</strong>；眼部局部抗炎<strong>禁用于角膜溃疡</strong>（防角膜穿孔）；长期服药需定期查眼压、眼底、视野。</div>
+        </section>
+
+        <section id="pitfall-ch23" class="section-card">
+          <div class="section-heading">
+            <h2>第廿三章 胰岛素和其他降血糖药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-23-antidiabetic.html#ch23-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch23">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>仅短效胰岛素可静注与 1 型糖尿病用药边界：</strong>只有<strong>正规（普通）/中性胰岛素</strong>可静脉注射用于酮症酸中毒与高渗昏迷急救，其余中效、长效、预混及速效类似物均仅皮下注射；<strong>1 型糖尿病</strong>仅能用胰岛素及普兰林肽辅助，磺酰脲、GLP-1RA、TZD 均无效或禁用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>阿卡波糖低血糖仅用葡萄糖或蜂蜜解救：</strong>α-葡萄糖苷酶抑制剂抑制多糖/双糖水解，与促泌剂或胰岛素联用出现低血糖时，口服<strong>蔗糖（白糖）或淀粉类食物无效</strong>，必须使用<strong>葡萄糖或蜂蜜</strong>（重者静注 50% 葡萄糖）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>胰岛素合用 β 受体阻断剂的双重风险：</strong>普萘洛尔等 β 阻断剂不仅掩盖低血糖早期的心悸警示症状，还抑制肝脏糖原分解自救，使患者更易陷入无先兆的严重低血糖昏迷。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>肾功能不全选药与禁忌辨析：</strong><strong>格列喹酮</strong>（胆道排泄）和<strong>瑞格列奈</strong>（肝脏代谢）相对适用于糖尿病肾病；<strong>西格列汀</strong> 80% 原形经肾排泄，中重度肾衰慎用；严重肝肾缺氧时慎防二甲双胍致<strong>乳酸性酸中毒</strong>（及 Vit B12 缺乏贫血）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>罗格列酮心衰/骨毒性与司美格鲁肽髓样癌禁忌：</strong>TZDs（罗格列酮）增加集合管水重吸收诱发/加重<strong>充血性心力衰竭</strong>并致骨质疏松骨折；GLP-1RA 禁用于<strong>甲状腺髓样癌家族史</strong>，慎用于胰腺炎史并注意 NAION 视神经病变风险。</div>
+        </section>
+
+        <section id="pitfall-ch24" class="section-card">
+          <div class="section-heading">
+            <h2>第廿四章 甲状腺激素和抗甲状腺药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-24-thyroid.html#ch24-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch24">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>MMI 与 PTU 选药场景切勿颠倒：</strong>甲亢常规内科治疗首选<strong>甲巯咪唑（MMI）</strong>（半衰期长、肝毒性小）；<strong>丙硫氧嘧啶（PTU）</strong>因抑制外周 <span class="math-inline" data-tex="\ce{T4 -> T3}" data-formula-id="pitfall-ch24-f01" data-source="第廿四章 甲状腺激素和抗甲状腺药"></span>，专用于<strong>妊娠早期、甲状腺危象及 MMI 不耐受者</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>硫脲类“最常见 vs 最严重”及特异毒性区分：</strong>最常见不良反应为<strong>过敏反应</strong>；最严重为<strong>粒细胞缺乏症</strong>（发热咽痛立即停药查血象）。PTU 更易致<strong>肝损害/胆汁淤积、ANCA 相关性血管炎、胰岛素自身免疫综合征</strong>；MMI 可见<strong>嗅觉/味觉损害</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>大剂量碘剂“碘逃逸”与术前 2 周联用顺序：</strong>大剂量碘仅阻断激素释放，连用超 2 周会失去抑制合成效应使甲亢复发/加剧，故禁单用内科长期治疗；术前应先用硫脲类控制甲功，<strong>术前 2 周再加服大剂量碘剂</strong>使腺体缩小变硬、减少出血。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>131I 禁用人群与远期甲减风险：</strong><span class="math-inline" data-tex="\ce{^{131}I}" data-formula-id="pitfall-ch24-f02" data-source="第廿四章 甲状腺激素和抗甲状腺药"></span>（<span class="math-inline" data-tex="\beta" data-formula-id="pitfall-ch24-f03" data-source="第廿四章 甲状腺激素和抗甲状腺药"></span> 射线 99% 治疗，<span class="math-inline" data-tex="\gamma" data-formula-id="pitfall-ch24-f04" data-source="第廿四章 甲状腺激素和抗甲状腺药"></span> 射线 1% 诊断）禁用于 <strong>20 岁以下患者及妊娠、哺乳期妇女</strong>；育龄女性治疗后需避孕 &ge;6 个月；远期甲减以 2%–3%/年逐年累积。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>左甲状腺素（L-T4）空腹间隔与妊娠增量：</strong><span class="math-inline" data-tex="\ce{L-T4}" data-formula-id="pitfall-ch24-f05" data-source="第廿四章 甲状腺激素和抗甲状腺药"></span> 须早餐前 30–60 min 空腹顿服，与<strong>钙剂、铁剂间隔 4 h</strong>；妊娠期甲减首选，需<strong>增量 20%–30%</strong>，每 4 周复查甲功。</div>
+        </section>
+
+        <section id="pitfall-ch25" class="section-card">
+          <div class="section-heading">
+            <h2>第廿五章 作用于血液及造血器官的药物 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-25-hematologic.html#ch25-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-04-endocrine-blood.html#bank04-ch25">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>肝素 vs 华法林 7 维鉴别与解毒剂对应：</strong>肝素：大分子注射、血液起效、体外有效、分钟级速效、激活 AT-III 抑 IIa/Xa、<strong>鱼精蛋白</strong>解救；华法林：小分子口服、肝脏起效、仅体内有效、天级慢效、抑 VKORC1 阻 II/VII/IX/X 羧化、<strong>维生素 K/新鲜血</strong>解救、孕妇致畸禁用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>肝素诱导血小板减少症（HIT）换药陷阱：</strong>普通肝素与 PF4 形成复合物产生抗血小板抗体导致 HIT，此时严禁继续用肝素（也不可直接单上华法林过渡期），应换用直接凝血酶抑制剂<strong>重组水蛭素或阿加曲班</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>三大出血与中毒解毒剂精准匹配：</strong>肝素过量 → <strong>鱼精蛋白</strong>；华法林过量 → <strong>维生素 K 或新鲜血</strong>；链激酶/尿激酶溶栓出血 → <strong>氨甲苯酸或氨甲环酸</strong>；铁剂口服中毒 → <strong><span class="math-inline" data-tex="\ce{NaHCO3}" data-formula-id="pitfall-ch25-f01" data-source="第廿五章 作用于血液及造血器官的药物"></span> 洗胃 + 去铁胺</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>维生素 K1 vs K3/K4 与溶栓药抗原性差异：</strong>新生儿、早产儿及 G-6-PD 缺乏者须用 <strong>Vit K1</strong>（禁用 K3/K4 防溶血）；<strong>链激酶</strong>间接激活纤溶酶原且有抗原性易过敏，<strong>尿激酶</strong>直接激活且无抗原性，<strong>阿替普酶/瑞替普酶</strong>选择性局部溶栓。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>抗贫血药选药与疗程三陷阱：</strong>①铁剂以 <span class="math-inline" data-tex="\ce{Fe^{2+}}" data-formula-id="pitfall-ch25-f02" data-source="第廿五章 作用于血液及造血器官的药物"></span> 在十二指肠/空肠上段吸收，Hb 正常后须<strong>减半继服 2–3 月</strong>；②二氢叶酸还原酶抑制剂所致巨幼贫用<strong>甲酰四氢叶酸钙</strong>；③恶性贫血必须<strong>肌注 Vit B12 为主</strong>（单用叶酸伤神经）。</div>
+        </section>
+
+        <section id="pitfall-ch31" class="section-card">
+          <div class="section-heading">
+            <h2>第卅一章 抗菌药物概论 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-31-antimicrobial-intro.html#ch31-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch31">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>抗生素 vs 抗菌药概念混同：</strong>抗菌药 = 抗生素（天然如青霉素G + 半合成如头孢菌素，微生物源）+ 人工合成抗菌药（磺胺类、喹诺酮类）。喹诺酮与磺胺绝不是抗生素。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>化疗指数（CI）高 ≠ 绝对安全：</strong>虽然 <span class="math-inline" data-tex="CI = LD_{50}/ED_{50}" data-formula-id="pitfall-ch31-f01" data-source="第卅一章 抗菌药物概论"></span> 越大表明直接毒性相对越小，但青霉素 <span class="math-inline" data-tex="CI" data-formula-id="pitfall-ch31-f02" data-source="第卅一章 抗菌药物概论"></span> 极高却仍可诱发致命的过敏性休克（变态反应与剂量/CI无关）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>MIC 与 MBC 指标混淆：</strong>MIC 是体外培养 18–24h 抑制病原菌生长的最低浓度；MBC 是杀灭细菌或使菌数减少 99.9% 的最低浓度。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>PAE 与 FEE 概念错位：</strong>PAE 是药浓低于 MIC 或消失后的持续抑菌效应（延长给药间隔）；FEE 是初次接触杀菌强、再度连续接触不增效（支持氨基糖苷类一日一次给药）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>细菌与真菌胞膜靶点混淆：</strong>多粘菌素B结合细菌胞膜“磷脂”；制霉菌素、两性霉素B结合真菌胞膜“麦角固醇”（细菌无麦角固醇，故对两性霉素B固有耐药）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>联合用药矩阵（Ⅰ+Ⅱ vs Ⅰ+Ⅲ）：</strong>Ⅰ繁殖期杀菌（β-内酰胺）+ Ⅱ静止期杀菌（氨基糖苷/多肽）= 协同；Ⅰ + Ⅲ快速抑菌（四环素/氯霉素/大环内酯）= 拮抗；新生儿禁用氯霉素防灰婴综合征。</div>
+        </section>
+
+        <section id="pitfall-ch32" class="section-card">
+          <div class="section-heading">
+            <h2>第卅二章 β-内酰胺类抗生素 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-32-beta-lactams.html#ch32-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch32">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>耐酶青霉素中“甲氧西林不耐酸”且无效于 MRSA：</strong>异唑类（苯唑、氯唑、双氯西林）耐酸耐酶可口服，甲氧西林耐酶但<strong>不耐酸</strong>；MRSA 产生 PBP2a，对几乎所有 β-内酰胺类耐药（五代头孢除外）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>广谱青霉素（氨苄/阿莫西林）不耐酶、不抗铜绿：</strong>氨苄西林、阿莫西林（抗 Hp 强）可口服但不耐酶，对产酶金葡菌与铜绿假单胞菌均无效；抗铜绿用哌拉西林、羧苄西林、头孢他啶、头孢哌酮或氨曲南。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>碳青霉烯类（泰能）不杀 MRSA，西司他丁不是细菌酶抑制剂：</strong>西司他丁抑制人体肾脏脱氢肽酶防止亚胺培南降解（1:1配伍）；抑制细菌 β-内酰胺酶的是克拉维酸、舒巴坦、他唑巴坦。且泰能对 MRSA 无效。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>头孢菌素肾毒性、BBB、五代特色与双硫仑禁酒窗：</strong>一代头孢肾毒最大，三代及以后基本无肾毒且三代透 BBB 好；五代头孢洛林酯/头孢吡普抗 MRSA；头孢孟多、头孢哌酮、拉氧头孢用药及停药后 72h 内禁酒防双硫仑样反应。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>万古霉素给药途径禁忌与红人综合征：</strong>口服难吸收（故口服专治艰难梭菌伪膜性肠炎），肌注致组织坏死，全身感染须缓慢静滴（防快速滴注引发组胺释放的“红人综合征”）；对 G- 菌不敏感。</div>
+        </section>
+
+        <section id="pitfall-ch33" class="section-card">
+          <div class="section-heading">
+            <h2>第卅三章 大环内酯与林可霉素类 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-33-macrolides.html#ch33-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch33">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>急性溶血性链球菌扁桃体炎：红霉素只是“过敏替代”，青霉素 G 才是首选：</strong>青霉素 G 为繁殖期杀菌药且溶血性链球菌对其高度敏感，毒性小、费用低，无过敏时永远首选青霉素 G；仅在青霉素过敏时方由大环内酯类（如红霉素）替代。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>克拉霉素排泄途径异于红霉素/阿奇霉素：</strong>红霉素和阿奇霉素主要随<strong>胆汁</strong>排泄（胆汁浓度高）；而<strong>克拉霉素</strong>首过消除明显且主要经<strong>肾脏</strong>排泄，严重肾功能不全时需减量。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>克林霉素盲区：对肺炎支原体、肠球菌、G- 杆菌及 MRSA 均无效：</strong>虽然克林霉素抗 <span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-ch33-f01" data-source="第卅三章 大环内酯与林可霉素类"></span> 球菌和厌氧菌极强，但对<strong>肺炎支原体</strong>（选阿奇霉素）、<strong>肠球菌</strong>及<strong>需氧 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-ch33-f02" data-source="第卅三章 大环内酯与林可霉素类"></span> 杆菌</strong>均不敏感，切不可误用于支原体肺炎。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>同靶点禁联用：林可霉素/克林霉素禁与红霉素或氯霉素合用：</strong>三者均作用于细菌核糖体 <strong>50S 亚基</strong>，竞争结合靶位产生拮抗作用，不仅降低杀/抑菌效价，还可能诱导 MLS 交叉耐药。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>大环内酯耳毒性“可逆” vs 氨基糖苷耳毒性“常不可逆”：</strong>红霉素等大环内酯类大剂量静脉滴注或用于老人/肝肾患者可引起耳聋/耳鸣，但<strong>停药或减量后多可恢复</strong>；而氨基糖苷类（及依他尼酸）常引起不可逆性耳聋。</div>
+        </section>
+
+        <section id="pitfall-ch34" class="section-card">
+          <div class="section-heading">
+            <h2>第卅四章 氨基糖苷类及多粘菌素类 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-34-aminoglycosides.html#ch34-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch34">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>两类抢救混用：新斯的明+钙剂 vs 肾上腺素+钙剂：</strong>同样都要加葡萄糖酸钙，但<strong>神经肌肉阻滞（呼吸抑制/瘫痪）</strong>用<strong>新斯的明 + 钙剂</strong>；<strong>链霉素过敏性休克</strong>用<strong>肾上腺素 + 钙剂</strong>，切忌把新斯的明当成休克首选或把肾上腺素误当肌阻滞特解。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>镇静/止吐药可掩盖氨基糖苷类耳毒性前驱症状：</strong>前庭损害早期表现为眩晕、头昏、恶心、呕吐；若合用有镇静或强力止吐作用的药物，会掩盖这些警报信号，导致未及时停药而进展为不可逆性永久耳聋。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>厌氧菌天然耐药与肠球菌单药无效：</strong>氨基糖苷类依赖有氧主动转运进入菌体，对<strong>厌氧菌天然耐药</strong>且对肠球菌、多数 <span class="math-inline" data-tex="\text{G}^+" data-formula-id="pitfall-ch34-f01" data-source="第卅四章 氨基糖苷类及多粘菌素类"></span> 链球菌单药无效（仅在治细菌性心内膜炎时与青霉素联用产生协同杀菌）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>不可静推 &amp; 不可口服治全身感染：</strong>氨基糖苷类极性强、口服难吸收（口服仅治肠道感染或术前消毒），全身感染常用<strong>肌内注射</strong>；通常<strong>不主张静脉注射（推注）</strong>，以防血浓骤升诱发急性神经肌肉麻痹致呼吸衰竭。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>“五最”选药莫张冠李戴（尤其抗铜绿 vs 耐药株 vs 最安全）：</strong>一般 <span class="math-inline" data-tex="\text{G}^-" data-formula-id="pitfall-ch34-f02" data-source="第卅四章 氨基糖苷类及多粘菌素类"></span> 杆菌首选<strong>庆大霉素</strong>；抗铜绿假单胞菌最强是<strong>妥布霉素</strong>（比庆大强 2–4 倍）；耐钝化酶、耐药株首选是<strong>阿米卡星</strong>；耳肾毒性最小是<strong>依替米星</strong>；卡那霉素毒性大已多被取代。</div>
+        </section>
+
+        <section id="pitfall-ch35" class="section-card">
+          <div class="section-heading">
+            <h2>第卅五章 四环素和氯霉素 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-35-tetracyclines.html#ch35-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch35">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>多价阳离子螯合降吸收：</strong>四环素类在肠道与 <span class='math-inline' data-tex='\ce{Ca^{2+}}' data-formula-id="pitfall-ch35-f01" data-source="第卅五章 四环素和氯霉素"></span>、<span class='math-inline' data-tex='\ce{Mg^{2+}}' data-formula-id="pitfall-ch35-f02" data-source="第卅五章 四环素和氯霉素"></span>、<span class='math-inline' data-tex='\ce{Fe^{2+}}' data-formula-id="pitfall-ch35-f03" data-source="第卅五章 四环素和氯霉素"></span>、<span class='math-inline' data-tex='\ce{Al^{3+}}' data-formula-id="pitfall-ch35-f04" data-source="第卅五章 四环素和氯霉素"></span>（牛奶、抗酸药、铁剂）螯合而显著降低吸收；同一配位机理使其沉积于新生骨与牙釉质导致“四环素牙”，故 8 岁以下儿童、孕妇、哺乳期妇女禁用。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>儿童沙眼与四环素过敏选药例外：</strong>四环素虽为“四体”首选，但儿童沙眼应选<strong>阿奇霉素</strong>；对四环素过敏者的 Q 热/恙虫病可选<strong>氯霉素</strong>（新生儿除外）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>二重感染精准对因用药：</strong>白假丝酵母菌鹅口疮 → 停药 + <strong>制霉菌素/两性霉素 B</strong>；艰难梭菌伪膜性肠炎 → 停药 + 口服<strong>万古霉素/甲硝唑</strong>，切勿混淆。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>50S 靶点竞争拮抗禁联用：</strong>氯霉素与红霉素（大环内酯类）、林可霉素类同结合细菌核糖体 50S 亚基，合用产生竞争性拮抗。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>氯霉素不可逆再障与灰婴综合征：</strong>不可逆再生障碍性贫血与剂量/疗程<strong>无关</strong>；灰婴综合征系早产儿/新生儿肝 UGT 缺乏及肾排泄不全致原形蓄积抑制线粒体所致。</div>
+        </section>
+
+        <section id="pitfall-ch36" class="section-card">
+          <div class="section-heading">
+            <h2>第卅六章 人工合成抗菌药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-36-synthetic-antibacterials.html#ch36-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch36">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>氟喹诺酮“阴二阳四”与软骨 Mg2+ 螯合：</strong>G- 菌主靶 DNA 回旋酶（拓扑异构酶 II）A 亚基，G+ 菌主靶拓扑异构酶 IV；沉积于软骨螯合局部 <span class='math-inline' data-tex='\ce{Mg^{2+}}' data-formula-id="pitfall-ch36-f01" data-source="第卅六章 人工合成抗菌药"></span> 致软骨损害（儿童/孕妇/哺乳期不宜），并可诱发跟腱断裂。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>氟喹诺酮阻断 GABA 受体与配伍禁忌：</strong>可引起中枢兴奋及惊厥，<strong>避免与茶碱或 NSAIDs 合用</strong>，癫痫和精神病史者不宜；洛美/氟罗/司帕沙星光敏最明显。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>磺胺 PABA 竞争三大临床禁区：</strong>必须首剂加倍；伤口脓液及局麻药<strong>普鲁卡因</strong>代谢产物含大量 PABA 会拮抗全身磺胺；但外用 <strong>SML 与 SD-Ag</strong> 不受脓液 PABA 影响。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>磺胺结晶尿碱化 vs 呋喃妥因酸性尿：</strong>磺胺类用<strong>大量饮水 + <span class='math-inline' data-tex='\ce{NaHCO3}' data-formula-id="pitfall-ch36-f02" data-source="第卅六章 人工合成抗菌药"></span> 碱化尿液</strong>防结晶尿；呋喃妥因则在酸性尿中杀菌力最强，切勿混反。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>甲硝唑的“无氧激活”门槛：</strong>甲硝唑仅在无氧环境被还原破坏 DNA（首选厌氧菌、阿米巴、滴虫、贾第鞭毛虫及 Hp/伪膜性肠炎），对需氧菌无效。</div>
+        </section>
+
+        <section id="pitfall-ch37" class="section-card">
+          <div class="section-heading">
+            <h2>第卅七章 抗结核病药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-37-antituberculosis.html#ch37-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch37">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>课件 p27 口诀歧义与真实毒性核验：</strong><code>以后一周练听力，利肝安肝</code> 为谐音速记，必须校正为<code>乙后异周链听力，利肝胺肝</code>：乙胺丁醇→球后视神经炎；异烟肼→周围神经炎+肝毒；链霉素→耳毒性/听力+肾毒；利福平→肝毒+橘红色尿+流感综合征；吡嗪酰胺→肝毒+高尿酸痛风。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>异烟肼抑制肝药酶 vs 利福平诱导肝药酶：</strong>两药虽联用协同伤肝，但对 CYP450 酶调节完全相反：异烟肼升高苯妥英钠/双香豆素浓度，利福平显著降低华法林、口服避孕药、激素、磺酰脲及茶碱疗效。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>异烟肼快慢乙酰化与 Vit B6 防治边界：</strong>慢乙酰化易蓄积原形诱发周围神经炎（同服 Vit B6 防治），快乙酰化产更多乙酰异烟肼易致肝毒性；Vit B6 仅防异烟肼神经毒性，不能预防利福平肝毒或乙胺丁醇视神经炎。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>链霉素胞外局限于 3 月/30 g 上限：</strong>链霉素极性大难进入巨噬细胞和 BBB，仅杀胞外结核菌，疗程须 <= 3 个月、总量 <= 30 g。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>利福平空腹顿服及 PAS 8–12 h 间隔：</strong>食物、巴比妥及对氨基水杨酸（PAS）均延缓利福平吸收，利福平应空腹顿服，与 PAS 间隔 8–12 h。</div>
+        </section>
+
+        <section id="pitfall-ch41" class="section-card">
+          <div class="section-heading">
+            <h2>第四十一章 抗恶性肿瘤药 · 易错汇总</h2>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="chapter-41-antineoplastic.html#ch41-sec-pitfalls">← 本章背诵页</a>
+              <a class="btn btn-sm" href="bank-05-chemo.html#bank05-ch41">本章题库 →</a>
+            </div>
+          </div>
+          <div class="pitfall-callout" style="margin-bottom:8px;"><strong>无明显骨髓抑制四药例外（激博门长）：</strong>糖皮质激素、博来霉素（肺纤维化）、L-门冬酰胺酶（过敏须皮试）、长春新碱（外周神经炎）无明显骨髓抑制，常在急淋或联合化疗中错峰配伍。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>长春碱类 vs 紫杉醇微管方向相反：</strong>长春碱类<strong>抑制微管聚合</strong>；紫杉醇<strong>促进聚合、抑制微管解聚</strong>，均属 M 期特异性药物（CCSA）。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>三组核心化疗解救与减量配伍：</strong>高剂量 MTX → <strong>甲酰四氢叶酸</strong>救援；环磷酰胺出血性膀胱炎 → <strong>水化 + 美司钠</strong>；多柔比星心脏毒性 → <strong>右丙亚胺</strong>；6-MP 合用<strong>别嘌醇</strong>必须大幅减量。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>CAR-T 的 CRS vs 免疫检查点抑制剂 irAE：</strong>CAR-T（CD19）引发急性细胞因子释放综合征（CRS）；PD-1/PD-L1/CTLA-4 引发免疫相关不良反应（irAE），可迟发且不可按普通过敏处置，中重度须用<strong>糖皮质激素</strong>。</div><div class="pitfall-callout" style="margin-bottom:8px;"><strong>肿瘤复发根源与同步化/招募序贯顺序：</strong><span class='math-inline' data-tex='\mathrm{G}_0' data-formula-id="pitfall-ch41-f01" data-source="第四十一章 抗恶性肿瘤药"></span> 期静止细胞是复发根源；招募作用必须<strong>先 CCNSA 后 CCSA</strong>；羟基脲常用于将细胞同步化于 <span class='math-inline' data-tex='\mathrm{G}_1' data-formula-id="pitfall-ch41-f02" data-source="第四十一章 抗恶性肿瘤药"></span> 期。</div>
+        </section>
+  </main>
+</div>
+
+</body>
+</html>
