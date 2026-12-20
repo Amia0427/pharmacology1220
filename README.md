@@ -2,7 +2,7 @@
 
 一个可以离线打开的药理学复习站。把课件、药物对比、记忆口诀、闪卡和练习放在一起，适合按章节复习，也适合临考前集中刷题。
 
-**[打开复习首页](index.html)**，浏览器直接访问即可，不用安装依赖，也不用启动服务器。学习进度保存在当前浏览器里，换浏览器不会同步。
+**[打开复习首页](https://pharmacology1220.pages.dev/)**。这是 Cloudflare Pages 上的静态站点，也可以直接在本地打开 [index.html](index.html)。学习进度保存在当前浏览器里，换浏览器不会同步。
 
 ## 里面有什么
 
@@ -23,6 +23,8 @@
 - 多选题重新打散部分选项，选项、答案、解析和搜索索引保持一致，旧进度不丢。
 
 完整改动记录见 [修订计划](docs/superpowers/plans/2026-12-20-pharmacology.md)。
+
+网站发布在 Cloudflare Pages：<https://pharmacology1220.pages.dev/>。当前部署使用 Wrangler 直接上传静态文件，不依赖 GitHub 自动构建。
 
 ## 简单验收
 
